@@ -1,0 +1,15 @@
+{
+  "season_key": "porsche_legacy",
+  "season_name": "PORSCHE SEASON: FERDINAND'S LEGACY",
+  "event_id": "53cb96c8-cbd1-11e7-8e37-0242ac140005",
+  "event_type": "0xD90F9B23",
+  "revision": "0xCC723E45C2D635CE",
+  "wiki_file": "gamedata/porsche_season_wiki.json",
+  "tier_count": 100,
+  "notes": "Original Porsche season preset; existing legacy XP, claims and entitlement paths remain un-suffixed.",
+  "active_test_sequence": 3,
+  "active_event_id": "4c6e28d9-fc49-588d-9dec-9a1a562c32dd",
+  "active_wiki_file": "gamedata/porsche_season_100tier_wiki.json",
+  "original_tier_count": 50,
+  "next_rotation": "random_generated_after_30_days"
+}

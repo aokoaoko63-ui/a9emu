@@ -1,0 +1,2249 @@
+{
+  "_source": "Pixel Pursuit historical official-season adaptation. The local 4.7.0d GDB supports five featured Porsche cars and thirteen Porsche pack-pool cars; reward positions are deterministically randomized for this season seed.",
+  "_important": "100 levels. Every free and premium level has a reward. Season packs remain server-opened rewards and are separate from genuine Wild Cards. Each pack grants three cards from the season pool. Reward positions are randomized deterministically by the unique season seed.",
+  "_tier_count": 100,
+  "_generator": {
+    "version": 5,
+    "preset": "pixel_pursuit",
+    "seed": "dab008887277956dd5a6|pixel-pursuit-expanded-roster-v1",
+    "main_brand": "Porsche",
+    "active_event_id": "722f0730-ff01-5e10-a8fa-7a51d1fb9356",
+    "reward_layout_seed": "dab008887277956dd5a6|pixel-pursuit-expanded-roster-v1"
+  },
+  "_official_inspiration": {
+    "key": "pixel_pursuit",
+    "official_name": "Pixel Pursuit",
+    "official_period": "2026-08-18/2026-09-15",
+    "main_brand": "Porsche",
+    "local_cars": [
+      41,
+      53,
+      85,
+      108,
+      110
+    ],
+    "car_names": [
+      "Porsche 718 Cayman",
+      "Porsche 918 Spyder",
+      "Porsche 911 Targa 4S",
+      "Porsche 718 Cayman GT4 Clubsport",
+      "Porsche Carrera GT"
+    ],
+    "substitution_note": "PAC-MAN Porsche edition is not in this GDB; standard 718 Cayman is the analogue.",
+    "featured_car_count": 5,
+    "pack_pool_roster": "13 GDB-verified Porsche car records"
+  },
+  "_season_cars": [
+    {
+      "name": "Porsche 718 Cayman",
+      "id": 41
+    },
+    {
+      "name": "Porsche 918 Spyder",
+      "id": 53
+    },
+    {
+      "name": "Porsche 911 Targa 4S",
+      "id": 85
+    },
+    {
+      "name": "Porsche 718 Cayman GT4 Clubsport",
+      "id": 108
+    },
+    {
+      "name": "Porsche Carrera GT",
+      "id": 110
+    }
+  ],
+  "_season_pack_pool": [
+    {
+      "id": 41,
+      "name": "Porsche 718 Cayman",
+      "class": 3,
+      "weight": 7693
+    },
+    {
+      "id": 53,
+      "name": "Porsche 918 Spyder",
+      "class": 0,
+      "weight": 7693
+    },
+    {
+      "id": 85,
+      "name": "Porsche 911 Targa 4S",
+      "class": 3,
+      "weight": 7693
+    },
+    {
+      "id": 93,
+      "name": "Porsche 911 GT3 RS",
+      "class": 1,
+      "weight": 7693
+    },
+    {
+      "id": 108,
+      "name": "Porsche 718 Cayman GT4 Clubsport",
+      "class": 2,
+      "weight": 7692
+    },
+    {
+      "id": 109,
+      "name": "Porsche 911 GT2 RS Clubsport",
+      "class": 0,
+      "weight": 7692
+    },
+    {
+      "id": 110,
+      "name": "Porsche Carrera GT",
+      "class": 1,
+      "weight": 7692
+    },
+    {
+      "id": 111,
+      "name": "Porsche Taycan Turbo S",
+      "class": 3,
+      "weight": 7692
+    },
+    {
+      "id": 112,
+      "name": "Porsche 911 GT1 Evolution",
+      "class": 1,
+      "weight": 7692
+    },
+    {
+      "id": 218,
+      "name": "Porsche Boxster 25th",
+      "class": 2,
+      "weight": 7692
+    },
+    {
+      "id": 251,
+      "name": "Porsche 935 (2019)",
+      "class": 0,
+      "weight": 7692
+    },
+    {
+      "id": 252,
+      "name": "Porsche Panamera Turbo S",
+      "class": 2,
+      "weight": 7692
+    },
+    {
+      "id": 283,
+      "name": "Porsche 911 Carrera RS 3.8",
+      "class": 3,
+      "weight": 7692
+    }
+  ],
+  "_bonus_blueprint_drops": {
+    "free": {
+      "tier": 94,
+      "car": "BMW M4 GTS",
+      "id": 9
+    },
+    "premium": [
+      {
+        "tier": 23,
+        "car": "BMW i8 Roadster",
+        "id": 138
+      },
+      {
+        "tier": 96,
+        "car": "McLaren Senna",
+        "id": 94
+      }
+    ]
+  },
+  "_reward_balance": {
+    "free": {
+      "direct_blueprints": 36,
+      "credits": 700000,
+      "tokens": 0,
+      "import_packs": 3,
+      "season_packs": 2
+    },
+    "premium": {
+      "direct_blueprints": 84,
+      "wildcard_cards": 5,
+      "credits": 4125000,
+      "tokens": 2255,
+      "every_tier_occupied": true,
+      "season_packs": 56,
+      "cards_per_pack": 3,
+      "total_pack_cards": 168,
+      "import_packs": 4,
+      "cosmetics": 17
+    },
+    "total_claimable_credits": 4825000,
+    "premium_reward_entries": 119,
+    "premium_multi_reward_tiers": 17,
+    "premium_double_reward_tiers": [
+      3,
+      7,
+      10,
+      23,
+      25,
+      29,
+      36,
+      37,
+      42,
+      47,
+      60,
+      69,
+      85,
+      96,
+      97
+    ],
+    "premium_triple_reward_tiers": [
+      57,
+      100
+    ],
+    "wildcard_cards": 5,
+    "final_tier": {
+      "tier": 100,
+      "featured_car_blueprints": 5,
+      "car": "Porsche 718 Cayman",
+      "tokens": 500,
+      "credits": 1000000
+    },
+    "card_pool_weights": {
+      "41": 7693,
+      "53": 7693,
+      "85": 7693,
+      "93": 7693,
+      "108": 7692,
+      "109": 7692,
+      "110": 7692,
+      "111": 7692,
+      "112": 7692,
+      "218": 7692,
+      "251": 7692,
+      "252": 7692,
+      "283": 7692
+    },
+    "pack_pool_car_count": 13,
+    "featured_car_count": 5,
+    "random_off_theme_blueprint_drops": 3,
+    "randomized_pack_tiers": [
+      5,
+      17,
+      20,
+      26,
+      30,
+      44,
+      54,
+      59,
+      67,
+      80,
+      93,
+      95
+    ]
+  },
+  "tiers": [
+    [
+      1,
+      0,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      2,
+      80,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      3,
+      160,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Porsche 718 Cayman MRCE side body part"
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            2,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      4,
+      240,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 911 Targa 4S"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Porsche 918 Spyder CARBON rear body part"
+        ]
+      ]
+    ],
+    [
+      5,
+      320,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          4,
+          49969
+        ]
+      ]
+    ],
+    [
+      6,
+      400,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      7,
+      480,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ],
+        [
+          "bp",
+          1,
+          "Porsche Carrera GT"
+        ]
+      ]
+    ],
+    [
+      8,
+      565,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      9,
+      650,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      10,
+      735,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Porsche 718 Cayman"
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      11,
+      820,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      12,
+      905,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      13,
+      990,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ]
+    ],
+    [
+      14,
+      1080,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      15,
+      1170,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      16,
+      1260,
+      [
+        [
+          "bp",
+          1,
+          "Porsche Carrera GT"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Porsche 718 Cayman MRCE front body part"
+        ]
+      ]
+    ],
+    [
+      17,
+      1350,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      18,
+      1445,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Porsche 911 Targa 4S"
+        ]
+      ]
+    ],
+    [
+      19,
+      1540,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Porsche Carrera GT"
+        ]
+      ]
+    ],
+    [
+      20,
+      1635,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      21,
+      1730,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      22,
+      1825,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      23,
+      1920,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ],
+        [
+          "bp",
+          1,
+          "BMW i8 Roadster"
+        ]
+      ]
+    ],
+    [
+      24,
+      2020,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      25,
+      2120,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ]
+      ],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ],
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ]
+      ]
+    ],
+    [
+      26,
+      2220,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          4,
+          49969
+        ]
+      ]
+    ],
+    [
+      27,
+      2320,
+      [
+        [
+          "bp",
+          1,
+          "Porsche Carrera GT"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      28,
+      2425,
+      [
+        [
+          "bp",
+          1,
+          "Porsche Carrera GT"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      29,
+      2530,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ],
+        [
+          "bp",
+          1,
+          "Porsche 911 Targa 4S"
+        ]
+      ]
+    ],
+    [
+      30,
+      2640,
+      [
+        [
+          "bp",
+          1,
+          "Porsche Carrera GT"
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      31,
+      2750,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      32,
+      2860,
+      [
+        [
+          "bp",
+          1,
+          "Porsche Carrera GT"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      33,
+      2970,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Porsche 718 Cayman CARBON side body part"
+        ]
+      ]
+    ],
+    [
+      34,
+      3085,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      35,
+      3200,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 911 Targa 4S"
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Porsche 918 Spyder CARBON front body part"
+        ]
+      ]
+    ],
+    [
+      36,
+      3315,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ],
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ],
+        [
+          "bp",
+          1,
+          "Porsche 911 Targa 4S"
+        ]
+      ]
+    ],
+    [
+      37,
+      3430,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Porsche 911 Targa 4S"
+        ],
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ]
+      ]
+    ],
+    [
+      38,
+      3550,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Porsche 718 Cayman CARBON spoiler body part"
+        ]
+      ]
+    ],
+    [
+      39,
+      3670,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Porsche 718 Cayman CARBON trunk body part"
+        ]
+      ]
+    ],
+    [
+      40,
+      3790,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Porsche 718 Cayman MRCE roof body part"
+        ]
+      ]
+    ],
+    [
+      41,
+      3910,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      42,
+      4035,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      43,
+      4160,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      44,
+      4290,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      45,
+      4420,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Porsche 718 Cayman"
+        ]
+      ]
+    ],
+    [
+      46,
+      4550,
+      [
+        [
+          "bp",
+          1,
+          "Porsche Carrera GT"
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      47,
+      4680,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Porsche 718 Cayman MRCE spoiler body part"
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            3,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      48,
+      4810,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ]
+    ],
+    [
+      49,
+      4940,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Porsche Carrera GT"
+        ]
+      ]
+    ],
+    [
+      50,
+      5075,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ]
+    ],
+    [
+      51,
+      5210,
+      [
+        [
+          "bp",
+          1,
+          "Porsche Carrera GT"
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Porsche 718 Cayman MRCE hood body part"
+        ]
+      ]
+    ],
+    [
+      52,
+      5345,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      53,
+      5480,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      54,
+      5615,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      55,
+      5750,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ],
+        [
+          "season_pack",
+          1,
+          49969
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Porsche 718 Cayman MRCE rear body part"
+        ]
+      ]
+    ],
+    [
+      56,
+      5890,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ],
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Porsche 918 Spyder CARBON side body part"
+        ]
+      ]
+    ],
+    [
+      57,
+      6030,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Porsche 718 Cayman CARBON hood body part"
+        ],
+        [
+          "bp",
+          1,
+          "Porsche Carrera GT"
+        ],
+        [
+          "bp",
+          1,
+          "Porsche 911 Targa 4S"
+        ]
+      ]
+    ],
+    [
+      58,
+      6170,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      59,
+      6310,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ],
+        [
+          "season_pack",
+          1,
+          49969
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      60,
+      6455,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Porsche 718 Cayman CARBON rear body part"
+        ],
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ]
+    ],
+    [
+      61,
+      6600,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Porsche 718 Cayman MRCE trunk body part"
+        ]
+      ]
+    ],
+    [
+      62,
+      6745,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      63,
+      6890,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      64,
+      7035,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      65,
+      7180,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      66,
+      7330,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ]
+    ],
+    [
+      67,
+      7480,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          4,
+          49969
+        ]
+      ]
+    ],
+    [
+      68,
+      7630,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      69,
+      7780,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            4,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      70,
+      7930,
+      [
+        [
+          "bp",
+          1,
+          "Porsche Carrera GT"
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Porsche 718 Cayman CARBON roof body part"
+        ]
+      ]
+    ],
+    [
+      71,
+      8080,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 911 Targa 4S"
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      72,
+      8230,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Porsche Carrera GT"
+        ]
+      ]
+    ],
+    [
+      73,
+      8380,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 911 Targa 4S"
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ]
+    ],
+    [
+      74,
+      8535,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      75,
+      8690,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Porsche 911 Targa 4S"
+        ]
+      ]
+    ],
+    [
+      76,
+      8845,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Porsche 918 Spyder"
+        ]
+      ]
+    ],
+    [
+      77,
+      9000,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ]
+      ],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ]
+    ],
+    [
+      78,
+      9155,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 911 Targa 4S"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Porsche 718 Cayman CARBON front body part"
+        ]
+      ]
+    ],
+    [
+      79,
+      9310,
+      [
+        [
+          "bp",
+          1,
+          "Porsche Carrera GT"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      80,
+      9470,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          4,
+          49969
+        ]
+      ]
+    ],
+    [
+      81,
+      9630,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Porsche 718 Cayman"
+        ]
+      ]
+    ],
+    [
+      82,
+      9790,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      83,
+      9950,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      84,
+      10115,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      85,
+      10280,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ]
+      ],
+      [
+        [
+          "bp",
+          3,
+          "Porsche Carrera GT"
+        ],
+        [
+          "bp",
+          1,
+          "Porsche Carrera GT"
+        ]
+      ]
+    ],
+    [
+      86,
+      10445,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      87,
+      10610,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          3,
+          "Porsche 918 Spyder"
+        ]
+      ]
+    ],
+    [
+      88,
+      10775,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      89,
+      10940,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          3,
+          "Porsche 718 Cayman"
+        ]
+      ]
+    ],
+    [
+      90,
+      11110,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      91,
+      11280,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ],
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      92,
+      11450,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      93,
+      11620,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      94,
+      11795,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ],
+        [
+          "bp",
+          1,
+          "BMW M4 GTS"
+        ]
+      ],
+      [
+        [
+          "bp",
+          3,
+          "Porsche Carrera GT"
+        ]
+      ]
+    ],
+    [
+      95,
+      11970,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      96,
+      12145,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ],
+        [
+          "bp",
+          1,
+          "McLaren Senna"
+        ]
+      ]
+    ],
+    [
+      97,
+      12320,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ],
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ]
+      ]
+    ],
+    [
+      98,
+      12495,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      99,
+      12670,
+      [
+        [
+          "bp",
+          1,
+          "Porsche Carrera GT"
+        ]
+      ],
+      [
+        [
+          "bp",
+          3,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ]
+    ],
+    [
+      100,
+      12845,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          5,
+          "Porsche 718 Cayman"
+        ],
+        [
+          "tokens",
+          500,
+          "tokens"
+        ],
+        [
+          "credits",
+          1,
+          1000000
+        ]
+      ]
+    ]
+  ],
+  "_active_event": {
+    "id": "722f0730-ff01-5e10-a8fa-7a51d1fb9356",
+    "type": "0xD90F9B23",
+    "name": "PIXEL PURSUIT",
+    "start_utc": "2026-11-01T00:00:00Z",
+    "end_utc": "2026-12-01T00:00:00Z"
+  },
+  "_rotation": {
+    "sequence": 2,
+    "cycle": 1,
+    "duration_days": 30,
+    "mode": "historical_test_then_generated",
+    "selected_official_inspiration": "pixel_pursuit",
+    "next_generated_sequence": 3,
+    "next_generated_preset": "porsche_heritage",
+    "unique_event_uuid": true
+  },
+  "_notes": [
+    "Five featured Porsche models: 718 Cayman, 918 Spyder, 911 Targa 4S, 718 Cayman GT4 Clubsport and Carrera GT.",
+    "Thirteen GDB-verified Porsche models are included in the server-side pack card pool with near-equal odds.",
+    "Each server-opened season pack grants three cards. The client receives one safe pack-marker icon per pack reward cell.",
+    "Three low-frequency off-theme blueprint surprises are distributed across three randomly selected reward levels.",
+    "Reward categories and premium multi-reward milestone positions are randomized deterministically from this season seed.",
+    "100 levels, premium price 1500 tokens, five genuine Wild Cards, and the tier-100 capstone are preserved."
+  ],
+  "_season_pack_pool_weights_by_car": {
+    "41": 7693,
+    "53": 7693,
+    "85": 7693,
+    "93": 7693,
+    "108": 7692,
+    "109": 7692,
+    "110": 7692,
+    "111": 7692,
+    "112": 7692,
+    "218": 7692,
+    "251": 7692,
+    "252": 7692,
+    "283": 7692
+  }
+}

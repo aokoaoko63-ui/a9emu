@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "season_days": 30,
+  "xp_multiplier": 1.0,
+  "state_claimable": 1,
+  "state_claimed": 2,
+  "track_free": 0,
+  "track_legend": 1,
+  "reputation_boost_tier": 47,
+  "trade_boost_tier": 77,
+  "boost_percent": 50,
+  "legend_start_car": 0,
+  "benefit_kind": 10,
+  "extra_gas_slots": 0,
+  "episodes": false,
+  "premium_owned": false,
+  "pass_price_tokens": 1500,
+  "special_price_event_id": "1a251878-0088-50b5-8e2f-dc876d3bcb6b",
+  "special_price_tokens": 1250
+}

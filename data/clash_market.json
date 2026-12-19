@@ -1,0 +1,312 @@
+{
+  "actif": true,
+  "_note": "Voitures a cle ajoutees a la boutique du Clash (64, dont la C7.R ; Electric R et Jesko y sont deja, W12 et Miura Concept se gagnent en showroom). Prix pris dans le bareme de la classe de la voiture ; une voiture peut avoir ses propres prix avec \"prix\": {...} (seulement ce qui change) et son nombre de plans avec \"plans\". Prix a 0 = pas vendu. actif false = voiture retiree.",
+  "_note_bareme": "cle, piece_violette, plans_violets : pieces violettes (bleues) ; plans_dores, piece_doree : pieces dorees (jaunes). plans = plans par achat.",
+  "bareme": {
+    "D": {
+      "cle": 1000,
+      "plans": 1,
+      "plans_dores": 150,
+      "plans_violets": 80,
+      "piece_doree": 500,
+      "piece_violette": 250
+    },
+    "C": {
+      "cle": 1250,
+      "plans": 1,
+      "plans_dores": 160,
+      "plans_violets": 85,
+      "piece_doree": 500,
+      "piece_violette": 250
+    },
+    "B": {
+      "cle": 1500,
+      "plans": 1,
+      "plans_dores": 170,
+      "plans_violets": 90,
+      "piece_doree": 500,
+      "piece_violette": 250
+    },
+    "A": {
+      "cle": 1750,
+      "plans": 1,
+      "plans_dores": 180,
+      "plans_violets": 95,
+      "piece_doree": 500,
+      "piece_violette": 250
+    },
+    "S": {
+      "cle": 2000,
+      "plans": 1,
+      "plans_dores": 200,
+      "plans_violets": 100,
+      "piece_doree": 500,
+      "piece_violette": 250
+    }
+  },
+  "bareme_voitures_du_jeu": true,
+  "_note_jeu": "true = le bareme s'applique aussi aux 7 voitures d'origine de la boutique (Electric R, Jesko, F40, N, 918 Spyder, Agera RS, 650S GT3), false = prix du jeu.",
+  "hausse_prix": false,
+  "_note_hausse": "false = prix fixes (le jeu ne les augmente plus a chaque achat), true = hausse du jeu (x1.25 / x1.1 par achat).",
+  "cle_apres_etoiles": "max",
+  "_note_cle": "La cle d'une voiture (du jeu ou ajoutee) n'apparait qu'une fois cette etoile atteinte ou ses plans reunis : \"max\" = toutes les etoiles de la voiture (tous ses plans, quelle que soit la voiture : 4, 5 ou 6 etoiles), ou un nombre (2 = 2e etoile), 0 = cle toujours visible. Le profil est relu a chaque lancement du jeu.",
+  "voitures": [
+    {
+      "voiture": 210,
+      "nom": "004C (D)"
+    },
+    {
+      "voiture": 121,
+      "nom": "C7.R (D)"
+    },
+    {
+      "voiture": 129,
+      "nom": "Continental GT3 (D)"
+    },
+    {
+      "voiture": 274,
+      "nom": "Giulia GTAm (D)"
+    },
+    {
+      "voiture": 117,
+      "nom": "Huracán Super Trofeo EVO (D)"
+    },
+    {
+      "voiture": 267,
+      "nom": "Mustang Mach-E1400 (D)"
+    },
+    {
+      "voiture": 280,
+      "nom": "Vantage V12 2022 (D)"
+    },
+    {
+      "voiture": 273,
+      "nom": "296 GTB (C)"
+    },
+    {
+      "voiture": 134,
+      "nom": "599XX EVO (C)"
+    },
+    {
+      "voiture": 108,
+      "nom": "718 Cayman GT4 Clubsport (C)"
+    },
+    {
+      "voiture": 224,
+      "nom": "AMG GT Black Series (C)"
+    },
+    {
+      "voiture": 189,
+      "nom": "BT62 (C)"
+    },
+    {
+      "voiture": 151,
+      "nom": "Corsa RRTurbo (C)"
+    },
+    {
+      "voiture": 276,
+      "nom": "Daytona SP3 (C)"
+    },
+    {
+      "voiture": 201,
+      "nom": "Eb110 (C)"
+    },
+    {
+      "voiture": 241,
+      "nom": "MC12 (C)"
+    },
+    {
+      "voiture": 287,
+      "nom": "MC20 GT2 (C)"
+    },
+    {
+      "voiture": 146,
+      "nom": "NSX GT3 EVO (C)"
+    },
+    {
+      "voiture": 252,
+      "nom": "Panamera Turbo S (C)"
+    },
+    {
+      "voiture": 158,
+      "nom": "R.S. 01 (C)"
+    },
+    {
+      "voiture": 220,
+      "nom": "S1_Ares (C)"
+    },
+    {
+      "voiture": 135,
+      "nom": "488 Challenge EVO (B)"
+    },
+    {
+      "voiture": 187,
+      "nom": "AF8 Falcon Edition (B)"
+    },
+    {
+      "voiture": 286,
+      "nom": "E-R9 (B)"
+    },
+    {
+      "voiture": 150,
+      "nom": "Essenza SCV12 (B)"
+    },
+    {
+      "voiture": 100,
+      "nom": "F1LM (B)"
+    },
+    {
+      "voiture": 123,
+      "nom": "GT MK II (B)"
+    },
+    {
+      "voiture": 208,
+      "nom": "R390 GT1 (B)"
+    },
+    {
+      "voiture": 193,
+      "nom": "Reventón Roadster (B)"
+    },
+    {
+      "voiture": 244,
+      "nom": "Revuelto (B)"
+    },
+    {
+      "voiture": 282,
+      "nom": "SC63 (B)"
+    },
+    {
+      "voiture": 257,
+      "nom": "Solus GT (B)"
+    },
+    {
+      "voiture": 157,
+      "nom": "TSR-S (B)"
+    },
+    {
+      "voiture": 172,
+      "nom": "007S (A)"
+    },
+    {
+      "voiture": 109,
+      "nom": "911 GT2 RS Clubsport (A)"
+    },
+    {
+      "voiture": 251,
+      "nom": "935 (2019) (A)"
+    },
+    {
+      "voiture": 98,
+      "nom": "AT96 Track Version (A)"
+    },
+    {
+      "voiture": 281,
+      "nom": "Asfanè (A)"
+    },
+    {
+      "voiture": 191,
+      "nom": "Countach LPI 800-4 (A)"
+    },
+    {
+      "voiture": 254,
+      "nom": "P72 (A)"
+    },
+    {
+      "voiture": 118,
+      "nom": "SC18 (A)"
+    },
+    {
+      "voiture": 165,
+      "nom": "SC20 (A)"
+    },
+    {
+      "voiture": 278,
+      "nom": "Utopia Coupé (A)"
+    },
+    {
+      "voiture": 246,
+      "nom": "XJR-9 (A)"
+    },
+    {
+      "voiture": 163,
+      "nom": "Zonda HP Barchetta (A)"
+    },
+    {
+      "voiture": 176,
+      "nom": "Zonda R (A)"
+    },
+    {
+      "voiture": 214,
+      "nom": "Bolide (S)"
+    },
+    {
+      "voiture": 261,
+      "nom": "CC850 (S)"
+    },
+    {
+      "voiture": 245,
+      "nom": "CCXR (S)"
+    },
+    {
+      "voiture": 200,
+      "nom": "Centodieci (S)"
+    },
+    {
+      "voiture": 268,
+      "nom": "Chiron Super Sport 300+ (S)"
+    },
+    {
+      "voiture": 178,
+      "nom": "Gemera (S)"
+    },
+    {
+      "voiture": 136,
+      "nom": "La Voiture Noire (S)"
+    },
+    {
+      "voiture": 279,
+      "nom": "Lykan Neon (S)"
+    },
+    {
+      "voiture": 104,
+      "nom": "Nevera (S)"
+    },
+    {
+      "voiture": 179,
+      "nom": "RS (S)"
+    },
+    {
+      "voiture": 260,
+      "nom": "S7 Twin Turbo (S)"
+    },
+    {
+      "voiture": 269,
+      "nom": "Sixteen (S)"
+    },
+    {
+      "voiture": 243,
+      "nom": "Sorpasso GT3 (S)"
+    },
+    {
+      "voiture": 222,
+      "nom": "Super Sport (S)"
+    },
+    {
+      "voiture": 166,
+      "nom": "Tachyon Speed (S)"
+    },
+    {
+      "voiture": 119,
+      "nom": "Tuatara (S)"
+    },
+    {
+      "voiture": 264,
+      "nom": "Vayanne (S)"
+    },
+    {
+      "voiture": 181,
+      "nom": "XJ220S TWR (S)"
+    }
+  ],
+  "_note_plans": "One blueprint per purchase; prices remain unchanged."
+}

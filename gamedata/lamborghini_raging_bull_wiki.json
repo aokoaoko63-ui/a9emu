@@ -1,0 +1,2255 @@
+{
+  "_source": "Generated branded 100-tier Legend Pass adaptation inspired by official Asphalt Legends season themes; not an official Gameloft reward table.",
+  "_important": "R45 test season: 100 tiers; 56 premium and 2 free server-opened packs remain; five genuine class-specific Wild Card rewards are additional items; pack drops sample all 20 supported Lamborghini cars at 20% Epic / 30% Rare / 50% Uncommon class-group odds.",
+  "_tier_count": 100,
+  "_generator": {
+    "version": 4,
+    "preset": "lamborghini_raging_bull",
+    "seed": "R32-UPGRADED-ACTIVE-SEASON",
+    "main_brand": "Lamborghini",
+    "sequence": 1,
+    "cycle": 1
+  },
+  "_official_inspiration": null,
+  "_season_cars": [
+    {
+      "name": "Lamborghini Huracán EVO Spyder",
+      "id": 77
+    },
+    {
+      "name": "Lamborghini Aventador SV Coupé",
+      "id": 33
+    },
+    {
+      "name": "Lamborghini Asterion",
+      "id": 34
+    }
+  ],
+  "_reward_balance": {
+    "free": {
+      "direct_blueprints": 35,
+      "credits": 700000,
+      "tokens": 0,
+      "import_packs": 3,
+      "season_packs": 2
+    },
+    "premium": {
+      "direct_blueprints": 82,
+      "credits": 4125000,
+      "tokens": 2255,
+      "every_tier_occupied": true,
+      "season_packs": 56,
+      "cards_per_pack": 3,
+      "total_pack_cards": 168,
+      "import_packs": 4,
+      "cosmetics": 17,
+      "wildcard_cards": 5
+    },
+    "total_claimable_credits": 4825000,
+    "card_pool_weights": {
+      "31": 2000,
+      "32": 2000,
+      "33": 2000,
+      "63": 2000,
+      "80": 2000,
+      "115": 2000,
+      "118": 2000,
+      "161": 2000,
+      "165": 2000,
+      "191": 2000,
+      "34": 4286,
+      "77": 4286,
+      "150": 4286,
+      "192": 4286,
+      "244": 4286,
+      "272": 4285,
+      "275": 4285,
+      "114": 16667,
+      "194": 16667,
+      "196": 16666
+    },
+    "premium_reward_entries": 117,
+    "premium_multi_reward_tiers": 15,
+    "premium_double_reward_tiers": [
+      12,
+      14,
+      24,
+      36,
+      38,
+      48,
+      60,
+      62,
+      72,
+      74,
+      84,
+      86,
+      96
+    ],
+    "premium_triple_reward_tiers": [
+      80,
+      100
+    ],
+    "final_tier": {
+      "tier": 100,
+      "featured_car_blueprints": 5,
+      "car": "Lamborghini Huracán EVO Spyder",
+      "tokens": 500,
+      "credits": 1000000
+    }
+  },
+  "tiers": [
+    [
+      1,
+      0,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Huracán EVO Spyder"
+        ],
+        [
+          "season_pack",
+          1,
+          49969
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Lamborghini Huracán EVO Spyder"
+        ]
+      ]
+    ],
+    [
+      2,
+      80,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Invencible"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      3,
+      160,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      4,
+      240,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Countach LPI 800-4"
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Lamborghini Centenario"
+        ]
+      ]
+    ],
+    [
+      5,
+      320,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Essenza SCV12"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Lamborghini Aventador SV Coupé MAINPOWER side body part"
+        ]
+      ]
+    ],
+    [
+      6,
+      400,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Lamborghini Aventador SV Coupé MAINPOWER front body part"
+        ]
+      ]
+    ],
+    [
+      7,
+      480,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Lamborghini Huracán EVO Spyder MAINPOWER side body part"
+        ]
+      ]
+    ],
+    [
+      8,
+      565,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      9,
+      650,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Lamborghini Aventador SV Coupé"
+        ]
+      ]
+    ],
+    [
+      10,
+      735,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini SC20"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      11,
+      820,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Lamborghini SC18"
+        ]
+      ]
+    ],
+    [
+      12,
+      905,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Aventador J"
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Lamborghini Huracán EVO Spyder MAINPOWER rear body part"
+        ],
+        [
+          "bp",
+          1,
+          "Lamborghini Huracan STO"
+        ]
+      ]
+    ],
+    [
+      13,
+      990,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Revuelto"
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Lamborghini Huracán EVO Spyder MAINPOWER spoiler body part"
+        ]
+      ]
+    ],
+    [
+      14,
+      1080,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      15,
+      1170,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Lamborghini Egoista"
+        ]
+      ]
+    ],
+    [
+      16,
+      1260,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Aventador SVJ Roadster"
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      17,
+      1350,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Countach 25th Anniversary"
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Lamborghini Aventador SV Coupé MAINPOWER trunk body part"
+        ]
+      ]
+    ],
+    [
+      18,
+      1445,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      19,
+      1540,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Lamborghini Aventador SV Coupé MAINPOWER rear body part"
+        ]
+      ]
+    ],
+    [
+      20,
+      1635,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      21,
+      1730,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ],
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Lamborghini Sesto Elemento"
+        ]
+      ]
+    ],
+    [
+      22,
+      1825,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Lamborghini Aventador SV Coupé MAINPOWER hood body part"
+        ]
+      ]
+    ],
+    [
+      23,
+      1920,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Gallardo LP 560-4"
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Lamborghini Huracán EVO Spyder NEOSTAR hood body part"
+        ]
+      ]
+    ],
+    [
+      24,
+      2020,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ],
+        [
+          "bp",
+          1,
+          "Lamborghini Huracán EVO Spyder"
+        ]
+      ]
+    ],
+    [
+      25,
+      2120,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Terzo Millennio"
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      26,
+      2220,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Miura Concept"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      27,
+      2320,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      28,
+      2425,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      29,
+      2530,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Lamborghini Asterion"
+        ]
+      ]
+    ],
+    [
+      30,
+      2640,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Veneno"
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Lamborghini Aventador SV Coupé"
+        ]
+      ]
+    ],
+    [
+      31,
+      2750,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      32,
+      2860,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Invencible"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      33,
+      2970,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini SC18"
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      34,
+      3085,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Lamborghini Huracán EVO Spyder NEOSTAR spoiler body part"
+        ]
+      ]
+    ],
+    [
+      35,
+      3200,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Lamborghini SC18"
+        ]
+      ]
+    ],
+    [
+      36,
+      3315,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Lamborghini Huracan STO"
+        ],
+        [
+          "bp",
+          1,
+          "Lamborghini Countach 25th Anniversary"
+        ]
+      ]
+    ],
+    [
+      37,
+      3430,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Lamborghini Huracán EVO Spyder NEOSTAR rear body part"
+        ]
+      ]
+    ],
+    [
+      38,
+      3550,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Lamborghini Aventador SV Coupé MAINPOWER spoiler body part"
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      39,
+      3670,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      40,
+      3790,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      41,
+      3910,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Centenario"
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Lamborghini Aventador SV Coupé NEOSTAR front body part"
+        ]
+      ]
+    ],
+    [
+      42,
+      4035,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Miura Concept"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      43,
+      4160,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Miura Concept"
+        ]
+      ],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ]
+    ],
+    [
+      44,
+      4290,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Centenario"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      45,
+      4420,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Lamborghini Veneno"
+        ]
+      ]
+    ],
+    [
+      46,
+      4550,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Revuelto"
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      47,
+      4680,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      48,
+      4810,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ],
+        [
+          "bp",
+          1,
+          "Lamborghini Countach LPI 800-4"
+        ]
+      ]
+    ],
+    [
+      49,
+      4940,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Lamborghini Huracan STO"
+        ]
+      ]
+    ],
+    [
+      50,
+      5075,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      51,
+      5210,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          4,
+          "Lamborghini Revuelto"
+        ]
+      ]
+    ],
+    [
+      52,
+      5345,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      53,
+      5480,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Countach 25th Anniversary"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      54,
+      5615,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Centenario"
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Lamborghini Huracán EVO Spyder NEOSTAR side body part"
+        ]
+      ]
+    ],
+    [
+      55,
+      5750,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      56,
+      5890,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      57,
+      6030,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      58,
+      6170,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          3,
+          "Lamborghini Invencible"
+        ]
+      ]
+    ],
+    [
+      59,
+      6310,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      60,
+      6455,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ],
+        [
+          "bp",
+          1,
+          "Lamborghini Gallardo LP 560-4"
+        ]
+      ]
+    ],
+    [
+      61,
+      6600,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      62,
+      6745,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            2,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      63,
+      6890,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Egoista"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      64,
+      7035,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Egoista"
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      65,
+      7180,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Egoista"
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      66,
+      7330,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ],
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ],
+      [
+        [
+          "bp",
+          3,
+          "Lamborghini Invencible"
+        ]
+      ]
+    ],
+    [
+      67,
+      7480,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      68,
+      7630,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      69,
+      7780,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      70,
+      7930,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Invencible"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      71,
+      8080,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      72,
+      8230,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          4,
+          49969
+        ],
+        [
+          "bp",
+          1,
+          "Lamborghini Aventador J"
+        ]
+      ]
+    ],
+    [
+      73,
+      8380,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Essenza SCV12"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      74,
+      8535,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            3,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      75,
+      8690,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ]
+    ],
+    [
+      76,
+      8845,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Countach 25th Anniversary"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      77,
+      9000,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          3,
+          "Lamborghini SC20"
+        ]
+      ]
+    ],
+    [
+      78,
+      9155,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Asterion"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      79,
+      9310,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      80,
+      9470,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Invencible"
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          4,
+          49969
+        ],
+        [
+          "bp",
+          1,
+          "Lamborghini Asterion"
+        ],
+        [
+          "bp",
+          1,
+          "Lamborghini Terzo Millennio"
+        ]
+      ]
+    ],
+    [
+      81,
+      9630,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ]
+    ],
+    [
+      82,
+      9790,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      83,
+      9950,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      84,
+      10115,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Aventador SVJ Roadster"
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Lamborghini Huracán EVO Spyder MAINPOWER hood body part"
+        ],
+        [
+          "bp",
+          1,
+          "Lamborghini Centenario"
+        ]
+      ]
+    ],
+    [
+      85,
+      10280,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini SC20"
+        ]
+      ],
+      [
+        [
+          "bp",
+          3,
+          "Lamborghini Revuelto"
+        ]
+      ]
+    ],
+    [
+      86,
+      10445,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            4,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      87,
+      10610,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      88,
+      10775,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          4,
+          49969
+        ]
+      ]
+    ],
+    [
+      89,
+      10940,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      90,
+      11110,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      91,
+      11280,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      92,
+      11450,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      93,
+      11620,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Centenario"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      94,
+      11795,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      95,
+      11970,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Lamborghini Huracán EVO Spyder NEOSTAR front body part"
+        ]
+      ]
+    ],
+    [
+      96,
+      12145,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Essenza SCV12"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          4,
+          49969
+        ],
+        [
+          "bp",
+          1,
+          "Lamborghini Gallardo LP 560-4"
+        ]
+      ]
+    ],
+    [
+      97,
+      12320,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          3,
+          "Lamborghini Huracan STO"
+        ]
+      ]
+    ],
+    [
+      98,
+      12495,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "custo",
+          1,
+          "Lamborghini Huracán EVO Spyder MAINPOWER front body part"
+        ]
+      ]
+    ],
+    [
+      99,
+      12670,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Gallardo LP 560-4"
+        ],
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      100,
+      12845,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ],
+        [
+          "season_pack",
+          1,
+          49969
+        ]
+      ],
+      [
+        [
+          "bp",
+          5,
+          "Lamborghini Huracán EVO Spyder"
+        ],
+        [
+          "tokens",
+          500,
+          "tokens"
+        ],
+        [
+          "credits",
+          1,
+          1000000
+        ]
+      ]
+    ]
+  ],
+  "_active_event": {
+    "id": "c31a9f40-7b21-4c85-9d60-1f2a6b0e2026",
+    "type": "0xD90F9B23",
+    "name": "LAMBORGHINI: RAGING BULL",
+    "start_utc": "2026-10-31T00:00:00Z",
+    "end_utc": "2026-11-30T00:00:00Z"
+  },
+  "_rotation": {
+    "sequence": 1,
+    "cycle": 1,
+    "duration_days": 30,
+    "unique_event_uuid": true
+  },
+  "_notes": [
+    "Premium lane: eight double-reward levels and two triple-reward levels; most premium levels still show one reward.",
+    "Tier 100 final premium reward: 5 blueprints for the featured car of the active season, 500 tokens and 1,000,000 credits.",
+    "To keep aggregate reward increases within 15%, 15 ordinary premium credit cells are 75,000 credits and the 13 non-final token cells are 135 tokens each.",
+    "Every season pack cell displays one supported Class B 1-star Wild Card icon; the icon is visual only and is not granted.",
+    "Server-side season packs still roll three cards from the active season three-car pool; all eight presets and unlimited rotation cycles are supported.",
+    "Five genuine Wild Card rewards are separate kind-7 inventory rewards at premium tiers 14, 38, 62, 74 and 86; they do not replace any kind-9 pack.",
+    "Legend Pass packs draw from all 20 Lamborghini cars present in the active 4.7.0d GDB. Group weights: Epic 20%, Rare 30%, Uncommon 50%; weights are split evenly among cars within each group.",
+    "Direct blueprint rewards include the wider Lamborghini roster; the level-100 featured Huracan reward is unchanged.",
+    "Season cover artwork is client-bundled and has no mutable image field in the server SeasonPass event payload; this build does not pretend to swap the cover."
+  ],
+  "_season_pack_pool": [
+    {
+      "id": 31,
+      "name": "Lamborghini Centenario",
+      "class": 4,
+      "rarity": "epic",
+      "weight": 2000
+    },
+    {
+      "id": 32,
+      "name": "Lamborghini Egoista",
+      "class": 4,
+      "rarity": "epic",
+      "weight": 2000
+    },
+    {
+      "id": 33,
+      "name": "Lamborghini Aventador SV Coupé",
+      "class": 0,
+      "rarity": "epic",
+      "weight": 2000
+    },
+    {
+      "id": 63,
+      "name": "Lamborghini Terzo Millennio",
+      "class": 4,
+      "rarity": "epic",
+      "weight": 2000
+    },
+    {
+      "id": 80,
+      "name": "Lamborghini Aventador J",
+      "class": 0,
+      "rarity": "epic",
+      "weight": 2000
+    },
+    {
+      "id": 115,
+      "name": "Lamborghini Veneno",
+      "class": 4,
+      "rarity": "epic",
+      "weight": 2000
+    },
+    {
+      "id": 118,
+      "name": "Lamborghini SC18",
+      "class": 0,
+      "rarity": "epic",
+      "weight": 2000
+    },
+    {
+      "id": 161,
+      "name": "Lamborghini Aventador SVJ Roadster",
+      "class": 0,
+      "rarity": "epic",
+      "weight": 2000
+    },
+    {
+      "id": 165,
+      "name": "Lamborghini SC20",
+      "class": 0,
+      "rarity": "epic",
+      "weight": 2000
+    },
+    {
+      "id": 191,
+      "name": "Lamborghini Countach LPI 800-4",
+      "class": 0,
+      "rarity": "epic",
+      "weight": 2000
+    },
+    {
+      "id": 34,
+      "name": "Lamborghini Asterion",
+      "class": 1,
+      "rarity": "rare",
+      "weight": 4286
+    },
+    {
+      "id": 77,
+      "name": "Lamborghini Huracán EVO Spyder",
+      "class": 1,
+      "rarity": "rare",
+      "weight": 4286
+    },
+    {
+      "id": 150,
+      "name": "Lamborghini Essenza SCV12",
+      "class": 1,
+      "rarity": "rare",
+      "weight": 4286
+    },
+    {
+      "id": 192,
+      "name": "Lamborghini Sesto Elemento",
+      "class": 1,
+      "rarity": "rare",
+      "weight": 4286
+    },
+    {
+      "id": 244,
+      "name": "Lamborghini Revuelto",
+      "class": 1,
+      "rarity": "rare",
+      "weight": 4286
+    },
+    {
+      "id": 272,
+      "name": "Lamborghini Invencible",
+      "class": 1,
+      "rarity": "rare",
+      "weight": 4285
+    },
+    {
+      "id": 275,
+      "name": "Lamborghini Huracan STO",
+      "class": 1,
+      "rarity": "rare",
+      "weight": 4285
+    },
+    {
+      "id": 114,
+      "name": "Lamborghini Gallardo LP 560-4",
+      "class": 2,
+      "rarity": "uncommon",
+      "weight": 16667
+    },
+    {
+      "id": 194,
+      "name": "Lamborghini Miura Concept",
+      "class": 2,
+      "rarity": "uncommon",
+      "weight": 16667
+    },
+    {
+      "id": 196,
+      "name": "Lamborghini Countach 25th Anniversary",
+      "class": 3,
+      "rarity": "uncommon",
+      "weight": 16666
+    }
+  ],
+  "_season_pack_pool_weights_by_rarity": {
+    "epic": 20000,
+    "rare": 30000,
+    "uncommon": 50000
+  },
+  "_premium_wildcard_rewards": [
+    {
+      "tier": 14,
+      "class": 1,
+      "star": 1,
+      "amount": 1
+    },
+    {
+      "tier": 38,
+      "class": 0,
+      "star": 1,
+      "amount": 1
+    },
+    {
+      "tier": 62,
+      "class": 2,
+      "star": 1,
+      "amount": 1
+    },
+    {
+      "tier": 74,
+      "class": 3,
+      "star": 1,
+      "amount": 1
+    },
+    {
+      "tier": 86,
+      "class": 4,
+      "star": 1,
+      "amount": 1
+    }
+  ]
+}

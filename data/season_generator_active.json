@@ -1,0 +1,14 @@
+{
+  "active_preset": "happy_new_year_red_rides_2027",
+  "event_id": "1a251878-0088-50b5-8e2f-dc876d3bcb6b",
+  "season_name": "HAPPY NEW YEAR: RED RIDES 2027",
+  "start_utc": "2026-12-06T21:42:00Z",
+  "end_utc": "2027-01-05T21:42:00Z",
+  "sequence": 5,
+  "cycle": 1,
+  "mode": "red_rides_2027",
+  "rotation_kind": "generated",
+  "generator": "season_generator.py",
+  "generator_version": 3,
+  "catalog": "gamedata/season_generator_catalog.json"
+}

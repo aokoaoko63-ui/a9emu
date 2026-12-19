@@ -1,0 +1,3 @@
+04:05:31 [TLE_RUNTIME] build=R63-TLE-FOREST-ORDER-20261126 root=/mnt/data/r63_src config=/mnt/data/r63_src/data/tle_events.json exists=True enabled=True allowed=1 source=embedded error=None accepted=1
+04:05:31 [TLE_TASKS:R63] one_event=53cb96c8-cbd1-11e7-8e37-0242ac140005-cclass-three-missions-r4 car=11 class=C objectives=3 reward_each=5; K2 counts seeded from server claims
+21:48:26 [LEGENDPASS:ARCHIVE] history snapshot migration done migrated=0 unrecoverable=0

@@ -1,0 +1,2220 @@
+{
+  "_source": "Historical official-season adaptation / deterministic branded 100-tier Legend Pass; not an original Gameloft reward table.",
+  "_important": "100 levels. Every free and premium level has a reward. Season packs remain server-opened rewards and are separate from genuine Wild Cards. Each pack grants three cards from the season pool. Reward positions are randomized deterministically by the unique season seed.",
+  "_tier_count": 100,
+  "_generator": {
+    "version": 6,
+    "preset": "happy_new_year_red_rides_2027",
+    "seed": "A9-R86-RED-RIDES-2027",
+    "main_brand": "Acura",
+    "mode": "red_rides_2027",
+    "main_prize_car": {
+      "id": 45,
+      "name": "Acura 2017 NSX",
+      "brand": "Acura"
+    },
+    "featured_car_count": 5,
+    "pack_pool_count": 10,
+    "build": "R86-HAPPY-NEW-YEAR-RED-RIDES-2027",
+    "sequence": 5,
+    "cycle": 1,
+    "class_and_rarity_mix": {
+      "featured_class_names": [
+        "D",
+        "C",
+        "B",
+        "A",
+        "S"
+      ],
+      "featured_class_ids": [
+        3,
+        2,
+        1,
+        0,
+        4
+      ],
+      "featured_stars": [
+        4,
+        4,
+        4,
+        5,
+        6
+      ]
+    },
+    "featured_stars": [
+      4,
+      4,
+      5,
+      4,
+      6
+    ]
+  },
+  "_official_inspiration": null,
+  "_season_cars": [
+    {
+      "id": 205,
+      "name": "Renault DeZir"
+    },
+    {
+      "id": 45,
+      "name": "Acura 2017 NSX"
+    },
+    {
+      "id": 22,
+      "name": "Ferrari 488 GTB"
+    },
+    {
+      "id": 80,
+      "name": "Lamborghini Aventador J"
+    },
+    {
+      "id": 57,
+      "name": "Trion Nemesis"
+    }
+  ],
+  "_season_pack_pool": [
+    {
+      "id": 205,
+      "name": "Renault DeZir",
+      "weight": 10000
+    },
+    {
+      "id": 45,
+      "name": "Acura 2017 NSX",
+      "weight": 10000
+    },
+    {
+      "id": 22,
+      "name": "Ferrari 488 GTB",
+      "weight": 10000
+    },
+    {
+      "id": 80,
+      "name": "Lamborghini Aventador J",
+      "weight": 10000
+    },
+    {
+      "id": 57,
+      "name": "Trion Nemesis",
+      "weight": 10000
+    },
+    {
+      "id": 132,
+      "name": "Ferrari F40",
+      "weight": 10000
+    },
+    {
+      "id": 134,
+      "name": "Ferrari 599XX Evo",
+      "weight": 10000
+    },
+    {
+      "id": 133,
+      "name": "Ferrari Enzo Ferrari",
+      "weight": 10000
+    },
+    {
+      "id": 24,
+      "name": "Ferrari FXX K",
+      "weight": 10000
+    },
+    {
+      "id": 122,
+      "name": "Chevrolet Corvette Stingray",
+      "weight": 10000
+    }
+  ],
+  "_bonus_blueprint_drops": {
+    "free": {
+      "tier": 49,
+      "car": "Renault DeZir",
+      "id": 205
+    },
+    "premium": [
+      {
+        "tier": 35,
+        "car": "Ferrari 488 GTB",
+        "id": 22
+      },
+      {
+        "tier": 78,
+        "car": "Trion Nemesis",
+        "id": 57
+      }
+    ]
+  },
+  "_reward_balance": {
+    "free": {
+      "direct_blueprints": 36,
+      "credits": 700000,
+      "tokens": 0,
+      "import_packs": 3,
+      "season_packs": 2
+    },
+    "premium": {
+      "direct_blueprints": 84,
+      "wildcard_cards": 5,
+      "credits": 4125000,
+      "tokens": 2255,
+      "every_tier_occupied": true,
+      "season_packs": 56,
+      "cards_per_pack": 3,
+      "total_pack_cards": 168,
+      "import_packs": 4,
+      "cosmetics": 0
+    },
+    "total_claimable_credits": 4825000,
+    "premium_reward_entries": 119,
+    "premium_multi_reward_tiers": 17,
+    "premium_double_reward_tiers": [
+      8,
+      25,
+      30,
+      35,
+      36,
+      40,
+      47,
+      61,
+      70,
+      72,
+      75,
+      77,
+      78,
+      88,
+      89
+    ],
+    "premium_triple_reward_tiers": [
+      44,
+      100
+    ],
+    "wildcard_cards": 5,
+    "final_tier": {
+      "tier": 100,
+      "featured_car_blueprints": 5,
+      "car": "Acura 2017 NSX",
+      "tokens": 2027,
+      "credits": 1000000
+    },
+    "card_pool_weights": {
+      "205": 10000,
+      "45": 10000,
+      "22": 10000,
+      "80": 10000,
+      "57": 10000,
+      "132": 10000,
+      "134": 10000,
+      "133": 10000,
+      "24": 10000,
+      "122": 10000
+    },
+    "pack_pool_car_count": 10,
+    "featured_car_count": 5,
+    "random_off_theme_blueprint_drops": 0,
+    "randomized_pack_tiers": [
+      4,
+      13,
+      21,
+      45,
+      48,
+      50,
+      52,
+      56,
+      67,
+      79,
+      85,
+      98
+    ]
+  },
+  "tiers": [
+    [
+      1,
+      0,
+      [
+        [
+          "bp",
+          1,
+          "Renault DeZir"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Acura 2017 NSX"
+        ]
+      ]
+    ],
+    [
+      2,
+      60,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      3,
+      120,
+      [
+        [
+          "bp",
+          1,
+          "Ferrari 488 GTB"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      4,
+      180,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Aventador J"
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          4,
+          49969
+        ]
+      ]
+    ],
+    [
+      5,
+      240,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Trion Nemesis"
+        ]
+      ]
+    ],
+    [
+      6,
+      300,
+      [
+        [
+          "bp",
+          1,
+          "Renault DeZir"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      7,
+      360,
+      [
+        [
+          "bp",
+          1,
+          "Acura 2017 NSX"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Ferrari 488 GTB"
+        ]
+      ]
+    ],
+    [
+      8,
+      424,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Aventador J"
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            3,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      9,
+      488,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ]
+    ],
+    [
+      10,
+      551,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Trion Nemesis"
+        ]
+      ]
+    ],
+    [
+      11,
+      615,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      12,
+      679,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      13,
+      742,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      14,
+      810,
+      [
+        [
+          "bp",
+          1,
+          "Renault DeZir"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Acura 2017 NSX"
+        ]
+      ]
+    ],
+    [
+      15,
+      878,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Ferrari 488 GTB"
+        ]
+      ]
+    ],
+    [
+      16,
+      945,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Lamborghini Aventador J"
+        ]
+      ]
+    ],
+    [
+      17,
+      1012,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Trion Nemesis"
+        ]
+      ]
+    ],
+    [
+      18,
+      1084,
+      [
+        [
+          "bp",
+          1,
+          "Renault DeZir"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      19,
+      1155,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Acura 2017 NSX"
+        ]
+      ]
+    ],
+    [
+      20,
+      1226,
+      [
+        [
+          "bp",
+          1,
+          "Ferrari 488 GTB"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      21,
+      1298,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Aventador J"
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          4,
+          49969
+        ]
+      ]
+    ],
+    [
+      22,
+      1369,
+      [
+        [
+          "bp",
+          1,
+          "Trion Nemesis"
+        ],
+        [
+          "season_pack",
+          1,
+          49969
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      23,
+      1440,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      24,
+      1515,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      25,
+      1590,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Renault DeZir"
+        ],
+        [
+          "bp",
+          1,
+          "Acura 2017 NSX"
+        ]
+      ]
+    ],
+    [
+      26,
+      1665,
+      [
+        [
+          "bp",
+          1,
+          "Ferrari 488 GTB"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      27,
+      1740,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Aventador J"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      28,
+      1819,
+      [
+        [
+          "bp",
+          1,
+          "Trion Nemesis"
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      29,
+      1898,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      30,
+      1980,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Renault DeZir"
+        ],
+        [
+          "bp",
+          1,
+          "Acura 2017 NSX"
+        ]
+      ]
+    ],
+    [
+      31,
+      2062,
+      [
+        [
+          "bp",
+          1,
+          "Ferrari 488 GTB"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      32,
+      2145,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ]
+    ],
+    [
+      33,
+      2228,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ],
+        [
+          "season_pack",
+          1,
+          49969
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Lamborghini Aventador J"
+        ]
+      ]
+    ],
+    [
+      34,
+      2314,
+      [
+        [
+          "bp",
+          1,
+          "Trion Nemesis"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      35,
+      2400,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Renault DeZir"
+        ],
+        [
+          "bp",
+          1,
+          "Acura 2017 NSX"
+        ]
+      ]
+    ],
+    [
+      36,
+      2486,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ],
+        [
+          "bp",
+          1,
+          "Ferrari 488 GTB"
+        ]
+      ]
+    ],
+    [
+      37,
+      2572,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Aventador J"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      38,
+      2662,
+      [
+        [
+          "bp",
+          1,
+          "Trion Nemesis"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      39,
+      2752,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      40,
+      2842,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Renault DeZir"
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      41,
+      2932,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Acura 2017 NSX"
+        ]
+      ]
+    ],
+    [
+      42,
+      3026,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      43,
+      3120,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      44,
+      3218,
+      [
+        [
+          "bp",
+          1,
+          "Ferrari 488 GTB"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Lamborghini Aventador J"
+        ],
+        [
+          "bp",
+          1,
+          "Trion Nemesis"
+        ],
+        [
+          "bp",
+          1,
+          "Renault DeZir"
+        ]
+      ]
+    ],
+    [
+      45,
+      3315,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      46,
+      3412,
+      [
+        [
+          "bp",
+          1,
+          "Acura 2017 NSX"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Ferrari 488 GTB"
+        ]
+      ]
+    ],
+    [
+      47,
+      3510,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Lamborghini Aventador J"
+        ],
+        [
+          "bp",
+          1,
+          "Trion Nemesis"
+        ]
+      ]
+    ],
+    [
+      48,
+      3608,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          4,
+          49969
+        ]
+      ]
+    ],
+    [
+      49,
+      3705,
+      [
+        [
+          "bp",
+          1,
+          "Renault DeZir"
+        ],
+        [
+          "bp",
+          1,
+          "Acura 2017 NSX"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      50,
+      3806,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      51,
+      3908,
+      [
+        [
+          "bp",
+          1,
+          "Ferrari 488 GTB"
+        ]
+      ],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ]
+    ],
+    [
+      52,
+      4009,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      53,
+      4110,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Lamborghini Aventador J"
+        ]
+      ]
+    ],
+    [
+      54,
+      4211,
+      [
+        [
+          "bp",
+          1,
+          "Trion Nemesis"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      55,
+      4312,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      56,
+      4418,
+      [
+        [
+          "bp",
+          1,
+          "Renault DeZir"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      57,
+      4522,
+      [
+        [
+          "bp",
+          1,
+          "Acura 2017 NSX"
+        ]
+      ],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ]
+    ],
+    [
+      58,
+      4628,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Ferrari 488 GTB"
+        ]
+      ]
+    ],
+    [
+      59,
+      4732,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Aventador J"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      60,
+      4841,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Trion Nemesis"
+        ]
+      ]
+    ],
+    [
+      61,
+      4950,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            2,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      62,
+      5059,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Renault DeZir"
+        ]
+      ]
+    ],
+    [
+      63,
+      5168,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      64,
+      5276,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      65,
+      5385,
+      [
+        [
+          "bp",
+          1,
+          "Acura 2017 NSX"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Ferrari 488 GTB"
+        ]
+      ]
+    ],
+    [
+      66,
+      5498,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      67,
+      5610,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Aventador J"
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      68,
+      5722,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      69,
+      5835,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      70,
+      5948,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            4,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      71,
+      6060,
+      [
+        [
+          "bp",
+          1,
+          "Trion Nemesis"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      72,
+      6172,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Renault DeZir"
+        ],
+        [
+          "bp",
+          1,
+          "Acura 2017 NSX"
+        ]
+      ]
+    ],
+    [
+      73,
+      6285,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      74,
+      6401,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      75,
+      6518,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ],
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Ferrari 488 GTB"
+        ],
+        [
+          "bp",
+          1,
+          "Lamborghini Aventador J"
+        ]
+      ]
+    ],
+    [
+      76,
+      6634,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Trion Nemesis"
+        ]
+      ]
+    ],
+    [
+      77,
+      6750,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Renault DeZir"
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      78,
+      6866,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ],
+        [
+          "bp",
+          1,
+          "Acura 2017 NSX"
+        ]
+      ]
+    ],
+    [
+      79,
+      6982,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          4,
+          49969
+        ]
+      ]
+    ],
+    [
+      80,
+      7102,
+      [
+        [
+          "bp",
+          1,
+          "Ferrari 488 GTB"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Lamborghini Aventador J"
+        ]
+      ]
+    ],
+    [
+      81,
+      7222,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      82,
+      7342,
+      [
+        [
+          "bp",
+          1,
+          "Trion Nemesis"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Renault DeZir"
+        ]
+      ]
+    ],
+    [
+      83,
+      7462,
+      [
+        [
+          "bp",
+          1,
+          "Acura 2017 NSX"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      84,
+      7586,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      85,
+      7710,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      86,
+      7834,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      87,
+      7958,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      88,
+      8081,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ],
+        [
+          "bp",
+          1,
+          "Ferrari 488 GTB"
+        ]
+      ]
+    ],
+    [
+      89,
+      8205,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Aventador J"
+        ],
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ],
+        [
+          "bp",
+          1,
+          "Trion Nemesis"
+        ]
+      ]
+    ],
+    [
+      90,
+      8332,
+      [
+        [
+          "bp",
+          1,
+          "Renault DeZir"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Acura 2017 NSX"
+        ]
+      ]
+    ],
+    [
+      91,
+      8460,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Ferrari 488 GTB"
+        ]
+      ]
+    ],
+    [
+      92,
+      8588,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Lamborghini Aventador J"
+        ]
+      ]
+    ],
+    [
+      93,
+      8715,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          1,
+          "Trion Nemesis"
+        ]
+      ]
+    ],
+    [
+      94,
+      8846,
+      [
+        [
+          "bp",
+          1,
+          "Renault DeZir"
+        ]
+      ],
+      [
+        [
+          "bp",
+          1,
+          "Acura 2017 NSX"
+        ]
+      ]
+    ],
+    [
+      95,
+      8978,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      96,
+      9109,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          1,
+          "Ferrari 488 GTB"
+        ]
+      ]
+    ],
+    [
+      97,
+      9240,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      98,
+      9371,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      99,
+      9502,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ],
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      100,
+      9634,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          5,
+          "Lamborghini Aventador J"
+        ],
+        [
+          "tokens",
+          2027,
+          "tokens"
+        ],
+        [
+          "credits",
+          1,
+          1000000
+        ]
+      ]
+    ]
+  ],
+  "_active_event": {
+    "id": "1a251878-0088-50b5-8e2f-dc876d3bcb6b",
+    "type": "0xD90F9B23",
+    "name": "HAPPY NEW YEAR: RED RIDES 2027",
+    "start_utc": "2026-12-06T21:42:00Z",
+    "end_utc": "2027-01-05T21:42:00Z"
+  },
+  "_rotation": {
+    "sequence": 5,
+    "cycle": 1,
+    "duration_days": 30,
+    "unique_event_uuid": true,
+    "next_mode": "official_random",
+    "alternation": "official_then_generated_then_official"
+  },
+  "_notes": [
+    "R86 HAPPY NEW YEAR: RED RIDES 2027: same active 30-day season window and event UUID as R85, preserving current pass progress.",
+    "Featured car previews use red vehicles only: Renault DeZir (D, 4 stars), Acura 2017 NSX (C, 4), Ferrari 488 GTB (B, 4), Lamborghini Aventador J (A, 5), Trion Nemesis (S, 6).",
+    "Every featured car ID and the full ten-car pack pool were checked against the R84 business GDB.",
+    "Season pack pool contains only vehicles whose Asphalt 9 preview images show red bodywork; no white/gray previous-season models remain.",
+    "All direct blueprint rewards in both tracks are remapped to the five featured red cars; quantities and tier positions are preserved.",
+    "All 100 XP thresholds retain the R85 75-percent scaling; race XP awards remain unchanged.",
+    "Legend Pass remains 1250 tokens for this event UUID only; the permanent base price remains 1500.",
+    "R87 one-season bonus: tier 100 premium lane grants 2027 tokens instead of 500; no other tier, free-lane reward, other season, pass pricing, event UUID, or season window is changed."
+  ]
+}

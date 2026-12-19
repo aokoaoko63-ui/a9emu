@@ -1,0 +1,3495 @@
+{
+  "active_season": "halloween_haunted_garage",
+  "generator_version": 3,
+  "legacy_client_tiers": 50,
+  "official_inspirations": [
+    {
+      "key": "porsche_season_2020",
+      "official_name": "Porsche Season: Ferdinand’s Legacy",
+      "season_name": "PORSCHE SEASON: FERDINAND’S LEGACY",
+      "year": 2020,
+      "official_period": "2020-03-18/2020-05-07",
+      "native_tier_count": 50,
+      "official_featured_car": "Porsche Taycan Turbo S",
+      "main_brand": "Porsche",
+      "local_cars": [
+        111,
+        108,
+        112,
+        109,
+        110
+      ],
+      "car_names": [
+        "Porsche Taycan Turbo S",
+        "Porsche 718 Cayman GT4 Clubsport",
+        "Porsche 911 GT1 Evolution",
+        "Porsche 911 GT2 RS Clubsport",
+        "Porsche Carrera GT"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "lamborghini_season_2020",
+      "official_name": "Lamborghini Season",
+      "season_name": "LAMBORGHINI SEASON",
+      "year": 2020,
+      "official_period": "2020-05-07/2020-07-01",
+      "native_tier_count": 50,
+      "official_featured_car": "Lamborghini Gallardo LP 560-4",
+      "main_brand": "Lamborghini",
+      "local_cars": [
+        114,
+        33,
+        118,
+        113,
+        115
+      ],
+      "car_names": [
+        "Lamborghini Gallardo LP 560-4",
+        "Lamborghini Aventador SV Coupé",
+        "Lamborghini SC18",
+        "Lamborghini Sián FKP 37",
+        "Lamborghini Veneno"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "american_season_2020",
+      "official_name": "American Season",
+      "season_name": "AMERICAN SEASON",
+      "year": 2020,
+      "official_period": "2020-07-02/2020-08-27",
+      "native_tier_count": 50,
+      "official_featured_car": "Chevrolet Corvette Stingray",
+      "main_brand": "Chevrolet",
+      "local_cars": [
+        122,
+        120,
+        121,
+        123,
+        119
+      ],
+      "car_names": [
+        "Chevrolet Corvette Stingray",
+        "BXR Bailey Blade GT1",
+        "Chevrolet Corvette C7.R",
+        "Ford GT MK II",
+        "SSC Tuatara"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "british_season_2020",
+      "official_name": "British Season",
+      "season_name": "BRITISH SEASON",
+      "year": 2020,
+      "official_period": "2020-08-28/2020-10-22",
+      "native_tier_count": 50,
+      "official_featured_car": "Bentley Mulliner Bacalar",
+      "main_brand": "Bentley",
+      "local_cars": [
+        128,
+        82,
+        35,
+        92,
+        96
+      ],
+      "car_names": [
+        "Bentley Mulliner Bacalar",
+        "Ginetta G60",
+        "McLaren P1",
+        "Aston Martin Vantage GT12",
+        "Aston Martin DBS Superleggera"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "ferrari_season_2020",
+      "official_name": "Ferrari Season",
+      "season_name": "FERRARI SEASON",
+      "year": 2020,
+      "official_period": "2020-10-22/2020-12-16",
+      "native_tier_count": 50,
+      "official_featured_car": "Ferrari Enzo Ferrari",
+      "main_brand": "Ferrari",
+      "local_cars": [
+        133,
+        66,
+        22,
+        21,
+        23
+      ],
+      "car_names": [
+        "Ferrari Enzo Ferrari",
+        "Ferrari J50",
+        "Ferrari 488 GTB",
+        "Ferrari F12tdf",
+        "Ferrari LaFerrari"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "full_throttle_2020",
+      "official_name": "Full Throttle Season",
+      "season_name": "FULL THROTTLE SEASON",
+      "year": 2020,
+      "official_period": "2020-12-16/2021-02-11",
+      "native_tier_count": 50,
+      "official_featured_car": "Apollo Intensa Emozione",
+      "main_brand": "Apollo",
+      "local_cars": [
+        139,
+        73,
+        137,
+        141,
+        140
+      ],
+      "car_names": [
+        "Apollo Intensa Emozione",
+        "Vencer Sarthe",
+        "Citroën GT by Citroën",
+        "Peugeot Onyx",
+        "Bugatti Divo"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "fire_and_lightning_2021",
+      "official_name": "Fire and Lightning Season",
+      "season_name": "FIRE AND LIGHTNING SEASON",
+      "year": 2021,
+      "official_period": "2021-02-12/2021-04-07",
+      "native_tier_count": 50,
+      "official_featured_car": "NIO EP9",
+      "main_brand": "NIO",
+      "local_cars": [
+        145,
+        8,
+        54,
+        53
+      ],
+      "car_names": [
+        "NIO EP9",
+        "Aston Martin Vulcan",
+        "Pagani Huayra BC",
+        "Porsche 918 Spyder"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "italian_season_2021",
+      "official_name": "Italian Season",
+      "season_name": "ITALIAN SEASON",
+      "year": 2021,
+      "official_period": "2021-04-08/2021-06-02",
+      "native_tier_count": 50,
+      "official_featured_car": "Lamborghini Murciélago LP 640 Roadster",
+      "main_brand": "Lamborghini",
+      "local_cars": [
+        116,
+        118,
+        150,
+        23,
+        21
+      ],
+      "car_names": [
+        "Lamborghini Murciélago LP 640 Roadster",
+        "Lamborghini SC18",
+        "Lamborghini Essenza SCV12",
+        "Ferrari LaFerrari",
+        "Ferrari F12tdf"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "european_season_2021",
+      "official_name": "European Season",
+      "season_name": "EUROPEAN SEASON",
+      "year": 2021,
+      "official_period": "2021-06-03/2021-07-29",
+      "native_tier_count": 50,
+      "official_featured_car": "Aston Martin Victor",
+      "main_brand": "Aston Martin",
+      "local_cars": [
+        159,
+        29,
+        109,
+        100,
+        92
+      ],
+      "car_names": [
+        "Aston Martin Victor",
+        "Jaguar F-Type SVR",
+        "Porsche 911 GT2 RS Clubsport",
+        "McLaren F1 LM",
+        "Aston Martin Vantage GT12"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "heatwave_season_2021",
+      "official_name": "Heatwave Season",
+      "season_name": "HEATWAVE SEASON",
+      "year": 2021,
+      "official_period": "2021-07-29/2021-09-23",
+      "native_tier_count": 50,
+      "official_featured_car": "McLaren Elva",
+      "main_brand": "McLaren",
+      "local_cars": [
+        164,
+        156,
+        165,
+        93,
+        163
+      ],
+      "car_names": [
+        "McLaren Elva",
+        "Aston Martin V12 Speedster",
+        "Lamborghini SC20",
+        "Porsche 911 GT3 RS",
+        "Pagani Zonda HP Barchetta"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "electric_season_2021",
+      "official_name": "Electric Season",
+      "season_name": "ELECTRIC SEASON",
+      "year": 2021,
+      "official_period": "2021-09-23/2021-11-17",
+      "native_tier_count": 50,
+      "official_featured_car": "Renault TreZor",
+      "main_brand": "Renault",
+      "local_cars": [
+        171,
+        111,
+        167,
+        168,
+        166
+      ],
+      "car_names": [
+        "Renault TreZor",
+        "Porsche Taycan Turbo S",
+        "Volkswagen I.D. R",
+        "Drako GTE",
+        "RAESR Tachyon Speed"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "black_friday_2021",
+      "official_name": "Black Friday",
+      "season_name": "BLACK FRIDAY",
+      "year": 2021,
+      "official_period": "2021-11-17/2021-12-16",
+      "native_tier_count": 25,
+      "official_featured_car": "Automobili Pininfarina Battista",
+      "main_brand": "Pininfarina",
+      "local_cars": [
+        97,
+        100,
+        155,
+        148,
+        104
+      ],
+      "car_names": [
+        "Pininfarina Battista",
+        "McLaren F1 LM",
+        "Volkswagen W12 Coupé",
+        "Pagani Imola",
+        "Rimac Nevera"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "festive_season_2021",
+      "official_name": "Festive Season",
+      "season_name": "FESTIVE SEASON",
+      "year": 2021,
+      "official_period": "2021-12-16/2022-02-11",
+      "native_tier_count": 50,
+      "official_featured_car": "Arash AF10",
+      "main_brand": "Arash",
+      "local_cars": [
+        175,
+        174,
+        173,
+        172,
+        176
+      ],
+      "car_names": [
+        "Arash AF10",
+        "Saleen S1",
+        "Nissan GT-R50 by Italdesign",
+        "SCG 007S",
+        "Pagani Zonda R"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "british_tour_2022",
+      "official_name": "British Tour Season",
+      "season_name": "BRITISH TOUR SEASON",
+      "year": 2022,
+      "official_period": "2022-02-10/2022-04-07",
+      "native_tier_count": 50,
+      "official_featured_car": "Aston Martin One-77",
+      "main_brand": "Aston Martin",
+      "local_cars": [
+        180,
+        184,
+        182,
+        183,
+        181
+      ],
+      "car_names": [
+        "Aston Martin One-77",
+        "Lotus Emira",
+        "McLaren GT",
+        "McLaren Senna GTR",
+        "Jaguar XJ220S TWR"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "new_breed_rivals_2022",
+      "official_name": "New Breed Rivals Season",
+      "season_name": "NEW BREED RIVALS SEASON",
+      "year": 2022,
+      "official_period": "2022-04-07/2022-06-02",
+      "native_tier_count": 50,
+      "official_featured_car": "Puritalia Berlinetta",
+      "main_brand": "Puritalia",
+      "local_cars": [
+        188,
+        190,
+        189,
+        186,
+        187
+      ],
+      "car_names": [
+        "Puritalia Berlinetta",
+        "Bolwell MK X Nagari 500",
+        "Brabham BT62",
+        "Tushek TS 900 Racer Pro",
+        "Arash AF8 Falcon Edition"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "raging_bull_2022",
+      "official_name": "Raging Bull Season",
+      "season_name": "RAGING BULL SEASON",
+      "year": 2022,
+      "official_period": "2022-06-02/2022-07-07",
+      "native_tier_count": 50,
+      "official_featured_car": "Lamborghini Countach LPI 800-4",
+      "main_brand": "Lamborghini",
+      "local_cars": [
+        191,
+        194,
+        193,
+        195,
+        192
+      ],
+      "car_names": [
+        "Lamborghini Countach LPI 800-4",
+        "Lamborghini Miura Concept",
+        "Lamborghini Reventón Roadster",
+        "Lamborghini Diablo GT",
+        "Lamborghini Sesto Elemento"
+      ],
+      "substitution_note": "This is the genuine 2022 Raging Bull Season Pass theme. The original featured the Countach LPI 800-4; the legacy server adapts it to 100 tiers."
+    },
+    {
+      "key": "fourth_anniversary_2022",
+      "official_name": "4th Anniversary!",
+      "season_name": "4TH ANNIVERSARY!",
+      "year": 2022,
+      "official_period": "2022-07-06/2022-07-27",
+      "native_tier_count": 25,
+      "official_featured_car": "Lamborghini Countach 25th Anniversary",
+      "main_brand": "Lamborghini",
+      "local_cars": [
+        196,
+        155,
+        154,
+        177,
+        169
+      ],
+      "car_names": [
+        "Lamborghini Countach 25th Anniversary",
+        "Volkswagen W12 Coupé",
+        "Aston Martin Valkyrie",
+        "Naran Hyper Coupe",
+        "Rimac Concept One"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "bring_the_heat_2022",
+      "official_name": "Bring the Heat Season",
+      "season_name": "BRING THE HEAT SEASON",
+      "year": 2022,
+      "official_period": "2022-07-27/2022-09-14",
+      "native_tier_count": 50,
+      "official_featured_car": "Bentley Continental GT Speed (2021)",
+      "main_brand": "Bentley",
+      "local_cars": [
+        199,
+        163,
+        201,
+        176,
+        106
+      ],
+      "car_names": [
+        "Bentley Continental GT Speed (2021)",
+        "Pagani Zonda HP Barchetta",
+        "Bugatti EB110",
+        "Pagani Zonda R",
+        "Lotus Evija"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "ferrari_experience_2022",
+      "official_name": "Ferrari Experience Season",
+      "season_name": "FERRARI EXPERIENCE SEASON",
+      "year": 2022,
+      "official_period": "2022-09-14/2022-10-06",
+      "native_tier_count": 25,
+      "official_featured_car": "Ferrari Monza SP1",
+      "main_brand": "Ferrari",
+      "local_cars": [
+        204,
+        133,
+        135,
+        130,
+        22
+      ],
+      "car_names": [
+        "Ferrari Monza SP1",
+        "Ferrari Enzo Ferrari",
+        "Ferrari 488 Challenge EVO",
+        "Ferrari SF90 Stradale",
+        "Ferrari 488 GTB"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "around_the_world_2022",
+      "official_name": "Around the World Season",
+      "season_name": "AROUND THE WORLD SEASON",
+      "year": 2022,
+      "official_period": "2022-10-05/2022-11-17",
+      "native_tier_count": 50,
+      "official_featured_car": "Jaguar XE SV Project 8",
+      "main_brand": "Jaguar",
+      "local_cars": [
+        209,
+        125,
+        143,
+        51,
+        185
+      ],
+      "car_names": [
+        "Jaguar XE SV Project 8",
+        "Jaguar C-X75",
+        "Infiniti Project Black S",
+        "Nissan GT-R Nismo",
+        "Vision 1789"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "noir_black_friday_2022",
+      "official_name": "Noir Black Friday",
+      "season_name": "NOIR BLACK FRIDAY",
+      "year": 2022,
+      "official_period": "2022-11-17/2022-12-14",
+      "native_tier_count": 25,
+      "official_featured_car": "Infiniti Project Black S",
+      "main_brand": "Infiniti",
+      "local_cars": [
+        143,
+        144,
+        104,
+        97,
+        86
+      ],
+      "car_names": [
+        "Infiniti Project Black S",
+        "Aspark Owl",
+        "Rimac Nevera",
+        "Pininfarina Battista",
+        "Koenigsegg Jesko"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "winterfest_2022",
+      "official_name": "Winterfest Season",
+      "season_name": "WINTERFEST SEASON",
+      "year": 2022,
+      "official_period": "2022-12-14/2023-01-11",
+      "native_tier_count": 25,
+      "official_featured_car": "Porsche Boxster 25th",
+      "main_brand": "Porsche",
+      "local_cars": [
+        218,
+        111,
+        41,
+        110,
+        251
+      ],
+      "car_names": [
+        "Porsche Boxster 25th",
+        "Porsche Taycan Turbo S",
+        "Porsche 718 Cayman",
+        "Porsche Carrera GT",
+        "Porsche 935 (2019)"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "lunar_new_year_2023",
+      "official_name": "Lunar New Year Season",
+      "season_name": "LUNAR NEW YEAR SEASON",
+      "year": 2023,
+      "official_period": "2023-01-11/2023-02-08",
+      "native_tier_count": 25,
+      "official_featured_car": "NIO EP9",
+      "main_brand": "NIO",
+      "local_cars": [
+        145,
+        144,
+        178,
+        176,
+        86
+      ],
+      "car_names": [
+        "NIO EP9",
+        "Aspark Owl",
+        "Koenigsegg Gemera",
+        "Pagani Zonda R",
+        "Koenigsegg Jesko"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "city_of_lights_2023",
+      "official_name": "City of Lights Season",
+      "season_name": "CITY OF LIGHTS SEASON",
+      "year": 2023,
+      "official_period": "2023-02-08/2023-03-08",
+      "native_tier_count": 25,
+      "official_featured_car": "Donkervoort D8 GTO Individual Series",
+      "main_brand": "Donkervoort",
+      "local_cars": [
+        227,
+        172,
+        185,
+        114,
+        242
+      ],
+      "car_names": [
+        "Donkervoort D8 GTO Individual Series",
+        "SCG 007S",
+        "Vision 1789",
+        "Lamborghini Gallardo LP 560-4",
+        "Kepler Motion"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "sakura_spring_2023",
+      "official_name": "Sakura Spring Season",
+      "season_name": "SAKURA SPRING SEASON",
+      "year": 2023,
+      "official_period": "2023-03-08/2023-04-05",
+      "native_tier_count": 25,
+      "official_featured_car": "Ferrari F50",
+      "main_brand": "Ferrari",
+      "local_cars": [
+        225,
+        195,
+        226,
+        224,
+        109
+      ],
+      "car_names": [
+        "Ferrari F50",
+        "Lamborghini Diablo GT",
+        "McLaren 600LT Spider",
+        "Mercedes-AMG GT Black Series",
+        "Porsche 911 GT2 RS Clubsport"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "european_season_2023",
+      "official_name": "2023 European Season",
+      "season_name": "2023 EUROPEAN SEASON",
+      "year": 2023,
+      "official_period": "2023-04-06/2023-05-03",
+      "native_tier_count": 25,
+      "official_featured_car": "Kepler Motion",
+      "main_brand": "Kepler",
+      "local_cars": [
+        242,
+        243,
+        157,
+        199,
+        93
+      ],
+      "car_names": [
+        "Kepler Motion",
+        "FV Frangivento Sorpasso GT3",
+        "Zenvo TSR-S",
+        "Bentley Continental GT Speed (2021)",
+        "Porsche 911 GT3 RS"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "european_season_2_2023",
+      "official_name": "2023 European Season 2",
+      "season_name": "2023 EUROPEAN SEASON 2",
+      "year": 2023,
+      "official_period": "2023-05-03/2023-05-31",
+      "native_tier_count": 25,
+      "official_featured_car": "KTM X-Bow GTX",
+      "main_brand": "KTM",
+      "local_cars": [
+        240,
+        159,
+        201,
+        187,
+        192
+      ],
+      "car_names": [
+        "KTM X-Bow GTX",
+        "Aston Martin Victor",
+        "Bugatti EB110",
+        "Arash AF8 Falcon Edition",
+        "Lamborghini Sesto Elemento"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "wanderlust_2023",
+      "official_name": "Wanderlust Season",
+      "season_name": "WANDERLUST SEASON",
+      "year": 2023,
+      "official_period": "2023-06-01/2023-06-28",
+      "native_tier_count": 25,
+      "official_featured_car": "BMW M4 GT3",
+      "main_brand": "BMW",
+      "local_cars": [
+        253,
+        194,
+        146,
+        252,
+        166
+      ],
+      "car_names": [
+        "BMW M4 GT3",
+        "Lamborghini Miura Concept",
+        "Acura NSX GT3 EVO",
+        "Porsche Panamera Turbo S",
+        "RAESR Tachyon Speed"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "fifth_anniversary_2023",
+      "official_name": "Fifth Anniversary Season",
+      "season_name": "FIFTH ANNIVERSARY SEASON",
+      "year": 2023,
+      "official_period": "2023-06-28/2023-07-26",
+      "native_tier_count": 25,
+      "official_featured_car": "Mercedes-Benz CLK GTR AMG",
+      "main_brand": "Mercedes-Benz",
+      "local_cars": [
+        250,
+        203,
+        100,
+        176,
+        154
+      ],
+      "car_names": [
+        "Mercedes-Benz CLK GTR AMG",
+        "Pagani Huayra R",
+        "McLaren F1 LM",
+        "Pagani Zonda R",
+        "Aston Martin Valkyrie"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "racing_through_fire_2023",
+      "official_name": "Racing through Fire Season",
+      "season_name": "RACING THROUGH FIRE SEASON",
+      "year": 2023,
+      "official_period": "2023-07-26/2023-08-23",
+      "native_tier_count": 25,
+      "official_featured_car": "Jaguar XJR-15",
+      "main_brand": "Jaguar",
+      "local_cars": [
+        256,
+        246,
+        181,
+        125,
+        209
+      ],
+      "car_names": [
+        "Jaguar XJR-15",
+        "Jaguar XJR-9",
+        "Jaguar XJ220S TWR",
+        "Jaguar C-X75",
+        "Jaguar XE SV Project 8"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "hall_of_flames_2023",
+      "official_name": "Hall of Flames Season",
+      "season_name": "HALL OF FLAMES SEASON",
+      "year": 2023,
+      "official_period": "2023-07-26/2023-08-23",
+      "native_tier_count": 25,
+      "official_featured_car": "No separately documented pass car",
+      "main_brand": "Pagani",
+      "local_cars": [
+        163,
+        203,
+        150,
+        214,
+        200
+      ],
+      "car_names": [
+        "Pagani Zonda HP Barchetta",
+        "Pagani Huayra R",
+        "Lamborghini Essenza SCV12",
+        "Bugatti Bolide",
+        "Bugatti Centodieci"
+      ],
+      "substitution_note": "The Season Pass archive lists this parallel season but does not identify a single featured pass car; this is a GDB-backed fire-themed roster."
+    },
+    {
+      "key": "new_tech_2023",
+      "official_name": "New Tech Season",
+      "season_name": "NEW TECH SEASON",
+      "year": 2023,
+      "official_period": "2023-09-26/2023-10-25",
+      "native_tier_count": 25,
+      "official_featured_car": "McLaren Artura",
+      "main_brand": "McLaren",
+      "local_cars": [
+        266,
+        220,
+        106,
+        254,
+        144
+      ],
+      "car_names": [
+        "McLaren Artura",
+        "Ares S1",
+        "Lotus Evija",
+        "De Tomaso P72",
+        "Aspark Owl"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "new_tech_reloaded_2023",
+      "official_name": "New Tech Reloaded Season",
+      "season_name": "NEW TECH RELOADED SEASON",
+      "year": 2023,
+      "official_period": "2023-10-25/2023-11-22",
+      "native_tier_count": 25,
+      "official_featured_car": "McLaren Artura",
+      "main_brand": "McLaren",
+      "local_cars": [
+        266,
+        182,
+        135,
+        172,
+        263
+      ],
+      "car_names": [
+        "McLaren Artura",
+        "McLaren GT",
+        "Ferrari 488 Challenge EVO",
+        "SCG 007S",
+        "Rimac Concept S"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "black_friday_2023",
+      "official_name": "2023 Black Friday Season",
+      "season_name": "2023 BLACK FRIDAY SEASON",
+      "year": 2023,
+      "official_period": "2023-11-22/2023-12-13",
+      "native_tier_count": 25,
+      "official_featured_car": "Maserati MC20",
+      "main_brand": "Maserati",
+      "local_cars": [
+        265,
+        241,
+        98,
+        169,
+        12
+      ],
+      "car_names": [
+        "Maserati MC20",
+        "Maserati MC12",
+        "Techrules AT96 Track Version",
+        "Rimac Concept One",
+        "Bugatti Chiron"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "festive_sparks_2023",
+      "official_name": "Festive Sparks Season",
+      "season_name": "FESTIVE SPARKS SEASON",
+      "year": 2023,
+      "official_period": "2023-12-13/2024-01-24",
+      "native_tier_count": 50,
+      "official_featured_car": "Lamborghini Invencible",
+      "main_brand": "Lamborghini",
+      "local_cars": [
+        272,
+        244,
+        192,
+        275,
+        191
+      ],
+      "car_names": [
+        "Lamborghini Invencible",
+        "Lamborghini Revuelto",
+        "Lamborghini Sesto Elemento",
+        "Lamborghini Huracan STO",
+        "Lamborghini Countach LPI 800-4"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "dragon_race_2024",
+      "official_name": "Dragon Race Season",
+      "season_name": "DRAGON RACE SEASON",
+      "year": 2024,
+      "official_period": "2024-01-24/2024-02-21",
+      "native_tier_count": 25,
+      "official_featured_car": "Lamborghini Invencible",
+      "main_brand": "Lamborghini",
+      "local_cars": [
+        272,
+        244,
+        191,
+        194,
+        192
+      ],
+      "car_names": [
+        "Lamborghini Invencible",
+        "Lamborghini Revuelto",
+        "Lamborghini Countach LPI 800-4",
+        "Lamborghini Miura Concept",
+        "Lamborghini Sesto Elemento"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "italian_revolution_1_2024",
+      "official_name": "Italian Revolution I Season",
+      "season_name": "ITALIAN REVOLUTION I SEASON",
+      "year": 2024,
+      "official_period": "2024-02-21/2024-03-20",
+      "native_tier_count": 25,
+      "official_featured_car": "Lamborghini Huracán STO",
+      "main_brand": "Lamborghini",
+      "local_cars": [
+        275,
+        274,
+        192,
+        165,
+        277
+      ],
+      "car_names": [
+        "Lamborghini Huracan STO",
+        "Alfa Romeo Giulia GTAm",
+        "Lamborghini Sesto Elemento",
+        "Lamborghini SC20",
+        "ATS Automobili GT"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "italian_revolution_2_2024",
+      "official_name": "Italian Revolution II Season",
+      "season_name": "ITALIAN REVOLUTION II SEASON",
+      "year": 2024,
+      "official_period": "2024-03-20/2024-04-10",
+      "native_tier_count": 25,
+      "official_featured_car": "Lamborghini Huracán STO",
+      "main_brand": "Lamborghini",
+      "local_cars": [
+        275,
+        276,
+        219,
+        192,
+        131
+      ],
+      "car_names": [
+        "Lamborghini Huracan STO",
+        "Ferrari Daytona SP3",
+        "McLaren 650S GT3",
+        "Lamborghini Sesto Elemento",
+        "Ferrari F8 Tributo"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "west_to_east_2024",
+      "official_name": "West to East Season",
+      "season_name": "WEST TO EAST SEASON",
+      "year": 2024,
+      "official_period": "2024-04-10/2024-05-01",
+      "native_tier_count": 25,
+      "official_featured_car": "Porsche 911 Carrera RS 3.8",
+      "main_brand": "Porsche",
+      "local_cars": [
+        283,
+        282,
+        188,
+        93,
+        176
+      ],
+      "car_names": [
+        "Porsche 911 Carrera RS 3.8",
+        "Lamborghini SC63",
+        "Puritalia Berlinetta",
+        "Porsche 911 GT3 RS",
+        "Pagani Zonda R"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "eurobloom_2024",
+      "official_name": "Eurobloom Season",
+      "season_name": "EUROBLOOM SEASON",
+      "year": 2024,
+      "official_period": "2024-05-02/2024-05-29",
+      "native_tier_count": 25,
+      "official_featured_car": "Porsche 911 Carrera RS 3.8",
+      "main_brand": "Porsche",
+      "local_cars": [
+        283,
+        280,
+        284,
+        98,
+        177
+      ],
+      "car_names": [
+        "Porsche 911 Carrera RS 3.8",
+        "Aston Martin Vantage V12 2022",
+        "De Tomaso P900",
+        "Techrules AT96 Track Version",
+        "Naran Hyper Coupe"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "supercharged_summer_1_2024",
+      "official_name": "Supercharged Summer I Season",
+      "season_name": "SUPERCHARGED SUMMER I SEASON",
+      "year": 2024,
+      "official_period": "2024-05-29/2024-06-25",
+      "native_tier_count": 25,
+      "official_featured_car": "Aston Martin DB12",
+      "main_brand": "Aston Martin",
+      "local_cars": [
+        288,
+        154,
+        159,
+        156,
+        96
+      ],
+      "car_names": [
+        "Aston Martin DB12",
+        "Aston Martin Valkyrie",
+        "Aston Martin Victor",
+        "Aston Martin V12 Speedster",
+        "Aston Martin DBS Superleggera"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "supercharged_summer_2_2024",
+      "official_name": "Supercharged Summer II Season",
+      "season_name": "SUPERCHARGED SUMMER II SEASON",
+      "year": 2024,
+      "official_period": "2024-06-26/2024-07-16",
+      "native_tier_count": 25,
+      "official_featured_car": "Aston Martin DB12",
+      "main_brand": "Aston Martin",
+      "local_cars": [
+        288,
+        154,
+        159,
+        156,
+        96
+      ],
+      "car_names": [
+        "Aston Martin DB12",
+        "Aston Martin Valkyrie",
+        "Aston Martin Victor",
+        "Aston Martin V12 Speedster",
+        "Aston Martin DBS Superleggera"
+      ],
+      "substitution_note": "The second mini-season is retained separately; its cars use the supported Supercharged Summer roster."
+    },
+    {
+      "key": "legends_unite_1_2024",
+      "official_name": "Legends Unite I Season",
+      "season_name": "LEGENDS UNITE I SEASON",
+      "year": 2024,
+      "official_period": "2024-07-17/2024-08-14",
+      "native_tier_count": 25,
+      "official_featured_car": "Ford Mustang RTR Spec 5 10th Anniversary",
+      "main_brand": "Ford",
+      "local_cars": [
+        267,
+        123,
+        26,
+        13,
+        19
+      ],
+      "car_names": [
+        "Ford Mustang Mach-E1400",
+        "Ford GT MK II",
+        "Ford GT",
+        "Chevrolet Camaro ZL 50th Anniversary Edition",
+        "Dodge Viper ACR"
+      ],
+      "substitution_note": "The exact Mustang RTR Spec 5 10th Anniversary is absent from GDB 4.7.0d; Mustang Mach-E1400 and supported Ford cars are used as proxies."
+    },
+    {
+      "key": "legends_unite_2_2024",
+      "official_name": "Legends Unite II Season",
+      "season_name": "LEGENDS UNITE II SEASON",
+      "year": 2024,
+      "official_period": "2024-08-14/2024-09-11",
+      "native_tier_count": 25,
+      "official_featured_car": "No single featured pass car listed",
+      "main_brand": "Ford",
+      "local_cars": [
+        267,
+        123,
+        26,
+        13,
+        19
+      ],
+      "car_names": [
+        "Ford Mustang Mach-E1400",
+        "Ford GT MK II",
+        "Ford GT",
+        "Chevrolet Camaro ZL 50th Anniversary Edition",
+        "Dodge Viper ACR"
+      ],
+      "substitution_note": "No distinct featured car is recorded for this follow-up mini-season; the local roster uses supported Ford cars."
+    },
+    {
+      "key": "back_to_school_2024",
+      "official_name": "Back to School Season",
+      "season_name": "BACK TO SCHOOL SEASON",
+      "year": 2024,
+      "official_period": "2024-09-11/2024-09-25",
+      "native_tier_count": 12,
+      "official_featured_car": "Jaguar XE SV Project 8",
+      "main_brand": "Jaguar",
+      "local_cars": [
+        209,
+        125,
+        181,
+        246,
+        256
+      ],
+      "car_names": [
+        "Jaguar XE SV Project 8",
+        "Jaguar C-X75",
+        "Jaguar XJ220S TWR",
+        "Jaguar XJR-9",
+        "Jaguar XJR-15"
+      ],
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "speed_parade_2024",
+      "official_name": "Speed Parade Season",
+      "season_name": "SPEED PARADE SEASON",
+      "year": 2024,
+      "official_period": "2024-09-25/2024-10-23",
+      "native_tier_count": 25,
+      "official_featured_car": "TVR Sagaris",
+      "main_brand": "TVR",
+      "local_cars": [
+        89,
+        29,
+        181,
+        82,
+        180
+      ],
+      "car_names": [
+        "TVR Griffith",
+        "Jaguar F-Type SVR",
+        "Jaguar XJ220S TWR",
+        "Ginetta G60",
+        "Aston Martin One-77"
+      ],
+      "substitution_note": "TVR Sagaris is absent from the legacy GDB; supported TVR Griffith and British cars are used as proxies."
+    },
+    {
+      "key": "haunted_wheels_2024",
+      "official_name": "Haunted Wheels Season",
+      "season_name": "HAUNTED WHEELS SEASON",
+      "year": 2024,
+      "official_period": "2024-10-23/2024-11-20",
+      "native_tier_count": 25,
+      "official_featured_car": "No separately documented pass car",
+      "main_brand": "Ultima",
+      "local_cars": [
+        179,
+        198,
+        199,
+        175,
+        268
+      ],
+      "car_names": [
+        "Ultima RS",
+        "W Motors Lykan Security",
+        "Bentley Continental GT Speed (2021)",
+        "Arash AF10",
+        "Bugatti Chiron Super Sport 300+"
+      ],
+      "substitution_note": "The season was concluded in the Mid-Season Update; Halloween-themed GDB cars are used where no distinct pass car is confirmed."
+    },
+    {
+      "key": "black_friday_2024",
+      "official_name": "2024 Black Friday Season",
+      "season_name": "2024 BLACK FRIDAY SEASON",
+      "year": 2024,
+      "official_period": "2024-11-20/2024-12-11",
+      "native_tier_count": 26,
+      "official_featured_car": "Rimac Nevera Time Attack",
+      "main_brand": "Rimac",
+      "local_cars": [
+        104,
+        169,
+        263,
+        97,
+        144
+      ],
+      "car_names": [
+        "Rimac Nevera",
+        "Rimac Concept One",
+        "Rimac Concept S",
+        "Pininfarina Battista",
+        "Aspark Owl"
+      ],
+      "substitution_note": "The Time Attack variant is not present in the legacy GDB; standard Nevera is used as the closest supported base car."
+    },
+    {
+      "key": "festive_fury_2024",
+      "official_name": "Festive Fury Season",
+      "season_name": "FESTIVE FURY SEASON",
+      "year": 2024,
+      "official_period": "2024-12-11/2025-01-08",
+      "native_tier_count": 25,
+      "official_featured_car": "Porsche 911 Turbo 50 Years",
+      "main_brand": "Porsche",
+      "local_cars": [
+        283,
+        111,
+        251,
+        110,
+        218
+      ],
+      "car_names": [
+        "Porsche 911 Carrera RS 3.8",
+        "Porsche Taycan Turbo S",
+        "Porsche 935 (2019)",
+        "Porsche Carrera GT",
+        "Porsche Boxster 25th"
+      ],
+      "substitution_note": "The 911 Turbo 50 Years variant is absent; supported Porsche models preserve the season theme."
+    },
+    {
+      "key": "year_of_the_snake_2025",
+      "official_name": "Year of the Snake",
+      "season_name": "YEAR OF THE SNAKE",
+      "year": 2025,
+      "official_period": "2025-01-08/2025-02-05",
+      "native_tier_count": 25,
+      "official_featured_car": "Porsche 911 Turbo 50 Years",
+      "main_brand": "Porsche",
+      "local_cars": [
+        283,
+        111,
+        251,
+        110,
+        41
+      ],
+      "car_names": [
+        "Porsche 911 Carrera RS 3.8",
+        "Porsche Taycan Turbo S",
+        "Porsche 935 (2019)",
+        "Porsche Carrera GT",
+        "Porsche 718 Cayman"
+      ],
+      "substitution_note": "The 911 Turbo 50 Years edition is absent from the legacy GDB; supported Porsche cars are used."
+    },
+    {
+      "key": "carnival_rush_2025",
+      "official_name": "Carnival Rush",
+      "season_name": "CARNIVAL RUSH",
+      "year": 2025,
+      "official_period": "2025-02-05/2025-03-05",
+      "native_tier_count": 25,
+      "official_featured_car": "Praga Bohema",
+      "main_brand": "Saleen",
+      "local_cars": [
+        174,
+        188,
+        187,
+        190,
+        189
+      ],
+      "car_names": [
+        "Saleen S1",
+        "Puritalia Berlinetta",
+        "Arash AF8 Falcon Edition",
+        "Bolwell MK X Nagari 500",
+        "Brabham BT62"
+      ],
+      "substitution_note": "Praga Bohema is absent from GDB 4.7.0d; supported hypercars provide a proxy roster."
+    },
+    {
+      "key": "gold_pursuit_2025",
+      "official_name": "Gold Pursuit",
+      "season_name": "GOLD PURSUIT",
+      "year": 2025,
+      "official_period": "2025-03-05/2025-04-02",
+      "native_tier_count": 25,
+      "official_featured_car": "No single featured pass car listed",
+      "main_brand": "Koenigsegg",
+      "local_cars": [
+        86,
+        30,
+        212,
+        160,
+        104
+      ],
+      "car_names": [
+        "Koenigsegg Jesko",
+        "Koenigsegg Regera",
+        "Koenigsegg Agera RS",
+        "Hennessey Venom F5",
+        "Rimac Nevera"
+      ],
+      "substitution_note": "No distinct featured car is recorded for this mini-season; a supported high-performance roster is used."
+    },
+    {
+      "key": "korean_spring_2025",
+      "official_name": "Korean Spring",
+      "season_name": "KOREAN SPRING",
+      "year": 2025,
+      "official_period": "2025-04-03/2025-04-30",
+      "native_tier_count": 25,
+      "official_featured_car": "Hyundai IONIQ 5 N",
+      "main_brand": "Hyundai",
+      "local_cars": [
+        74,
+        168,
+        171,
+        167,
+        166
+      ],
+      "car_names": [
+        "Hyundai N",
+        "Drako GTE",
+        "Renault TreZor",
+        "Volkswagen I.D. R",
+        "RAESR Tachyon Speed"
+      ],
+      "substitution_note": "Hyundai IONIQ 5 N is absent; the legacy GDB has no verified Hyundai model, so electric-car proxies are used."
+    },
+    {
+      "key": "toyota_and_lexus_2025",
+      "official_name": "Toyota and Lexus",
+      "season_name": "TOYOTA AND LEXUS",
+      "year": 2025,
+      "official_period": "2025-04-30/2025-05-29",
+      "native_tier_count": 25,
+      "official_featured_car": "Toyota GR Supra 2023",
+      "main_brand": "Ferrari",
+      "local_cars": [
+        103,
+        37,
+        51,
+        38,
+        262
+      ],
+      "car_names": [
+        "Ferrari Furai",
+        "Mitsubishi Lancer Evolution",
+        "Nissan GT-R Nismo",
+        "Nissan 370Z Nismo",
+        "Nissan 370Z Neon Edition"
+      ],
+      "substitution_note": "Toyota GR Supra 2023 is absent; supported Japanese cars are used as a JDM proxy."
+    },
+    {
+      "key": "pinnacle_of_speed_2025",
+      "official_name": "Pinnacle of Speed",
+      "season_name": "PINNACLE OF SPEED",
+      "year": 2025,
+      "official_period": "2025-05-29/2025-06-26",
+      "native_tier_count": 25,
+      "official_featured_car": "Toyota GR Supra Racing Concept",
+      "main_brand": "BMW",
+      "local_cars": [
+        253,
+        257,
+        160,
+        285,
+        86
+      ],
+      "car_names": [
+        "BMW M4 GT3",
+        "McLaren Solus GT",
+        "Hennessey Venom F5",
+        "Zenvo Aurora Tur",
+        "Koenigsegg Jesko"
+      ],
+      "substitution_note": "Toyota GR Supra Racing Concept is absent; supported high-speed cars provide a proxy roster."
+    },
+    {
+      "key": "nitro_summer_fest_2025",
+      "official_name": "Nitro Summer Fest",
+      "season_name": "NITRO SUMMER FEST",
+      "year": 2025,
+      "official_period": "2025-06-26/2025-07-24",
+      "native_tier_count": 25,
+      "official_featured_car": "No single featured pass car listed",
+      "main_brand": "Lotus",
+      "local_cars": [
+        106,
+        164,
+        202,
+        266,
+        178
+      ],
+      "car_names": [
+        "Lotus Evija",
+        "McLaren Elva",
+        "McLaren 765LT",
+        "McLaren Artura",
+        "Koenigsegg Gemera"
+      ],
+      "substitution_note": "No distinct featured pass car is listed; a supported speed-focused roster is used."
+    },
+    {
+      "key": "legacy_of_speed_2025",
+      "official_name": "Legacy of Speed",
+      "season_name": "LEGACY OF SPEED",
+      "year": 2025,
+      "official_period": "2025-07-24/2025-08-20",
+      "native_tier_count": 25,
+      "official_featured_car": "Ferrari F12 Berlinetta",
+      "main_brand": "Ferrari",
+      "local_cars": [
+        21,
+        83,
+        24,
+        22,
+        130
+      ],
+      "car_names": [
+        "Ferrari F12tdf",
+        "Ferrari 812 Superfast",
+        "Ferrari FXX K",
+        "Ferrari 488 GTB",
+        "Ferrari SF90 Stradale"
+      ],
+      "substitution_note": "The original F12 Berlinetta is absent; Ferrari F12tdf represents the closest supported F12 model."
+    },
+    {
+      "key": "heatwave_afterburn_2025",
+      "official_name": "Heatwave: Afterburn",
+      "season_name": "HEATWAVE: AFTERBURN",
+      "year": 2025,
+      "official_period": "2025-08-20/2025-09-18",
+      "native_tier_count": 25,
+      "official_featured_car": "Mercedes-Benz Silver Lightning",
+      "main_brand": "Mercedes-Benz",
+      "local_cars": [
+        259,
+        79,
+        224,
+        271,
+        156
+      ],
+      "car_names": [
+        "Mercedes-Benz 2022 Showcar Vision AMG",
+        "Mercedes-Benz SLR McLaren",
+        "Mercedes-AMG GT Black Series",
+        "Aston Martin DBS GT Zagato",
+        "Aston Martin V12 Speedster"
+      ],
+      "substitution_note": "Silver Lightning is absent from GDB 4.7.0d; supported Mercedes-Benz performance cars are used as proxies."
+    },
+    {
+      "key": "crimson_equinox_2025",
+      "official_name": "Crimson Equinox",
+      "season_name": "CRIMSON EQUINOX",
+      "year": 2025,
+      "official_period": "2025-09-18/2025-10-16",
+      "native_tier_count": 25,
+      "official_featured_car": "Lamborghini Auténtica",
+      "main_brand": "Lamborghini",
+      "local_cars": [
+        191,
+        21,
+        275,
+        83,
+        154
+      ],
+      "car_names": [
+        "Lamborghini Countach LPI 800-4",
+        "Ferrari F12tdf",
+        "Lamborghini Huracan STO",
+        "Ferrari 812 Superfast",
+        "Aston Martin Valkyrie"
+      ],
+      "substitution_note": "Lamborghini Auténtica is absent; Countach LPI, Huracán STO and supported Italian cars provide a proxy roster."
+    },
+    {
+      "key": "phantom_riders_2025",
+      "official_name": "Phantom Riders",
+      "season_name": "PHANTOM RIDERS",
+      "year": 2025,
+      "official_period": "2025-10-16/2025-11-13",
+      "native_tier_count": 25,
+      "official_featured_car": "Lotus Emeya",
+      "main_brand": "Lotus",
+      "local_cars": [
+        106,
+        184,
+        64,
+        264,
+        166
+      ],
+      "car_names": [
+        "Lotus Evija",
+        "Lotus Emira",
+        "Lotus Elise Sprint 220",
+        "Deus Vayanne",
+        "RAESR Tachyon Speed"
+      ],
+      "substitution_note": "Lotus Emeya is absent; supported Lotus and electric hypercars are used as proxies."
+    },
+    {
+      "key": "black_friday_2025",
+      "official_name": "2025 Black Friday",
+      "season_name": "2025 BLACK FRIDAY",
+      "year": 2025,
+      "official_period": "2025-11-13/2025-12-11",
+      "native_tier_count": 25,
+      "official_featured_car": "Ford Mustang Mach-E1400 / Pininfarina B95",
+      "main_brand": "Ford",
+      "local_cars": [
+        267,
+        97,
+        106,
+        104,
+        154
+      ],
+      "car_names": [
+        "Ford Mustang Mach-E1400",
+        "Pininfarina Battista",
+        "Lotus Evija",
+        "Rimac Nevera",
+        "Aston Martin Valkyrie"
+      ],
+      "substitution_note": "Pininfarina B95 is absent; Mustang Mach-E1400 and supported electric hypercars are used."
+    },
+    {
+      "key": "holiday_overdrive_2025",
+      "official_name": "Holiday Overdrive",
+      "season_name": "HOLIDAY OVERDRIVE",
+      "year": 2025,
+      "official_period": "2025-12-11/2026-01-08",
+      "native_tier_count": 25,
+      "official_featured_car": "McLaren 750S Coupé",
+      "main_brand": "McLaren",
+      "local_cars": [
+        202,
+        35,
+        94,
+        69,
+        126
+      ],
+      "car_names": [
+        "McLaren 765LT",
+        "McLaren P1",
+        "McLaren Senna",
+        "McLaren 570S Spider",
+        "McLaren Speedtail"
+      ],
+      "substitution_note": "McLaren 750S Coupé is absent; McLaren 765LT and supported McLaren cars are used as proxies."
+    },
+    {
+      "key": "speed_resolutions",
+      "official_name": "Speed Resolutions",
+      "official_period": "2026-01-08/2026-02-03",
+      "main_brand": "McLaren",
+      "local_cars": [
+        94,
+        35,
+        69
+      ],
+      "car_names": [
+        "McLaren Senna",
+        "McLaren P1",
+        "McLaren 570S Spider"
+      ],
+      "substitution_note": "McLaren 750S is absent; use three supported McLaren models.",
+      "year": 2026
+    },
+    {
+      "key": "flames_of_fortune",
+      "official_name": "Flames of Fortune",
+      "official_period": "2026-02-03/2026-03-03",
+      "main_brand": "Aston Martin",
+      "local_cars": [
+        89,
+        47,
+        92
+      ],
+      "car_names": [
+        "Aston Martin Griffith",
+        "Aston Martin DB11",
+        "Aston Martin Vantage GT12"
+      ],
+      "substitution_note": "Lexus LFA is absent; Aston Martin trio supplies a similar premium GT theme.",
+      "year": 2026
+    },
+    {
+      "key": "voltage_rush",
+      "official_name": "Voltage Rush",
+      "official_period": "2026-03-03/2026-03-31",
+      "main_brand": "Italian",
+      "local_cars": [
+        114,
+        133,
+        23
+      ],
+      "car_names": [
+        "Lamborghini Gallardo LP 560-4",
+        "Ferrari Enzo Ferrari",
+        "Ferrari LaFerrari"
+      ],
+      "substitution_note": "The modern season featured newer cars/events (including Icona Vulcano Spyder) absent from the legacy 4.7.0d GDB; this uses three locally supported Italian cars as a season-theme proxy, not an exact original car lineup.",
+      "year": 2026
+    },
+    {
+      "key": "porsche_of_legends",
+      "official_name": "Porsche of Legends",
+      "official_period": "2026-03-31/2026-04-28",
+      "main_brand": "Porsche",
+      "local_cars": [
+        53,
+        41,
+        85
+      ],
+      "car_names": [
+        "Porsche 918 Spyder",
+        "Porsche 718 Cayman",
+        "Porsche 911 Targa 4S"
+      ],
+      "substitution_note": "Uses supported Porsche models; exact Asphalt Edition variant is unavailable.",
+      "year": 2026
+    },
+    {
+      "key": "road_to_glory",
+      "official_name": "Road to Glory",
+      "official_period": "2026-04-28/2026-05-27",
+      "main_brand": "Porsche",
+      "local_cars": [
+        109,
+        112,
+        110
+      ],
+      "car_names": [
+        "Porsche 911 GT2 RS Clubsport",
+        "Porsche 911 GT1 Evolution",
+        "Porsche Carrera GT"
+      ],
+      "substitution_note": "The original 2026 Legend Pass featured the Porsche 911 GT3 R Rennsport, which is absent from this legacy GDB; supported Porsche race cars are used as a local proxy.",
+      "year": 2026
+    },
+    {
+      "key": "audi_season",
+      "official_name": "Audi Season",
+      "official_period": "2026-05-27/2026-06-23",
+      "main_brand": "BMW",
+      "local_cars": [
+        9,
+        11,
+        138
+      ],
+      "car_names": [
+        "BMW M4 GTS",
+        "BMW 3.0 CSL Hommage",
+        "BMW i8 Roadster"
+      ],
+      "substitution_note": "Audi models are absent from this legacy GDB; BMW is the closest supported German-brand family.",
+      "year": 2026
+    },
+    {
+      "key": "raw_circuit",
+      "official_name": "Raw Circuit",
+      "official_period": "2026-06-24/2026-07-22",
+      "main_brand": "BMW",
+      "local_cars": [
+        9,
+        11,
+        138
+      ],
+      "car_names": [
+        "BMW M4 GTS",
+        "BMW 3.0 CSL Hommage",
+        "BMW i8 Roadster"
+      ],
+      "substitution_note": "Audi R8 LP V10 and Team Fordzilla P1 are not available; BMW German-performance analogues.",
+      "year": 2026
+    },
+    {
+      "key": "touge_masters",
+      "official_name": "Touge Masters",
+      "official_period": "2026-07-21/2026-08-18",
+      "main_brand": "Nissan",
+      "local_cars": [
+        51,
+        38,
+        262
+      ],
+      "car_names": [
+        "Nissan GT-R Nismo",
+        "Nissan 370Z Nismo",
+        "Nissan 370Z Neon Edition"
+      ],
+      "substitution_note": "Local Nissan/JDM trio for the R34/Supra/RX-7 drift theme.",
+      "year": 2026
+    },
+    {
+      "key": "pixel_pursuit",
+      "official_name": "Pixel Pursuit",
+      "official_period": "2026-08-18/2026-09-15",
+      "main_brand": "Porsche",
+      "local_cars": [
+        41,
+        53,
+        85,
+        108,
+        110
+      ],
+      "car_names": [
+        "Porsche 718 Cayman",
+        "Porsche 918 Spyder",
+        "Porsche 911 Targa 4S",
+        "Porsche 718 Cayman GT4 Clubsport",
+        "Porsche Carrera GT"
+      ],
+      "substitution_note": "PAC-MAN Porsche edition is not in this GDB; standard 718 Cayman is the analogue.",
+      "featured_car_count": 5,
+      "pack_pool_roster": "13 GDB-verified Porsche car records",
+      "year": 2026
+    },
+    {
+      "key": "sunset_speedaway",
+      "official_name": "Sunset Speedaway",
+      "official_period": "2026-09-14/2026-10-14",
+      "main_brand": "McLaren",
+      "local_cars": [
+        94,
+        35,
+        69
+      ],
+      "car_names": [
+        "McLaren Senna",
+        "McLaren P1",
+        "McLaren 570S Spider"
+      ],
+      "substitution_note": "Brand-focused adaptation; preserves the speed/road-trip theme.",
+      "year": 2026
+    },
+    {
+      "key": "brawl_of_the_deep",
+      "official_name": "Brawl of the Deep",
+      "official_period": "2026-10-14/2026-11-11",
+      "main_brand": "BMW",
+      "local_cars": [
+        9,
+        11,
+        138
+      ],
+      "car_names": [
+        "BMW M4 GTS",
+        "BMW 3.0 CSL Hommage",
+        "BMW i8 Roadster"
+      ],
+      "substitution_note": "BMW M4 GT4 EVO is absent; use the closest supported BMW trio.",
+      "year": 2026
+    }
+  ],
+  "generated_brand_seasons": [
+    {
+      "key": "lamborghini_raging_bull",
+      "main_brand": "Lamborghini",
+      "season_name": "LAMBORGHINI: RAGING BULL",
+      "local_cars": [
+        77,
+        33,
+        34
+      ],
+      "car_names": [
+        "Lamborghini Huracán EVO Spyder",
+        "Lamborghini Aventador SV Coupé",
+        "Lamborghini Asterion"
+      ],
+      "inspiration": "Brand-exclusive season structure requested by user."
+    },
+    {
+      "key": "mclaren_apex",
+      "main_brand": "McLaren",
+      "season_name": "MCLAREN: APEX PREDATORS",
+      "local_cars": [
+        94,
+        35,
+        69
+      ],
+      "car_names": [
+        "McLaren Senna",
+        "McLaren P1",
+        "McLaren 570S Spider"
+      ],
+      "inspiration": "Speed Resolutions / Sunset Speedaway adaptation."
+    },
+    {
+      "key": "porsche_heritage",
+      "main_brand": "Porsche",
+      "season_name": "PORSCHE: LEGENDS REBORN",
+      "local_cars": [
+        41,
+        53,
+        85,
+        108,
+        110
+      ],
+      "car_names": [
+        "Porsche 718 Cayman",
+        "Porsche 918 Spyder",
+        "Porsche 911 Targa 4S",
+        "Porsche 718 Cayman GT4 Clubsport",
+        "Porsche Carrera GT"
+      ],
+      "inspiration": "Porsche of Legends / Pixel Pursuit adaptation.",
+      "featured_car_count": 5,
+      "pack_pool_roster": "13 GDB-verified Porsche car records"
+    },
+    {
+      "key": "ferrari_corsa",
+      "main_brand": "Ferrari",
+      "season_name": "FERRARI: ROSSO CORSA",
+      "local_cars": [
+        21,
+        22,
+        23
+      ],
+      "car_names": [
+        "Ferrari F12tdf",
+        "Ferrari 488 GTB",
+        "Ferrari LaFerrari"
+      ],
+      "inspiration": "Season built from supported Ferrari GDB cars."
+    },
+    {
+      "key": "bugatti_royalty",
+      "main_brand": "Bugatti",
+      "season_name": "BUGATTI: ROYAL BLOODLINE",
+      "local_cars": [
+        12,
+        140,
+        162
+      ],
+      "car_names": [
+        "Bugatti Chiron",
+        "Bugatti Divo",
+        "Bugatti Veyron 16.4 Grand Sport Vitesse"
+      ],
+      "inspiration": "Season built from supported Bugatti GDB cars."
+    },
+    {
+      "key": "bmw_m_power",
+      "main_brand": "BMW",
+      "season_name": "BMW: M POWER",
+      "local_cars": [
+        9,
+        11,
+        138
+      ],
+      "car_names": [
+        "BMW M4 GTS",
+        "BMW 3.0 CSL Hommage",
+        "BMW i8 Roadster"
+      ],
+      "inspiration": "Brawl of the Deep / Raw Circuit / Audi Season adaptation."
+    },
+    {
+      "key": "nissan_touge",
+      "main_brand": "Nissan",
+      "season_name": "NISSAN: TOUGE MASTERS",
+      "local_cars": [
+        51,
+        38,
+        262
+      ],
+      "car_names": [
+        "Nissan GT-R Nismo",
+        "Nissan 370Z Nismo",
+        "Nissan 370Z Neon Edition"
+      ],
+      "inspiration": "Touge Masters JDM drift adaptation."
+    },
+    {
+      "key": "aston_martin_gt",
+      "main_brand": "Aston Martin",
+      "season_name": "ASTON MARTIN: GRAND TOUR",
+      "local_cars": [
+        89,
+        47,
+        92
+      ],
+      "car_names": [
+        "Aston Martin Griffith",
+        "Aston Martin DB11",
+        "Aston Martin Vantage GT12"
+      ],
+      "inspiration": "Flames of Fortune premium GT adaptation."
+    }
+  ],
+  "historical_specials": [
+    {
+      "key": "porsche_legacy",
+      "main_brand": "Porsche",
+      "season_name": "PORSCHE SEASON: FERDINAND'S LEGACY",
+      "local_cars": [
+        111,
+        41,
+        53,
+        108,
+        110
+      ],
+      "car_names": [
+        "Porsche Taycan Turbo S",
+        "Porsche 718 Cayman",
+        "Porsche 918 Spyder",
+        "Porsche 718 Cayman GT4 Clubsport",
+        "Porsche Carrera GT"
+      ],
+      "featured_car_count": 5,
+      "pack_pool_roster": "13 GDB-verified Porsche cars",
+      "historical_source": "gamedata/porsche_season_wiki.json",
+      "historical_tier_count": 50,
+      "inspiration": "Porsche Season (Ferdinand's Legacy, 2020); adapted to the current 100-tier Legend Pass client format."
+    },
+    {
+      "key": "halloween_haunted_garage",
+      "main_brand": "Pininfarina",
+      "season_name": "HALLOWEEN: HAUNTED GARAGE",
+      "local_cars": [
+        97,
+        54,
+        136,
+        268,
+        77
+      ],
+      "car_names": [
+        "Pininfarina Battista",
+        "Pagani Huayra BC",
+        "Bugatti La Voiture Noire",
+        "Bugatti Chiron Super Sport 300+",
+        "Lamborghini Huracán EVO Spyder"
+      ],
+      "featured_car_count": 5,
+      "pack_pool_cars": [
+        {
+          "id": 97,
+          "name": "Pininfarina Battista",
+          "weight": 10000
+        },
+        {
+          "id": 54,
+          "name": "Pagani Huayra BC",
+          "weight": 10000
+        },
+        {
+          "id": 136,
+          "name": "Bugatti La Voiture Noire",
+          "weight": 10000
+        },
+        {
+          "id": 268,
+          "name": "Bugatti Chiron Super Sport 300+",
+          "weight": 10000
+        },
+        {
+          "id": 77,
+          "name": "Lamborghini Huracán EVO Spyder",
+          "weight": 10000
+        },
+        {
+          "id": 69,
+          "name": "McLaren 570S Spider",
+          "weight": 10000
+        },
+        {
+          "id": 176,
+          "name": "Pagani Zonda R",
+          "weight": 10000
+        },
+        {
+          "id": 12,
+          "name": "Bugatti Chiron",
+          "weight": 10000
+        },
+        {
+          "id": 32,
+          "name": "Lamborghini Egoista",
+          "weight": 10000
+        },
+        {
+          "id": 53,
+          "name": "Porsche 918 Spyder",
+          "weight": 10000
+        }
+      ],
+      "pack_pool_count": 10,
+      "main_prize_car": {
+        "id": 97,
+        "name": "Pininfarina Battista",
+        "brand": "Pininfarina"
+      },
+      "inspiration": "Halloween-themed roster based on vehicles with documented Halloween decal associations or Halloween event appearances."
+    }
+  ],
+  "season_archive": [
+    {
+      "key": "porsche_season_2020",
+      "name": "Porsche Season: Ferdinand’s Legacy",
+      "main_brand": "Porsche",
+      "cars": [
+        111,
+        108,
+        112,
+        109,
+        110
+      ],
+      "kind": "official_inspiration",
+      "year": 2020,
+      "official_period": "2020-03-18/2020-05-07",
+      "native_tier_count": 50,
+      "official_featured_car": "Porsche Taycan Turbo S",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "lamborghini_season_2020",
+      "name": "Lamborghini Season",
+      "main_brand": "Lamborghini",
+      "cars": [
+        114,
+        33,
+        118,
+        113,
+        115
+      ],
+      "kind": "official_inspiration",
+      "year": 2020,
+      "official_period": "2020-05-07/2020-07-01",
+      "native_tier_count": 50,
+      "official_featured_car": "Lamborghini Gallardo LP 560-4",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "american_season_2020",
+      "name": "American Season",
+      "main_brand": "Chevrolet",
+      "cars": [
+        122,
+        120,
+        121,
+        123,
+        119
+      ],
+      "kind": "official_inspiration",
+      "year": 2020,
+      "official_period": "2020-07-02/2020-08-27",
+      "native_tier_count": 50,
+      "official_featured_car": "Chevrolet Corvette Stingray",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "british_season_2020",
+      "name": "British Season",
+      "main_brand": "Bentley",
+      "cars": [
+        128,
+        82,
+        35,
+        92,
+        96
+      ],
+      "kind": "official_inspiration",
+      "year": 2020,
+      "official_period": "2020-08-28/2020-10-22",
+      "native_tier_count": 50,
+      "official_featured_car": "Bentley Mulliner Bacalar",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "ferrari_season_2020",
+      "name": "Ferrari Season",
+      "main_brand": "Ferrari",
+      "cars": [
+        133,
+        66,
+        22,
+        21,
+        23
+      ],
+      "kind": "official_inspiration",
+      "year": 2020,
+      "official_period": "2020-10-22/2020-12-16",
+      "native_tier_count": 50,
+      "official_featured_car": "Ferrari Enzo Ferrari",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "full_throttle_2020",
+      "name": "Full Throttle Season",
+      "main_brand": "Apollo",
+      "cars": [
+        139,
+        73,
+        137,
+        141,
+        140
+      ],
+      "kind": "official_inspiration",
+      "year": 2020,
+      "official_period": "2020-12-16/2021-02-11",
+      "native_tier_count": 50,
+      "official_featured_car": "Apollo Intensa Emozione",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "fire_and_lightning_2021",
+      "name": "Fire and Lightning Season",
+      "main_brand": "NIO",
+      "cars": [
+        145,
+        8,
+        54,
+        53
+      ],
+      "kind": "official_inspiration",
+      "year": 2021,
+      "official_period": "2021-02-12/2021-04-07",
+      "native_tier_count": 50,
+      "official_featured_car": "NIO EP9",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "italian_season_2021",
+      "name": "Italian Season",
+      "main_brand": "Lamborghini",
+      "cars": [
+        116,
+        118,
+        150,
+        23,
+        21
+      ],
+      "kind": "official_inspiration",
+      "year": 2021,
+      "official_period": "2021-04-08/2021-06-02",
+      "native_tier_count": 50,
+      "official_featured_car": "Lamborghini Murciélago LP 640 Roadster",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "european_season_2021",
+      "name": "European Season",
+      "main_brand": "Aston Martin",
+      "cars": [
+        159,
+        29,
+        109,
+        100,
+        92
+      ],
+      "kind": "official_inspiration",
+      "year": 2021,
+      "official_period": "2021-06-03/2021-07-29",
+      "native_tier_count": 50,
+      "official_featured_car": "Aston Martin Victor",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "heatwave_season_2021",
+      "name": "Heatwave Season",
+      "main_brand": "McLaren",
+      "cars": [
+        164,
+        156,
+        165,
+        93,
+        163
+      ],
+      "kind": "official_inspiration",
+      "year": 2021,
+      "official_period": "2021-07-29/2021-09-23",
+      "native_tier_count": 50,
+      "official_featured_car": "McLaren Elva",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "electric_season_2021",
+      "name": "Electric Season",
+      "main_brand": "Renault",
+      "cars": [
+        171,
+        111,
+        167,
+        168,
+        166
+      ],
+      "kind": "official_inspiration",
+      "year": 2021,
+      "official_period": "2021-09-23/2021-11-17",
+      "native_tier_count": 50,
+      "official_featured_car": "Renault TreZor",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "black_friday_2021",
+      "name": "Black Friday",
+      "main_brand": "Pininfarina",
+      "cars": [
+        97,
+        100,
+        155,
+        148,
+        104
+      ],
+      "kind": "official_inspiration",
+      "year": 2021,
+      "official_period": "2021-11-17/2021-12-16",
+      "native_tier_count": 25,
+      "official_featured_car": "Automobili Pininfarina Battista",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "festive_season_2021",
+      "name": "Festive Season",
+      "main_brand": "Arash",
+      "cars": [
+        175,
+        174,
+        173,
+        172,
+        176
+      ],
+      "kind": "official_inspiration",
+      "year": 2021,
+      "official_period": "2021-12-16/2022-02-11",
+      "native_tier_count": 50,
+      "official_featured_car": "Arash AF10",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "british_tour_2022",
+      "name": "British Tour Season",
+      "main_brand": "Aston Martin",
+      "cars": [
+        180,
+        184,
+        182,
+        183,
+        181
+      ],
+      "kind": "official_inspiration",
+      "year": 2022,
+      "official_period": "2022-02-10/2022-04-07",
+      "native_tier_count": 50,
+      "official_featured_car": "Aston Martin One-77",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "new_breed_rivals_2022",
+      "name": "New Breed Rivals Season",
+      "main_brand": "Puritalia",
+      "cars": [
+        188,
+        190,
+        189,
+        186,
+        187
+      ],
+      "kind": "official_inspiration",
+      "year": 2022,
+      "official_period": "2022-04-07/2022-06-02",
+      "native_tier_count": 50,
+      "official_featured_car": "Puritalia Berlinetta",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "raging_bull_2022",
+      "name": "Raging Bull Season",
+      "main_brand": "Lamborghini",
+      "cars": [
+        191,
+        194,
+        193,
+        195,
+        192
+      ],
+      "kind": "official_inspiration",
+      "year": 2022,
+      "official_period": "2022-06-02/2022-07-07",
+      "native_tier_count": 50,
+      "official_featured_car": "Lamborghini Countach LPI 800-4",
+      "substitution_note": "This is the genuine 2022 Raging Bull Season Pass theme. The original featured the Countach LPI 800-4; the legacy server adapts it to 100 tiers."
+    },
+    {
+      "key": "fourth_anniversary_2022",
+      "name": "4th Anniversary!",
+      "main_brand": "Lamborghini",
+      "cars": [
+        196,
+        155,
+        154,
+        177,
+        169
+      ],
+      "kind": "official_inspiration",
+      "year": 2022,
+      "official_period": "2022-07-06/2022-07-27",
+      "native_tier_count": 25,
+      "official_featured_car": "Lamborghini Countach 25th Anniversary",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "bring_the_heat_2022",
+      "name": "Bring the Heat Season",
+      "main_brand": "Bentley",
+      "cars": [
+        199,
+        163,
+        201,
+        176,
+        106
+      ],
+      "kind": "official_inspiration",
+      "year": 2022,
+      "official_period": "2022-07-27/2022-09-14",
+      "native_tier_count": 50,
+      "official_featured_car": "Bentley Continental GT Speed (2021)",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "ferrari_experience_2022",
+      "name": "Ferrari Experience Season",
+      "main_brand": "Ferrari",
+      "cars": [
+        204,
+        133,
+        135,
+        130,
+        22
+      ],
+      "kind": "official_inspiration",
+      "year": 2022,
+      "official_period": "2022-09-14/2022-10-06",
+      "native_tier_count": 25,
+      "official_featured_car": "Ferrari Monza SP1",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "around_the_world_2022",
+      "name": "Around the World Season",
+      "main_brand": "Jaguar",
+      "cars": [
+        209,
+        125,
+        143,
+        51,
+        185
+      ],
+      "kind": "official_inspiration",
+      "year": 2022,
+      "official_period": "2022-10-05/2022-11-17",
+      "native_tier_count": 50,
+      "official_featured_car": "Jaguar XE SV Project 8",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "noir_black_friday_2022",
+      "name": "Noir Black Friday",
+      "main_brand": "Infiniti",
+      "cars": [
+        143,
+        144,
+        104,
+        97,
+        86
+      ],
+      "kind": "official_inspiration",
+      "year": 2022,
+      "official_period": "2022-11-17/2022-12-14",
+      "native_tier_count": 25,
+      "official_featured_car": "Infiniti Project Black S",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "winterfest_2022",
+      "name": "Winterfest Season",
+      "main_brand": "Porsche",
+      "cars": [
+        218,
+        111,
+        41,
+        110,
+        251
+      ],
+      "kind": "official_inspiration",
+      "year": 2022,
+      "official_period": "2022-12-14/2023-01-11",
+      "native_tier_count": 25,
+      "official_featured_car": "Porsche Boxster 25th",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "lunar_new_year_2023",
+      "name": "Lunar New Year Season",
+      "main_brand": "NIO",
+      "cars": [
+        145,
+        144,
+        178,
+        176,
+        86
+      ],
+      "kind": "official_inspiration",
+      "year": 2023,
+      "official_period": "2023-01-11/2023-02-08",
+      "native_tier_count": 25,
+      "official_featured_car": "NIO EP9",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "city_of_lights_2023",
+      "name": "City of Lights Season",
+      "main_brand": "Donkervoort",
+      "cars": [
+        227,
+        172,
+        185,
+        114,
+        242
+      ],
+      "kind": "official_inspiration",
+      "year": 2023,
+      "official_period": "2023-02-08/2023-03-08",
+      "native_tier_count": 25,
+      "official_featured_car": "Donkervoort D8 GTO Individual Series",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "sakura_spring_2023",
+      "name": "Sakura Spring Season",
+      "main_brand": "Ferrari",
+      "cars": [
+        225,
+        195,
+        226,
+        224,
+        109
+      ],
+      "kind": "official_inspiration",
+      "year": 2023,
+      "official_period": "2023-03-08/2023-04-05",
+      "native_tier_count": 25,
+      "official_featured_car": "Ferrari F50",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "european_season_2023",
+      "name": "2023 European Season",
+      "main_brand": "Kepler",
+      "cars": [
+        242,
+        243,
+        157,
+        199,
+        93
+      ],
+      "kind": "official_inspiration",
+      "year": 2023,
+      "official_period": "2023-04-06/2023-05-03",
+      "native_tier_count": 25,
+      "official_featured_car": "Kepler Motion",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "european_season_2_2023",
+      "name": "2023 European Season 2",
+      "main_brand": "KTM",
+      "cars": [
+        240,
+        159,
+        201,
+        187,
+        192
+      ],
+      "kind": "official_inspiration",
+      "year": 2023,
+      "official_period": "2023-05-03/2023-05-31",
+      "native_tier_count": 25,
+      "official_featured_car": "KTM X-Bow GTX",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "wanderlust_2023",
+      "name": "Wanderlust Season",
+      "main_brand": "BMW",
+      "cars": [
+        253,
+        194,
+        146,
+        252,
+        166
+      ],
+      "kind": "official_inspiration",
+      "year": 2023,
+      "official_period": "2023-06-01/2023-06-28",
+      "native_tier_count": 25,
+      "official_featured_car": "BMW M4 GT3",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "fifth_anniversary_2023",
+      "name": "Fifth Anniversary Season",
+      "main_brand": "Mercedes-Benz",
+      "cars": [
+        250,
+        203,
+        100,
+        176,
+        154
+      ],
+      "kind": "official_inspiration",
+      "year": 2023,
+      "official_period": "2023-06-28/2023-07-26",
+      "native_tier_count": 25,
+      "official_featured_car": "Mercedes-Benz CLK GTR AMG",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "racing_through_fire_2023",
+      "name": "Racing through Fire Season",
+      "main_brand": "Jaguar",
+      "cars": [
+        256,
+        246,
+        181,
+        125,
+        209
+      ],
+      "kind": "official_inspiration",
+      "year": 2023,
+      "official_period": "2023-07-26/2023-08-23",
+      "native_tier_count": 25,
+      "official_featured_car": "Jaguar XJR-15",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "hall_of_flames_2023",
+      "name": "Hall of Flames Season",
+      "main_brand": "Pagani",
+      "cars": [
+        163,
+        203,
+        150,
+        214,
+        200
+      ],
+      "kind": "official_inspiration",
+      "year": 2023,
+      "official_period": "2023-07-26/2023-08-23",
+      "native_tier_count": 25,
+      "official_featured_car": "No separately documented pass car",
+      "substitution_note": "The Season Pass archive lists this parallel season but does not identify a single featured pass car; this is a GDB-backed fire-themed roster."
+    },
+    {
+      "key": "new_tech_2023",
+      "name": "New Tech Season",
+      "main_brand": "McLaren",
+      "cars": [
+        266,
+        220,
+        106,
+        254,
+        144
+      ],
+      "kind": "official_inspiration",
+      "year": 2023,
+      "official_period": "2023-09-26/2023-10-25",
+      "native_tier_count": 25,
+      "official_featured_car": "McLaren Artura",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "new_tech_reloaded_2023",
+      "name": "New Tech Reloaded Season",
+      "main_brand": "McLaren",
+      "cars": [
+        266,
+        182,
+        135,
+        172,
+        263
+      ],
+      "kind": "official_inspiration",
+      "year": 2023,
+      "official_period": "2023-10-25/2023-11-22",
+      "native_tier_count": 25,
+      "official_featured_car": "McLaren Artura",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "black_friday_2023",
+      "name": "2023 Black Friday Season",
+      "main_brand": "Maserati",
+      "cars": [
+        265,
+        241,
+        98,
+        169,
+        12
+      ],
+      "kind": "official_inspiration",
+      "year": 2023,
+      "official_period": "2023-11-22/2023-12-13",
+      "native_tier_count": 25,
+      "official_featured_car": "Maserati MC20",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "festive_sparks_2023",
+      "name": "Festive Sparks Season",
+      "main_brand": "Lamborghini",
+      "cars": [
+        272,
+        244,
+        192,
+        275,
+        191
+      ],
+      "kind": "official_inspiration",
+      "year": 2023,
+      "official_period": "2023-12-13/2024-01-24",
+      "native_tier_count": 50,
+      "official_featured_car": "Lamborghini Invencible",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "dragon_race_2024",
+      "name": "Dragon Race Season",
+      "main_brand": "Lamborghini",
+      "cars": [
+        272,
+        244,
+        191,
+        194,
+        192
+      ],
+      "kind": "official_inspiration",
+      "year": 2024,
+      "official_period": "2024-01-24/2024-02-21",
+      "native_tier_count": 25,
+      "official_featured_car": "Lamborghini Invencible",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "italian_revolution_1_2024",
+      "name": "Italian Revolution I Season",
+      "main_brand": "Lamborghini",
+      "cars": [
+        275,
+        274,
+        192,
+        165,
+        277
+      ],
+      "kind": "official_inspiration",
+      "year": 2024,
+      "official_period": "2024-02-21/2024-03-20",
+      "native_tier_count": 25,
+      "official_featured_car": "Lamborghini Huracán STO",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "italian_revolution_2_2024",
+      "name": "Italian Revolution II Season",
+      "main_brand": "Lamborghini",
+      "cars": [
+        275,
+        276,
+        219,
+        192,
+        131
+      ],
+      "kind": "official_inspiration",
+      "year": 2024,
+      "official_period": "2024-03-20/2024-04-10",
+      "native_tier_count": 25,
+      "official_featured_car": "Lamborghini Huracán STO",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "west_to_east_2024",
+      "name": "West to East Season",
+      "main_brand": "Porsche",
+      "cars": [
+        283,
+        282,
+        188,
+        93,
+        176
+      ],
+      "kind": "official_inspiration",
+      "year": 2024,
+      "official_period": "2024-04-10/2024-05-01",
+      "native_tier_count": 25,
+      "official_featured_car": "Porsche 911 Carrera RS 3.8",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "eurobloom_2024",
+      "name": "Eurobloom Season",
+      "main_brand": "Porsche",
+      "cars": [
+        283,
+        280,
+        284,
+        98,
+        177
+      ],
+      "kind": "official_inspiration",
+      "year": 2024,
+      "official_period": "2024-05-02/2024-05-29",
+      "native_tier_count": 25,
+      "official_featured_car": "Porsche 911 Carrera RS 3.8",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "supercharged_summer_1_2024",
+      "name": "Supercharged Summer I Season",
+      "main_brand": "Aston Martin",
+      "cars": [
+        288,
+        154,
+        159,
+        156,
+        96
+      ],
+      "kind": "official_inspiration",
+      "year": 2024,
+      "official_period": "2024-05-29/2024-06-25",
+      "native_tier_count": 25,
+      "official_featured_car": "Aston Martin DB12",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "supercharged_summer_2_2024",
+      "name": "Supercharged Summer II Season",
+      "main_brand": "Aston Martin",
+      "cars": [
+        288,
+        154,
+        159,
+        156,
+        96
+      ],
+      "kind": "official_inspiration",
+      "year": 2024,
+      "official_period": "2024-06-26/2024-07-16",
+      "native_tier_count": 25,
+      "official_featured_car": "Aston Martin DB12",
+      "substitution_note": "The second mini-season is retained separately; its cars use the supported Supercharged Summer roster."
+    },
+    {
+      "key": "legends_unite_1_2024",
+      "name": "Legends Unite I Season",
+      "main_brand": "Ford",
+      "cars": [
+        267,
+        123,
+        26,
+        13,
+        19
+      ],
+      "kind": "official_inspiration",
+      "year": 2024,
+      "official_period": "2024-07-17/2024-08-14",
+      "native_tier_count": 25,
+      "official_featured_car": "Ford Mustang RTR Spec 5 10th Anniversary",
+      "substitution_note": "The exact Mustang RTR Spec 5 10th Anniversary is absent from GDB 4.7.0d; Mustang Mach-E1400 and supported Ford cars are used as proxies."
+    },
+    {
+      "key": "legends_unite_2_2024",
+      "name": "Legends Unite II Season",
+      "main_brand": "Ford",
+      "cars": [
+        267,
+        123,
+        26,
+        13,
+        19
+      ],
+      "kind": "official_inspiration",
+      "year": 2024,
+      "official_period": "2024-08-14/2024-09-11",
+      "native_tier_count": 25,
+      "official_featured_car": "No single featured pass car listed",
+      "substitution_note": "No distinct featured car is recorded for this follow-up mini-season; the local roster uses supported Ford cars."
+    },
+    {
+      "key": "back_to_school_2024",
+      "name": "Back to School Season",
+      "main_brand": "Jaguar",
+      "cars": [
+        209,
+        125,
+        181,
+        246,
+        256
+      ],
+      "kind": "official_inspiration",
+      "year": 2024,
+      "official_period": "2024-09-11/2024-09-25",
+      "native_tier_count": 12,
+      "official_featured_car": "Jaguar XE SV Project 8",
+      "substitution_note": "Original season theme and supported featured vehicles are represented using cars present in the legacy 4.7.0d GDB."
+    },
+    {
+      "key": "speed_parade_2024",
+      "name": "Speed Parade Season",
+      "main_brand": "TVR",
+      "cars": [
+        89,
+        29,
+        181,
+        82,
+        180
+      ],
+      "kind": "official_inspiration",
+      "year": 2024,
+      "official_period": "2024-09-25/2024-10-23",
+      "native_tier_count": 25,
+      "official_featured_car": "TVR Sagaris",
+      "substitution_note": "TVR Sagaris is absent from the legacy GDB; supported TVR Griffith and British cars are used as proxies."
+    },
+    {
+      "key": "haunted_wheels_2024",
+      "name": "Haunted Wheels Season",
+      "main_brand": "Ultima",
+      "cars": [
+        179,
+        198,
+        199,
+        175,
+        268
+      ],
+      "kind": "official_inspiration",
+      "year": 2024,
+      "official_period": "2024-10-23/2024-11-20",
+      "native_tier_count": 25,
+      "official_featured_car": "No separately documented pass car",
+      "substitution_note": "The season was concluded in the Mid-Season Update; Halloween-themed GDB cars are used where no distinct pass car is confirmed."
+    },
+    {
+      "key": "black_friday_2024",
+      "name": "2024 Black Friday Season",
+      "main_brand": "Rimac",
+      "cars": [
+        104,
+        169,
+        263,
+        97,
+        144
+      ],
+      "kind": "official_inspiration",
+      "year": 2024,
+      "official_period": "2024-11-20/2024-12-11",
+      "native_tier_count": 26,
+      "official_featured_car": "Rimac Nevera Time Attack",
+      "substitution_note": "The Time Attack variant is not present in the legacy GDB; standard Nevera is used as the closest supported base car."
+    },
+    {
+      "key": "festive_fury_2024",
+      "name": "Festive Fury Season",
+      "main_brand": "Porsche",
+      "cars": [
+        283,
+        111,
+        251,
+        110,
+        218
+      ],
+      "kind": "official_inspiration",
+      "year": 2024,
+      "official_period": "2024-12-11/2025-01-08",
+      "native_tier_count": 25,
+      "official_featured_car": "Porsche 911 Turbo 50 Years",
+      "substitution_note": "The 911 Turbo 50 Years variant is absent; supported Porsche models preserve the season theme."
+    },
+    {
+      "key": "year_of_the_snake_2025",
+      "name": "Year of the Snake",
+      "main_brand": "Porsche",
+      "cars": [
+        283,
+        111,
+        251,
+        110,
+        41
+      ],
+      "kind": "official_inspiration",
+      "year": 2025,
+      "official_period": "2025-01-08/2025-02-05",
+      "native_tier_count": 25,
+      "official_featured_car": "Porsche 911 Turbo 50 Years",
+      "substitution_note": "The 911 Turbo 50 Years edition is absent from the legacy GDB; supported Porsche cars are used."
+    },
+    {
+      "key": "carnival_rush_2025",
+      "name": "Carnival Rush",
+      "main_brand": "Saleen",
+      "cars": [
+        174,
+        188,
+        187,
+        190,
+        189
+      ],
+      "kind": "official_inspiration",
+      "year": 2025,
+      "official_period": "2025-02-05/2025-03-05",
+      "native_tier_count": 25,
+      "official_featured_car": "Praga Bohema",
+      "substitution_note": "Praga Bohema is absent from GDB 4.7.0d; supported hypercars provide a proxy roster."
+    },
+    {
+      "key": "gold_pursuit_2025",
+      "name": "Gold Pursuit",
+      "main_brand": "Koenigsegg",
+      "cars": [
+        86,
+        30,
+        212,
+        160,
+        104
+      ],
+      "kind": "official_inspiration",
+      "year": 2025,
+      "official_period": "2025-03-05/2025-04-02",
+      "native_tier_count": 25,
+      "official_featured_car": "No single featured pass car listed",
+      "substitution_note": "No distinct featured car is recorded for this mini-season; a supported high-performance roster is used."
+    },
+    {
+      "key": "korean_spring_2025",
+      "name": "Korean Spring",
+      "main_brand": "Hyundai",
+      "cars": [
+        74,
+        168,
+        171,
+        167,
+        166
+      ],
+      "kind": "official_inspiration",
+      "year": 2025,
+      "official_period": "2025-04-03/2025-04-30",
+      "native_tier_count": 25,
+      "official_featured_car": "Hyundai IONIQ 5 N",
+      "substitution_note": "Hyundai IONIQ 5 N is absent; the legacy GDB has no verified Hyundai model, so electric-car proxies are used."
+    },
+    {
+      "key": "toyota_and_lexus_2025",
+      "name": "Toyota and Lexus",
+      "main_brand": "Ferrari",
+      "cars": [
+        103,
+        37,
+        51,
+        38,
+        262
+      ],
+      "kind": "official_inspiration",
+      "year": 2025,
+      "official_period": "2025-04-30/2025-05-29",
+      "native_tier_count": 25,
+      "official_featured_car": "Toyota GR Supra 2023",
+      "substitution_note": "Toyota GR Supra 2023 is absent; supported Japanese cars are used as a JDM proxy."
+    },
+    {
+      "key": "pinnacle_of_speed_2025",
+      "name": "Pinnacle of Speed",
+      "main_brand": "BMW",
+      "cars": [
+        253,
+        257,
+        160,
+        285,
+        86
+      ],
+      "kind": "official_inspiration",
+      "year": 2025,
+      "official_period": "2025-05-29/2025-06-26",
+      "native_tier_count": 25,
+      "official_featured_car": "Toyota GR Supra Racing Concept",
+      "substitution_note": "Toyota GR Supra Racing Concept is absent; supported high-speed cars provide a proxy roster."
+    },
+    {
+      "key": "nitro_summer_fest_2025",
+      "name": "Nitro Summer Fest",
+      "main_brand": "Lotus",
+      "cars": [
+        106,
+        164,
+        202,
+        266,
+        178
+      ],
+      "kind": "official_inspiration",
+      "year": 2025,
+      "official_period": "2025-06-26/2025-07-24",
+      "native_tier_count": 25,
+      "official_featured_car": "No single featured pass car listed",
+      "substitution_note": "No distinct featured pass car is listed; a supported speed-focused roster is used."
+    },
+    {
+      "key": "legacy_of_speed_2025",
+      "name": "Legacy of Speed",
+      "main_brand": "Ferrari",
+      "cars": [
+        21,
+        83,
+        24,
+        22,
+        130
+      ],
+      "kind": "official_inspiration",
+      "year": 2025,
+      "official_period": "2025-07-24/2025-08-20",
+      "native_tier_count": 25,
+      "official_featured_car": "Ferrari F12 Berlinetta",
+      "substitution_note": "The original F12 Berlinetta is absent; Ferrari F12tdf represents the closest supported F12 model."
+    },
+    {
+      "key": "heatwave_afterburn_2025",
+      "name": "Heatwave: Afterburn",
+      "main_brand": "Mercedes-Benz",
+      "cars": [
+        259,
+        79,
+        224,
+        271,
+        156
+      ],
+      "kind": "official_inspiration",
+      "year": 2025,
+      "official_period": "2025-08-20/2025-09-18",
+      "native_tier_count": 25,
+      "official_featured_car": "Mercedes-Benz Silver Lightning",
+      "substitution_note": "Silver Lightning is absent from GDB 4.7.0d; supported Mercedes-Benz performance cars are used as proxies."
+    },
+    {
+      "key": "crimson_equinox_2025",
+      "name": "Crimson Equinox",
+      "main_brand": "Lamborghini",
+      "cars": [
+        191,
+        21,
+        275,
+        83,
+        154
+      ],
+      "kind": "official_inspiration",
+      "year": 2025,
+      "official_period": "2025-09-18/2025-10-16",
+      "native_tier_count": 25,
+      "official_featured_car": "Lamborghini Auténtica",
+      "substitution_note": "Lamborghini Auténtica is absent; Countach LPI, Huracán STO and supported Italian cars provide a proxy roster."
+    },
+    {
+      "key": "phantom_riders_2025",
+      "name": "Phantom Riders",
+      "main_brand": "Lotus",
+      "cars": [
+        106,
+        184,
+        64,
+        264,
+        166
+      ],
+      "kind": "official_inspiration",
+      "year": 2025,
+      "official_period": "2025-10-16/2025-11-13",
+      "native_tier_count": 25,
+      "official_featured_car": "Lotus Emeya",
+      "substitution_note": "Lotus Emeya is absent; supported Lotus and electric hypercars are used as proxies."
+    },
+    {
+      "key": "black_friday_2025",
+      "name": "2025 Black Friday",
+      "main_brand": "Ford",
+      "cars": [
+        267,
+        97,
+        106,
+        104,
+        154
+      ],
+      "kind": "official_inspiration",
+      "year": 2025,
+      "official_period": "2025-11-13/2025-12-11",
+      "native_tier_count": 25,
+      "official_featured_car": "Ford Mustang Mach-E1400 / Pininfarina B95",
+      "substitution_note": "Pininfarina B95 is absent; Mustang Mach-E1400 and supported electric hypercars are used."
+    },
+    {
+      "key": "holiday_overdrive_2025",
+      "name": "Holiday Overdrive",
+      "main_brand": "McLaren",
+      "cars": [
+        202,
+        35,
+        94,
+        69,
+        126
+      ],
+      "kind": "official_inspiration",
+      "year": 2025,
+      "official_period": "2025-12-11/2026-01-08",
+      "native_tier_count": 25,
+      "official_featured_car": "McLaren 750S Coupé",
+      "substitution_note": "McLaren 750S Coupé is absent; McLaren 765LT and supported McLaren cars are used as proxies."
+    },
+    {
+      "key": "speed_resolutions",
+      "name": "Speed Resolutions",
+      "main_brand": "McLaren",
+      "cars": [
+        94,
+        35,
+        69
+      ],
+      "kind": "official_inspiration",
+      "year": null,
+      "official_period": "2026-01-08/2026-02-03",
+      "native_tier_count": null,
+      "official_featured_car": null,
+      "substitution_note": "McLaren 750S is absent; use three supported McLaren models."
+    },
+    {
+      "key": "flames_of_fortune",
+      "name": "Flames of Fortune",
+      "main_brand": "Aston Martin",
+      "cars": [
+        89,
+        47,
+        92
+      ],
+      "kind": "official_inspiration",
+      "year": null,
+      "official_period": "2026-02-03/2026-03-03",
+      "native_tier_count": null,
+      "official_featured_car": null,
+      "substitution_note": "Lexus LFA is absent; Aston Martin trio supplies a similar premium GT theme."
+    },
+    {
+      "key": "voltage_rush",
+      "name": "Voltage Rush",
+      "main_brand": "Italian",
+      "cars": [
+        114,
+        133,
+        23
+      ],
+      "kind": "official_inspiration",
+      "year": null,
+      "official_period": "2026-03-03/2026-03-31",
+      "native_tier_count": null,
+      "official_featured_car": null,
+      "substitution_note": "The modern season featured newer cars/events (including Icona Vulcano Spyder) absent from the legacy 4.7.0d GDB; this uses three locally supported Italian cars as a season-theme proxy, not an exact original car lineup."
+    },
+    {
+      "key": "porsche_of_legends",
+      "name": "Porsche of Legends",
+      "main_brand": "Porsche",
+      "cars": [
+        53,
+        41,
+        85
+      ],
+      "kind": "official_inspiration",
+      "year": null,
+      "official_period": "2026-03-31/2026-04-28",
+      "native_tier_count": null,
+      "official_featured_car": null,
+      "substitution_note": "Uses supported Porsche models; exact Asphalt Edition variant is unavailable."
+    },
+    {
+      "key": "road_to_glory",
+      "name": "Road to Glory",
+      "main_brand": "Porsche",
+      "cars": [
+        109,
+        112,
+        110
+      ],
+      "kind": "official_inspiration",
+      "year": null,
+      "official_period": "2026-04-28/2026-05-27",
+      "native_tier_count": null,
+      "official_featured_car": null,
+      "substitution_note": "The original 2026 Legend Pass featured the Porsche 911 GT3 R Rennsport, which is absent from this legacy GDB; supported Porsche race cars are used as a local proxy."
+    },
+    {
+      "key": "audi_season",
+      "name": "Audi Season",
+      "main_brand": "BMW",
+      "cars": [
+        9,
+        11,
+        138
+      ],
+      "kind": "official_inspiration",
+      "year": null,
+      "official_period": "2026-05-27/2026-06-23",
+      "native_tier_count": null,
+      "official_featured_car": null,
+      "substitution_note": "Audi models are absent from this legacy GDB; BMW is the closest supported German-brand family."
+    },
+    {
+      "key": "raw_circuit",
+      "name": "Raw Circuit",
+      "main_brand": "BMW",
+      "cars": [
+        9,
+        11,
+        138
+      ],
+      "kind": "official_inspiration",
+      "year": null,
+      "official_period": "2026-06-24/2026-07-22",
+      "native_tier_count": null,
+      "official_featured_car": null,
+      "substitution_note": "Audi R8 LP V10 and Team Fordzilla P1 are not available; BMW German-performance analogues."
+    },
+    {
+      "key": "touge_masters",
+      "name": "Touge Masters",
+      "main_brand": "Nissan",
+      "cars": [
+        51,
+        38,
+        262
+      ],
+      "kind": "official_inspiration",
+      "year": null,
+      "official_period": "2026-07-21/2026-08-18",
+      "native_tier_count": null,
+      "official_featured_car": null,
+      "substitution_note": "Local Nissan/JDM trio for the R34/Supra/RX-7 drift theme."
+    },
+    {
+      "key": "pixel_pursuit",
+      "name": "Pixel Pursuit",
+      "main_brand": "Porsche",
+      "cars": [
+        41,
+        53,
+        85,
+        108,
+        110
+      ],
+      "kind": "official_inspiration",
+      "year": null,
+      "official_period": "2026-08-18/2026-09-15",
+      "native_tier_count": null,
+      "official_featured_car": null,
+      "substitution_note": "PAC-MAN Porsche edition is not in this GDB; standard 718 Cayman is the analogue."
+    },
+    {
+      "key": "sunset_speedaway",
+      "name": "Sunset Speedaway",
+      "main_brand": "McLaren",
+      "cars": [
+        94,
+        35,
+        69
+      ],
+      "kind": "official_inspiration",
+      "year": null,
+      "official_period": "2026-09-14/2026-10-14",
+      "native_tier_count": null,
+      "official_featured_car": null,
+      "substitution_note": "Brand-focused adaptation; preserves the speed/road-trip theme."
+    },
+    {
+      "key": "brawl_of_the_deep",
+      "name": "Brawl of the Deep",
+      "main_brand": "BMW",
+      "cars": [
+        9,
+        11,
+        138
+      ],
+      "kind": "official_inspiration",
+      "year": null,
+      "official_period": "2026-10-14/2026-11-11",
+      "native_tier_count": null,
+      "official_featured_car": null,
+      "substitution_note": "BMW M4 GT4 EVO is absent; use the closest supported BMW trio."
+    },
+    {
+      "key": "lamborghini_raging_bull",
+      "name": "LAMBORGHINI: RAGING BULL",
+      "main_brand": "Lamborghini",
+      "cars": [
+        77,
+        33,
+        34
+      ],
+      "kind": "brand_preset",
+      "inspiration": "Brand-exclusive season structure requested by user."
+    },
+    {
+      "key": "mclaren_apex",
+      "name": "MCLAREN: APEX PREDATORS",
+      "main_brand": "McLaren",
+      "cars": [
+        94,
+        35,
+        69
+      ],
+      "kind": "brand_preset",
+      "inspiration": "Speed Resolutions / Sunset Speedaway adaptation."
+    },
+    {
+      "key": "porsche_heritage",
+      "name": "PORSCHE: LEGENDS REBORN",
+      "main_brand": "Porsche",
+      "cars": [
+        41,
+        53,
+        85,
+        108,
+        110
+      ],
+      "kind": "brand_preset",
+      "inspiration": "Porsche of Legends / Pixel Pursuit adaptation."
+    },
+    {
+      "key": "ferrari_corsa",
+      "name": "FERRARI: ROSSO CORSA",
+      "main_brand": "Ferrari",
+      "cars": [
+        21,
+        22,
+        23
+      ],
+      "kind": "brand_preset",
+      "inspiration": "Season built from supported Ferrari GDB cars."
+    },
+    {
+      "key": "bugatti_royalty",
+      "name": "BUGATTI: ROYAL BLOODLINE",
+      "main_brand": "Bugatti",
+      "cars": [
+        12,
+        140,
+        162
+      ],
+      "kind": "brand_preset",
+      "inspiration": "Season built from supported Bugatti GDB cars."
+    },
+    {
+      "key": "bmw_m_power",
+      "name": "BMW: M POWER",
+      "main_brand": "BMW",
+      "cars": [
+        9,
+        11,
+        138
+      ],
+      "kind": "brand_preset",
+      "inspiration": "Brawl of the Deep / Raw Circuit / Audi Season adaptation."
+    },
+    {
+      "key": "nissan_touge",
+      "name": "NISSAN: TOUGE MASTERS",
+      "main_brand": "Nissan",
+      "cars": [
+        51,
+        38,
+        262
+      ],
+      "kind": "brand_preset",
+      "inspiration": "Touge Masters JDM drift adaptation."
+    },
+    {
+      "key": "aston_martin_gt",
+      "name": "ASTON MARTIN: GRAND TOUR",
+      "main_brand": "Aston Martin",
+      "cars": [
+        89,
+        47,
+        92
+      ],
+      "kind": "brand_preset",
+      "inspiration": "Flames of Fortune premium GT adaptation."
+    },
+    {
+      "key": "porsche_legacy",
+      "name": "PORSCHE SEASON: FERDINAND'S LEGACY",
+      "main_brand": "Porsche",
+      "cars": [
+        111,
+        41,
+        53,
+        108,
+        110
+      ],
+      "kind": "historical_legacy",
+      "inspiration": "Porsche Season (Ferdinand's Legacy, 2020); adapted to the current 100-tier Legend Pass client format."
+    },
+    {
+      "key": "halloween_haunted_garage",
+      "name": "HALLOWEEN: HAUNTED GARAGE",
+      "main_brand": "Pininfarina",
+      "cars": [
+        97,
+        54,
+        136,
+        268,
+        77
+      ],
+      "kind": "custom_special",
+      "inspiration": "Halloween-themed roster based on vehicles with documented Halloween decal associations or Halloween event appearances."
+    }
+  ],
+  "rotation_policy": {
+    "duration_days": 30,
+    "current_test": "porsche_legacy",
+    "next_rotation": "alternating_official_generated",
+    "random_generator": "mixed D/C/B/A/S classes; distinct manufacturers; avoid recently overused brands; 50-60% exact main-prize blueprint share",
+    "archive_contains_all_existing_presets": true,
+    "client_active_seasons_at_once": 1,
+    "official_2026_seasons_in_catalog": 11,
+    "note": "Official archive and infinite generated seasons alternate. Current non-official curated seasons count as generated-side; therefore Halloween is followed by a random official season.",
+    "official_season_pass_count": 73,
+    "official_seasons_by_year": {
+      "2020": 6,
+      "2021": 7,
+      "2022": 9,
+      "2023": 13,
+      "2024": 14,
+      "2025": 13,
+      "2026": 11
+    },
+    "alternation": "official_then_generated_then_official",
+    "official_selection": "random_without_replacement_until_all_73_used_then_new_random_cycle",
+    "generated_selection": "fresh random GDB season with mixed classes and brands",
+    "all_official_inspirations_preserved": true,
+    "low_star_replacement": "cars with 3 stars or fewer replaced by nearest GDB rank within same class where available"
+  },
+  "active_season_runtime": {
+    "key": "halloween_haunted_garage__s1",
+    "event_id": "4f08bac7-9a7a-56dc-a580-8b749506bd0a",
+    "name": "HALLOWEEN: HAUNTED GARAGE",
+    "main_brand": "Pininfarina",
+    "featured_cars": [
+      97,
+      54,
+      136,
+      268,
+      77
+    ],
+    "pack_pool_count": 10,
+    "start_utc": "2026-11-01T01:55:00Z",
+    "end_utc": "2026-12-01T01:55:00Z"
+  },
+  "next_rotation_sequence": 5,
+  "random_generation_version": 3,
+  "generated_history": [],
+  "catalog_audit": {
+    "audited_build": "R53",
+    "official_season_pass_count": 73,
+    "official_seasons_by_year": {
+      "2020": 6,
+      "2021": 7,
+      "2022": 9,
+      "2023": 13,
+      "2024": 14,
+      "2025": 13,
+      "2026": 11
+    },
+    "generated_brand_preset_count": 8,
+    "special_season_count": 2,
+    "all_catalog_presets_have_100_tier_generator": true,
+    "official_tier_structure_note": "Original native tier counts are retained as metadata; this legacy server generates a 100-tier adapted pass for every archived official season.",
+    "all_official_inspirations_preserved": true,
+    "low_star_replacement": "cars with 3 stars or fewer replaced by nearest GDB rank within same class where available"
+  },
+  "alternating_rotation": {
+    "enabled": true,
+    "initial_current_kind": "generated",
+    "next_kind_after_current": "official",
+    "official_pool": "official_inspirations",
+    "official_count": 73,
+    "official_sampling": "random_without_replacement_per_pool_cycle",
+    "generated_sampling": "fresh runtime generation; varied D/C/B/A/S classes and manufacturers",
+    "period_days": 30,
+    "post_catalog_behavior": "continue alternating forever; reshuffle official pool after exhaustion"
+  }
+}

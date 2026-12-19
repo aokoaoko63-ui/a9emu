@@ -1,0 +1,2181 @@
+{
+  "_source": "Historical official-season adaptation / deterministic branded 100-tier Legend Pass; not an original Gameloft reward table.",
+  "_important": "100 levels. Every free and premium level has a reward. Season packs remain server-opened rewards and are separate from genuine Wild Cards. Each pack grants three cards from the season pool. Reward positions are randomized deterministically by the unique season seed.",
+  "_tier_count": 100,
+  "_generator": {
+    "version": 5,
+    "preset": "halloween_haunted_garage",
+    "seed": "R50-HALLOWEEN-HAUNTED-GARAGE",
+    "main_brand": "Pininfarina",
+    "mode": "halloween_curated",
+    "main_prize_car": {
+      "id": 97,
+      "name": "Pininfarina Battista",
+      "brand": "Pininfarina"
+    },
+    "featured_car_count": 5,
+    "pack_pool_count": 10
+  },
+  "_official_inspiration": null,
+  "_season_cars": [
+    {
+      "id": 97,
+      "name": "Pininfarina Battista"
+    },
+    {
+      "id": 54,
+      "name": "Pagani Huayra BC"
+    },
+    {
+      "id": 136,
+      "name": "Bugatti La Voiture Noire"
+    },
+    {
+      "id": 268,
+      "name": "Bugatti Chiron Super Sport 300+"
+    },
+    {
+      "id": 77,
+      "name": "Lamborghini Huracán EVO Spyder"
+    }
+  ],
+  "_season_pack_pool": [
+    {
+      "id": 97,
+      "name": "Pininfarina Battista",
+      "weight": 10000
+    },
+    {
+      "id": 54,
+      "name": "Pagani Huayra BC",
+      "weight": 10000
+    },
+    {
+      "id": 136,
+      "name": "Bugatti La Voiture Noire",
+      "weight": 10000
+    },
+    {
+      "id": 268,
+      "name": "Bugatti Chiron Super Sport 300+",
+      "weight": 10000
+    },
+    {
+      "id": 77,
+      "name": "Lamborghini Huracán EVO Spyder",
+      "weight": 10000
+    },
+    {
+      "id": 69,
+      "name": "McLaren 570S Spider",
+      "weight": 10000
+    },
+    {
+      "id": 176,
+      "name": "Pagani Zonda R",
+      "weight": 10000
+    },
+    {
+      "id": 12,
+      "name": "Bugatti Chiron",
+      "weight": 10000
+    },
+    {
+      "id": 32,
+      "name": "Lamborghini Egoista",
+      "weight": 10000
+    },
+    {
+      "id": 53,
+      "name": "Porsche 918 Spyder",
+      "weight": 10000
+    }
+  ],
+  "_bonus_blueprint_drops": {
+    "free": {
+      "tier": 49,
+      "car": "Ferrari F12tdf",
+      "id": 21
+    },
+    "premium": [
+      {
+        "tier": 35,
+        "car": "Nissan GT-R Nismo",
+        "id": 51
+      },
+      {
+        "tier": 78,
+        "car": "BMW i8 Roadster",
+        "id": 138
+      }
+    ]
+  },
+  "_reward_balance": {
+    "free": {
+      "direct_blueprints": 36,
+      "credits": 700000,
+      "tokens": 0,
+      "import_packs": 3,
+      "season_packs": 2
+    },
+    "premium": {
+      "direct_blueprints": 84,
+      "wildcard_cards": 5,
+      "credits": 4125000,
+      "tokens": 2255,
+      "every_tier_occupied": true,
+      "season_packs": 56,
+      "cards_per_pack": 3,
+      "total_pack_cards": 168,
+      "import_packs": 4,
+      "cosmetics": 0
+    },
+    "total_claimable_credits": 4825000,
+    "premium_reward_entries": 119,
+    "premium_multi_reward_tiers": 17,
+    "premium_double_reward_tiers": [
+      8,
+      25,
+      30,
+      35,
+      36,
+      40,
+      47,
+      61,
+      70,
+      72,
+      75,
+      77,
+      78,
+      88,
+      89
+    ],
+    "premium_triple_reward_tiers": [
+      44,
+      100
+    ],
+    "wildcard_cards": 5,
+    "final_tier": {
+      "tier": 100,
+      "featured_car_blueprints": 5,
+      "car": "Pininfarina Battista",
+      "tokens": 500,
+      "credits": 1000000
+    },
+    "card_pool_weights": {
+      "97": 10000,
+      "54": 10000,
+      "136": 10000,
+      "268": 10000,
+      "77": 10000,
+      "69": 10000,
+      "176": 10000,
+      "12": 10000,
+      "32": 10000,
+      "53": 10000
+    },
+    "pack_pool_car_count": 10,
+    "featured_car_count": 5,
+    "random_off_theme_blueprint_drops": 3,
+    "randomized_pack_tiers": [
+      4,
+      13,
+      21,
+      45,
+      48,
+      50,
+      52,
+      56,
+      67,
+      79,
+      85,
+      98
+    ]
+  },
+  "tiers": [
+    [
+      1,
+      0,
+      [
+        [
+          "bp",
+          1,
+          "Pininfarina Battista"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Pagani Huayra BC"
+        ]
+      ]
+    ],
+    [
+      2,
+      80,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      3,
+      160,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Huracán EVO Spyder"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      4,
+      240,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Huracán EVO Spyder"
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          4,
+          49969
+        ]
+      ]
+    ],
+    [
+      5,
+      320,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Pininfarina Battista"
+        ]
+      ]
+    ],
+    [
+      6,
+      400,
+      [
+        [
+          "bp",
+          1,
+          "Bugatti Chiron Super Sport 300+"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      7,
+      480,
+      [
+        [
+          "bp",
+          1,
+          "Bugatti Chiron Super Sport 300+"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Lamborghini Huracán EVO Spyder"
+        ]
+      ]
+    ],
+    [
+      8,
+      565,
+      [
+        [
+          "bp",
+          1,
+          "Pininfarina Battista"
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            3,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      9,
+      650,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ]
+    ],
+    [
+      10,
+      735,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Pagani Huayra BC"
+        ]
+      ]
+    ],
+    [
+      11,
+      820,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      12,
+      905,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      13,
+      990,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      14,
+      1080,
+      [
+        [
+          "bp",
+          1,
+          "Bugatti La Voiture Noire"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Pagani Huayra BC"
+        ]
+      ]
+    ],
+    [
+      15,
+      1170,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Pagani Huayra BC"
+        ]
+      ]
+    ],
+    [
+      16,
+      1260,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Lamborghini Huracán EVO Spyder"
+        ]
+      ]
+    ],
+    [
+      17,
+      1350,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Lamborghini Huracán EVO Spyder"
+        ]
+      ]
+    ],
+    [
+      18,
+      1445,
+      [
+        [
+          "bp",
+          1,
+          "Pagani Huayra BC"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      19,
+      1540,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Bugatti Chiron Super Sport 300+"
+        ]
+      ]
+    ],
+    [
+      20,
+      1635,
+      [
+        [
+          "bp",
+          1,
+          "Pininfarina Battista"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      21,
+      1730,
+      [
+        [
+          "bp",
+          1,
+          "Bugatti La Voiture Noire"
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          4,
+          49969
+        ]
+      ]
+    ],
+    [
+      22,
+      1825,
+      [
+        [
+          "bp",
+          1,
+          "Bugatti La Voiture Noire"
+        ],
+        [
+          "season_pack",
+          1,
+          49969
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      23,
+      1920,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      24,
+      2020,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      25,
+      2120,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Bugatti La Voiture Noire"
+        ],
+        [
+          "bp",
+          1,
+          "Pininfarina Battista"
+        ]
+      ]
+    ],
+    [
+      26,
+      2220,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Huracán EVO Spyder"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      27,
+      2320,
+      [
+        [
+          "bp",
+          1,
+          "Bugatti La Voiture Noire"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      28,
+      2425,
+      [
+        [
+          "bp",
+          1,
+          "Pininfarina Battista"
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      29,
+      2530,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      30,
+      2640,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Pagani Huayra BC"
+        ],
+        [
+          "bp",
+          1,
+          "Pininfarina Battista"
+        ]
+      ]
+    ],
+    [
+      31,
+      2750,
+      [
+        [
+          "bp",
+          1,
+          "Bugatti Chiron Super Sport 300+"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      32,
+      2860,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ]
+    ],
+    [
+      33,
+      2970,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ],
+        [
+          "season_pack",
+          1,
+          49969
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Bugatti La Voiture Noire"
+        ]
+      ]
+    ],
+    [
+      34,
+      3085,
+      [
+        [
+          "bp",
+          1,
+          "Bugatti Chiron Super Sport 300+"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      35,
+      3200,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Pininfarina Battista"
+        ],
+        [
+          "bp",
+          1,
+          "Nissan GT-R Nismo"
+        ]
+      ]
+    ],
+    [
+      36,
+      3315,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ],
+        [
+          "bp",
+          1,
+          "Pininfarina Battista"
+        ]
+      ]
+    ],
+    [
+      37,
+      3430,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Huracán EVO Spyder"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      38,
+      3550,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Huracán EVO Spyder"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      39,
+      3670,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      40,
+      3790,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Pininfarina Battista"
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      41,
+      3910,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Pininfarina Battista"
+        ]
+      ]
+    ],
+    [
+      42,
+      4035,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      43,
+      4160,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      44,
+      4290,
+      [
+        [
+          "bp",
+          1,
+          "Bugatti Chiron Super Sport 300+"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Bugatti Chiron Super Sport 300+"
+        ],
+        [
+          "bp",
+          1,
+          "Bugatti Chiron Super Sport 300+"
+        ],
+        [
+          "bp",
+          1,
+          "Bugatti Chiron Super Sport 300+"
+        ]
+      ]
+    ],
+    [
+      45,
+      4420,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      46,
+      4550,
+      [
+        [
+          "bp",
+          1,
+          "Bugatti La Voiture Noire"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Pininfarina Battista"
+        ]
+      ]
+    ],
+    [
+      47,
+      4680,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Lamborghini Huracán EVO Spyder"
+        ],
+        [
+          "bp",
+          1,
+          "Bugatti Chiron Super Sport 300+"
+        ]
+      ]
+    ],
+    [
+      48,
+      4810,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          4,
+          49969
+        ]
+      ]
+    ],
+    [
+      49,
+      4940,
+      [
+        [
+          "bp",
+          1,
+          "Pagani Huayra BC"
+        ],
+        [
+          "bp",
+          1,
+          "Ferrari F12tdf"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      50,
+      5075,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      51,
+      5210,
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Huracán EVO Spyder"
+        ]
+      ],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ]
+    ],
+    [
+      52,
+      5345,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      53,
+      5480,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Pagani Huayra BC"
+        ]
+      ]
+    ],
+    [
+      54,
+      5615,
+      [
+        [
+          "bp",
+          1,
+          "Bugatti La Voiture Noire"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      55,
+      5750,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      56,
+      5890,
+      [
+        [
+          "bp",
+          1,
+          "Bugatti Chiron Super Sport 300+"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      57,
+      6030,
+      [
+        [
+          "bp",
+          1,
+          "Bugatti La Voiture Noire"
+        ]
+      ],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ]
+    ],
+    [
+      58,
+      6170,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Bugatti Chiron Super Sport 300+"
+        ]
+      ]
+    ],
+    [
+      59,
+      6310,
+      [
+        [
+          "bp",
+          1,
+          "Pininfarina Battista"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      60,
+      6455,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Pininfarina Battista"
+        ]
+      ]
+    ],
+    [
+      61,
+      6600,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            2,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      62,
+      6745,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Pininfarina Battista"
+        ]
+      ]
+    ],
+    [
+      63,
+      6890,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      64,
+      7035,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      65,
+      7180,
+      [
+        [
+          "bp",
+          1,
+          "Pagani Huayra BC"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Pagani Huayra BC"
+        ]
+      ]
+    ],
+    [
+      66,
+      7330,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      67,
+      7480,
+      [
+        [
+          "bp",
+          1,
+          "Bugatti Chiron Super Sport 300+"
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      68,
+      7630,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      69,
+      7780,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      70,
+      7930,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            4,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      71,
+      8080,
+      [
+        [
+          "bp",
+          1,
+          "Bugatti La Voiture Noire"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      72,
+      8230,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Lamborghini Huracán EVO Spyder"
+        ],
+        [
+          "bp",
+          1,
+          "Bugatti La Voiture Noire"
+        ]
+      ]
+    ],
+    [
+      73,
+      8380,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      74,
+      8535,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      75,
+      8690,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ],
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Pagani Huayra BC"
+        ],
+        [
+          "bp",
+          1,
+          "Bugatti La Voiture Noire"
+        ]
+      ]
+    ],
+    [
+      76,
+      8845,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Pininfarina Battista"
+        ]
+      ]
+    ],
+    [
+      77,
+      9000,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Pininfarina Battista"
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      78,
+      9155,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ],
+        [
+          "bp",
+          1,
+          "BMW i8 Roadster"
+        ]
+      ]
+    ],
+    [
+      79,
+      9310,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          4,
+          49969
+        ]
+      ]
+    ],
+    [
+      80,
+      9470,
+      [
+        [
+          "bp",
+          1,
+          "Bugatti La Voiture Noire"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Lamborghini Huracán EVO Spyder"
+        ]
+      ]
+    ],
+    [
+      81,
+      9630,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      82,
+      9790,
+      [
+        [
+          "bp",
+          1,
+          "Bugatti La Voiture Noire"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Pininfarina Battista"
+        ]
+      ]
+    ],
+    [
+      83,
+      9950,
+      [
+        [
+          "bp",
+          1,
+          "Pagani Huayra BC"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      84,
+      10115,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      85,
+      10280,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      86,
+      10445,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      87,
+      10610,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      88,
+      10775,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ],
+        [
+          "bp",
+          1,
+          "Bugatti La Voiture Noire"
+        ]
+      ]
+    ],
+    [
+      89,
+      10940,
+      [
+        [
+          "bp",
+          1,
+          "Bugatti La Voiture Noire"
+        ],
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ],
+        [
+          "bp",
+          1,
+          "Pagani Huayra BC"
+        ]
+      ]
+    ],
+    [
+      90,
+      11110,
+      [
+        [
+          "bp",
+          1,
+          "Pagani Huayra BC"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Bugatti La Voiture Noire"
+        ]
+      ]
+    ],
+    [
+      91,
+      11280,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Lamborghini Huracán EVO Spyder"
+        ]
+      ]
+    ],
+    [
+      92,
+      11450,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Bugatti Chiron Super Sport 300+"
+        ]
+      ]
+    ],
+    [
+      93,
+      11620,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          1,
+          "Lamborghini Huracán EVO Spyder"
+        ]
+      ]
+    ],
+    [
+      94,
+      11795,
+      [
+        [
+          "bp",
+          1,
+          "Pininfarina Battista"
+        ]
+      ],
+      [
+        [
+          "bp",
+          1,
+          "Pininfarina Battista"
+        ]
+      ]
+    ],
+    [
+      95,
+      11970,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      96,
+      12145,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          1,
+          "Pininfarina Battista"
+        ]
+      ]
+    ],
+    [
+      97,
+      12320,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      98,
+      12495,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      99,
+      12670,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ],
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      100,
+      12845,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          5,
+          "Pininfarina Battista"
+        ],
+        [
+          "tokens",
+          500,
+          "tokens"
+        ],
+        [
+          "credits",
+          1,
+          1000000
+        ]
+      ]
+    ]
+  ],
+  "_active_event": {
+    "id": "4f08bac7-9a7a-56dc-a580-8b749506bd0a",
+    "type": "0xD90F9B23",
+    "name": "HALLOWEEN: HAUNTED GARAGE",
+    "start_utc": "2026-11-01T01:55:00Z",
+    "end_utc": "2026-12-01T01:55:00Z"
+  },
+  "_rotation": {
+    "sequence": 4,
+    "cycle": 1,
+    "duration_days": 30,
+    "unique_event_uuid": true,
+    "next_mode": "official_random",
+    "alternation": "official_then_generated_then_official"
+  },
+  "_notes": [
+    "Halloween test roster: five featured cars and ten-car server-side pack pool.",
+    "Exact Halloween decal visual IDs are not decoded in the supplied 4.7.0d GDB; no fabricated decal IDs are emitted."
+  ]
+}

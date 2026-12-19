@@ -1,0 +1,79 @@
+{
+ "JsonVersion": "20.0.1",
+ "LegislationVersion": "LEGO_ADS_20.0.1",
+ "PID": "0",
+ "ClientID": "asphalt:6811:85636:4.7.0d:windows:steam",
+ "LegislationTypes": [
+  "RotW"
+ ],
+ "StoreType": [
+  "google",
+  "steam"
+ ],
+ "RotW": {
+  "Mixt_Standard": {
+   "age_ranges": [
+    {
+     "name": "adult",
+     "min_age": 0,
+     "max_age": 200,
+     "restrictionList": ""
+    }
+   ]
+  },
+  "google": {
+   "age_ranges": [
+    {
+     "name": "adult",
+     "min_age": 0,
+     "max_age": 200,
+     "restrictionList": ""
+    }
+   ]
+  }
+ },
+ "Mixt_Standard": {
+  "RotW": {
+   "age_ranges": [
+    {
+     "name": "adult",
+     "min_age": 0,
+     "max_age": 200,
+     "restrictionList": ""
+    }
+   ]
+  },
+  "google": {
+   "age_ranges": [
+    {
+     "name": "adult",
+     "min_age": 0,
+     "max_age": 200,
+     "restrictionList": ""
+    }
+   ]
+  }
+ },
+ "google": {
+  "RotW": {
+   "age_ranges": [
+    {
+     "name": "adult",
+     "min_age": 0,
+     "max_age": 200,
+     "restrictionList": ""
+    }
+   ]
+  },
+  "Mixt_Standard": {
+   "age_ranges": [
+    {
+     "name": "adult",
+     "min_age": 0,
+     "max_age": 200,
+     "restrictionList": ""
+    }
+   ]
+  }
+ }
+}

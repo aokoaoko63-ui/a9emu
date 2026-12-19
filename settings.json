@@ -1,0 +1,19 @@
+{
+  "mode": "normal",
+  "name": "Player",
+  "age": null,
+  "language": "",
+  "skip_tutorial": false,
+  "control": "touchdrive",
+  "start_credits": 5000,
+  "start_tokens": 50,
+  "cheat": {
+    "cars": "all",
+    "car_stars": 1,
+    "credits": 99999999,
+    "tokens": 999999,
+    "other_currencies": 99999,
+    "career": "all",
+    "cars_max": false
+  }
+}

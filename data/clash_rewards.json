@@ -1,0 +1,10 @@
+{
+  "actif": true,
+  "_note": "Clash Market currency earned per valid completed career race. Base 60-second values match the earlier verified server trace. Failed races receive nothing.",
+  "dorees_60s": 15,
+  "violettes_60s": 15,
+  "multiplicateurs": {"30": 0.5, "60": 1.0, "90": 1.5, "120": 2.0},
+  "bonus_chapitre_pourcent": 10,
+  "campagne": true,
+  "showroom": false
+}

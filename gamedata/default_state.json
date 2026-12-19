@@ -1,0 +1,916 @@
+{
+ "_@sig": 1205660793,
+ "_@ver": {
+  "_@major": 4,
+  "_@minor": 7,
+  "_@build": 2
+ },
+ "_@dat": {
+  "blackMarket": {
+   "data": {
+    "locked": false,
+    "slots": [
+     {
+      "has_item": false,
+      "total": 0,
+      "remaining": 0,
+      "currency": 0,
+      "basePrice": 0,
+      "stepAmount": 0,
+      "slotType": 2
+     },
+     {
+      "has_item": false,
+      "total": 0,
+      "remaining": 0,
+      "currency": 0,
+      "basePrice": 0,
+      "stepAmount": 0,
+      "slotType": 2
+     },
+     {
+      "has_item": false,
+      "total": 0,
+      "remaining": 0,
+      "currency": 0,
+      "basePrice": 0,
+      "stepAmount": 0,
+      "slotType": 2
+     },
+     {
+      "has_item": false,
+      "total": 0,
+      "remaining": 0,
+      "currency": 0,
+      "basePrice": 0,
+      "stepAmount": 0,
+      "slotType": 2
+     },
+     {
+      "has_item": false,
+      "total": 0,
+      "remaining": 0,
+      "currency": 0,
+      "basePrice": 0,
+      "stepAmount": 0,
+      "slotType": 2
+     },
+     {
+      "has_item": false,
+      "total": 0,
+      "remaining": 0,
+      "currency": 0,
+      "basePrice": 0,
+      "stepAmount": 0,
+      "slotType": 2
+     },
+     {
+      "has_item": false,
+      "total": 0,
+      "remaining": 0,
+      "currency": 0,
+      "basePrice": 0,
+      "stepAmount": 0,
+      "slotType": 2
+     },
+     {
+      "has_item": false,
+      "total": 0,
+      "remaining": 0,
+      "currency": 0,
+      "basePrice": 0,
+      "stepAmount": 0,
+      "slotType": 2
+     }
+    ],
+    "consecutiveAppearances": [],
+    "cooldownRefreshes": [],
+    "dailyRefreshes": 0,
+    "nextDailyResetTime": 0,
+    "nextAutoRefreshTime": 0
+   }
+  },
+  "career": {
+   "data": {
+    "career": {
+     "flags": 0
+    },
+    "seasons": [],
+    "events": [],
+    "chapters": []
+   }
+  },
+  "gachaSystem": {
+   "data": {
+    "State": {
+     "locked": false,
+     "nextRetentionBoxReadyTime": 0,
+     "openedGachaBoxes": [],
+     "openedEventBoxes": [],
+     "nextSponsorshipRetentionBoxReadyTime": 0
+    }
+   }
+  },
+  "inventory": {
+   "data": {
+    "cars": [],
+    "wallets": [
+     {
+      "balance": 0,
+      "currency": 0
+     },
+     {
+      "balance": 0,
+      "currency": 1
+     },
+     {
+      "balance": 0,
+      "currency": 2
+     },
+     {
+      "balance": 0,
+      "currency": 4
+     },
+     {
+      "balance": 0,
+      "currency": 5
+     },
+     {
+      "balance": 0,
+      "currency": 7
+     }
+    ],
+    "iapWallets": [],
+    "wildcardBlueprints": [
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "upgrades": [
+     {
+      "uncommonItems": 0,
+      "classInfo": [
+       {
+        "rareItems": 0,
+        "freeUpgrades": 0
+       },
+       {
+        "rareItems": 0,
+        "freeUpgrades": 0
+       },
+       {
+        "rareItems": 0,
+        "freeUpgrades": 0
+       },
+       {
+        "rareItems": 0,
+        "freeUpgrades": 0
+       },
+       {
+        "rareItems": 0,
+        "freeUpgrades": 0
+       }
+      ]
+     },
+     {
+      "uncommonItems": 0,
+      "classInfo": [
+       {
+        "rareItems": 0,
+        "freeUpgrades": 0
+       },
+       {
+        "rareItems": 0,
+        "freeUpgrades": 0
+       },
+       {
+        "rareItems": 0,
+        "freeUpgrades": 0
+       },
+       {
+        "rareItems": 0,
+        "freeUpgrades": 0
+       },
+       {
+        "rareItems": 0,
+        "freeUpgrades": 0
+       }
+      ]
+     },
+     {
+      "uncommonItems": 0,
+      "classInfo": [
+       {
+        "rareItems": 0,
+        "freeUpgrades": 0
+       },
+       {
+        "rareItems": 0,
+        "freeUpgrades": 0
+       },
+       {
+        "rareItems": 0,
+        "freeUpgrades": 0
+       },
+       {
+        "rareItems": 0,
+        "freeUpgrades": 0
+       },
+       {
+        "rareItems": 0,
+        "freeUpgrades": 0
+       }
+      ]
+     },
+     {
+      "uncommonItems": 0,
+      "classInfo": [
+       {
+        "rareItems": 0,
+        "freeUpgrades": 0
+       },
+       {
+        "rareItems": 0,
+        "freeUpgrades": 0
+       },
+       {
+        "rareItems": 0,
+        "freeUpgrades": 0
+       },
+       {
+        "rareItems": 0,
+        "freeUpgrades": 0
+       },
+       {
+        "rareItems": 0,
+        "freeUpgrades": 0
+       }
+      ]
+     }
+    ],
+    "lastActionTime": 0,
+    "emojis": {
+     "unlocked": [],
+     "favorite": [],
+     "muteEmojis": false
+    },
+    "overclockChips": 0
+   }
+  },
+  "miscellaneous": {
+   "data": {
+    "userName": "",
+    "gameSettings": {
+     "cameraCarType": "Close",
+     "carSpeedUnit": 0,
+     "takedownEffectEnabled": false,
+     "gameLanguage": {
+      "lang": 25966,
+      "script": 757935405,
+      "region": 11565
+     },
+     "regionCode": 30067,
+     "controlSettings": {
+      "controlMode": 0,
+      "touchScreenSettings": {
+       "smartDrive": {
+        "swipeSensitivity": 0.8500000238418579
+       },
+       "tapToSteer": {
+        "steeringSensitivity": 0.5,
+        "customizedTapToSteerControlsSettings": {
+         "iconsScale": 1.0,
+         "leftNitroOffset": [
+          0.0,
+          0.0
+         ],
+         "leftDriftOffset": [
+          0.0,
+          0.0
+         ],
+         "rightNitroOffset": [
+          0.0,
+          0.0
+         ],
+         "rightDriftOffset": [
+          0.0,
+          0.0
+         ]
+        }
+       },
+       "tiltToSteer": {
+        "steeringSensitivity": 0.5,
+        "horizonTiltAllowed": true
+       },
+       "preferredManualControlSchemeType": 1,
+       "isAutoSelectEnabled": true
+      },
+      "gamepadsSettings": [],
+      "keyboardSettings": {
+       "isAutoSelectEnabled": true,
+       "manualSettings": {
+        "steeringSensitivity": 0.5
+       },
+       "layout": 0
+      },
+      "isAutoAccelerationEnabled": true,
+      "isManualAccelerationTutorialNeeded": false
+     }
+    },
+    "regionChangeCount": 0,
+    "userAge": -1,
+    "userAgeTimestamp": "1970-01-01 00:00:00Z",
+    "userGender": 0,
+    "claimedEnableSystemNotificationsReward": false,
+    "hiddenEndRaceAdsOfferIds": [],
+    "lastLoginTimestamp": "1970-01-01 00:00:00Z",
+    "crossplayPlatformFilter": 0,
+    "lastAdWatched": "1970-01-01 00:00:00Z",
+    "underageDisclaimerShown": false
+   }
+  },
+  "multiplayerSeries": {
+   "data": {
+    "series": [],
+    "alreadyProcessedRaceTokenTransactions": [],
+    "isLocked": true,
+    "most_recent_disconnections": []
+   }
+  },
+  "playerStats": {
+   "data": {
+    "stats": {
+     "reputationLevel": 0,
+     "reputationPoints": 0,
+     "garageLevel": 0,
+     "missions": [
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      },
+      {
+       "claimable": false,
+       "value": 0,
+       "milestone": 0
+      }
+     ],
+     "garageValue": 0,
+     "tutorials": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "gameplayTutorials": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "tutorialTrackingOrder": [],
+     "levelUpRewardForCurrentLevelClaimed": true
+    }
+   }
+  },
+  "clubSystem": {
+   "data": {
+    "clubSeason": {
+     "currentEvent": "",
+     "eventDataById": []
+    },
+    "state": {
+     "isLocked": false,
+     "firstClub": {
+      "id": "",
+      "eventId": ""
+     },
+     "donationData": {
+      "requestedItem": 0,
+      "lastRequestTimestamp": "1970-01-01 00:00:00Z"
+     }
+    },
+    "clubWars": {
+     "eventDataById": []
+    }
+   }
+  },
+  "serverPrivate": {
+   "data": {
+    "processedInventoryDeliveryTransactions ": [],
+    "uncappedGainedReputation": 0,
+    "needsClubMemberUpdate": false,
+    "needsClubMemberUpdateDeferred": false,
+    "activeEvents": [],
+    "pendingCarRefillRewards": [],
+    "nextRandomSeeds": [
+     1304124006,
+     3744980345
+    ],
+    "randomEventsSeeds": [],
+    "claimedRedeemCoupons": [],
+    "gamespace": "",
+    "lastFinishRaceCreditRewards": 0,
+    "lastBannedDateTime": "",
+    "hasGarageValueBeenRecomputed_UPD8": true,
+    "mustSendTimeChampionshipEvents": [],
+    "lastVersionValidated": 0,
+    "userEntropy": 1304124006,
+    "federationCredentials": "uninitialized:",
+    "adTrackingInfoByKey": []
+   }
+  },
+  "tlEventsSystem": {
+   "data": {
+    "State": {
+     "ticketBalance": 0,
+     "lastTicketRefilledTime": 0,
+     "tlEventDataById": [],
+     "specialEventDataById": [],
+     "isLocked": false
+    }
+   }
+  },
+  "tracking": {
+   "data": {
+    "tracking_token": 0,
+    "game_time": 0.0,
+    "session_id": 0,
+    "session_time": 0.0
+   }
+  },
+  "giftSystem": {
+   "data": {
+    "gifts": []
+   }
+  },
+  "quarantine": {
+   "data": {
+    "type": [],
+    "status": 0
+   }
+  },
+  "dailyTasks": {
+   "data": {
+    "state": {
+     "resetTime": 0,
+     "completedTaskCount": 0,
+     "isClaimed": false,
+     "completedTaskGoal": 0,
+     "rewardType": 0
+    },
+    "dailyTasks": [
+     {
+      "isLocked": true,
+      "isClaimed": false,
+      "count": 0,
+      "isEnabled": true
+     },
+     {
+      "isLocked": true,
+      "isClaimed": false,
+      "count": 0,
+      "isEnabled": true
+     },
+     {
+      "isLocked": true,
+      "isClaimed": false,
+      "count": 0,
+      "isEnabled": true
+     },
+     {
+      "isLocked": true,
+      "isClaimed": false,
+      "count": 0,
+      "isEnabled": true
+     },
+     {
+      "isLocked": true,
+      "isClaimed": false,
+      "count": 0,
+      "isEnabled": true
+     },
+     {
+      "isLocked": true,
+      "isClaimed": false,
+      "count": 0,
+      "isEnabled": true
+     },
+     {
+      "isLocked": true,
+      "isClaimed": false,
+      "count": 0,
+      "isEnabled": true
+     },
+     {
+      "isLocked": true,
+      "isClaimed": false,
+      "count": 0,
+      "isEnabled": true
+     },
+     {
+      "isLocked": true,
+      "isClaimed": false,
+      "count": 0,
+      "isEnabled": true
+     },
+     {
+      "isLocked": true,
+      "isClaimed": false,
+      "count": 0,
+      "isEnabled": true
+     }
+    ]
+   }
+  },
+  "relayOfferSystem": {
+   "data": {
+    "State": {
+     "openedRelayOfferTiers": []
+    }
+   }
+  },
+  "uberSystem": {
+   "data": {
+    "State": {
+     "eventDataById": []
+    }
+   }
+  },
+  "championshipSystem": {
+   "data": {
+    "State": {
+     "eventDataById": []
+    }
+   }
+  },
+  "seasonPassSystem": {
+   "data": {
+    "State": {
+     "currentSeasonPassEvent": "",
+     "eventDataById": [],
+     "seasonPassHistory": [],
+     "hasPlayedOnboarding": false
+    }
+   }
+  },
+  "multiplayerChallenges": {
+   "data": {
+    "State": {
+     "eventDataById": [],
+     "currentEventId": "",
+     "alreadyProcessedRaceTokens": []
+    }
+   }
+  },
+  "inbox": {
+   "data": {
+    "state": {
+     "readMessages": []
+    }
+   }
+  },
+  "clubWars": {
+   "data": {
+    "State": {
+     "eventDataById": [],
+     "isLocked": false
+    },
+    "Market": {
+     "isLocked": false,
+     "productsBought": [],
+     "timesProductBoughtInCurrentRefresh": [],
+     "nextAutoRefreshTime": 0
+    }
+   }
+  },
+  "privateLobby": {
+   "data": {
+    "State": {
+     "eventDataById": []
+    }
+   }
+  },
+  "bonusPassSystem": {
+   "data": {
+    "State": {
+     "eventDataById": [],
+     "benefits": {
+      "usedRefills": 0,
+      "nextRefillsRestore": 0
+     },
+     "tleBenefits": {
+      "usedTLERefills": 0,
+      "nextTLETicketsRefillsRestore": 0
+     }
+    }
+   }
+  },
+  "piggyBankSystem": {
+   "data": {
+    "State": {
+     "eventDataById": [],
+     "currentPiggyBankEvent": ""
+    }
+   }
+  },
+  "legendFundSystem": {
+   "data": {
+    "State": {
+     "isOwned": false,
+     "claimedMilestones": []
+    }
+   }
+  },
+  "vaultSystem": {
+   "data": {
+    "State": {
+     "ticketBalance": 0,
+     "lastTicketRefilledTime": 0,
+     "vaultSlots": [],
+     "isLocked": true,
+     "eventDataById": [],
+     "alreadyPlayedEvents": [],
+     "unlockedEventsByReward": [],
+     "vaultRewardsIndexesState": {
+      "rewardsIndexesDataById": []
+     },
+     "hasTransitionedToSingleStruct": false
+    }
+   }
+  },
+  "seasonalCurrencySystem": {
+   "data": {
+    "State": {
+     "convertedEvents": [],
+     "optConversionRateBoost": {
+      "is_initialized": false
+     }
+    }
+   }
+  },
+  "upsellPopupSystem": {
+   "data": {
+    "State": {
+     "eventDataById": [],
+     "currentEventId": ""
+    }
+   }
+  },
+  "overclockSystem": {
+   "data": {
+    "State": {
+     "expiredEvents": []
+    }
+   }
+  },
+  "sponsorshipSystem": {
+   "data": {
+    "State": {
+     "completedContractIds": []
+    }
+   }
+  },
+  "goldenChestSystem": {
+   "data": {
+    "State": {
+     "eventDataById": []
+    }
+   }
+  }
+ }
+}

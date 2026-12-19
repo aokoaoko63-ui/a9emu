@@ -1,0 +1,923 @@
+{
+  "_source": "R30 rebalance: adapts the official Brawl of the Deep theme and featured-car focus to the legacy 50-tier client; reward totals benchmarked against the archived 50-tier Porsche Legend Pass data. Not the official live reward list.",
+  "_important": "Official Brawl of the Deep features BMW M4 GT4 EVO (120 BPs in public season data), but that car is absent from this legacy GDB. Griffith (ID 89) remains the local substitute. Client 4.7.0d requires 50 tiers; modern official track has 25. Reward distribution below is a balanced adaptation, not a verbatim official tier list.",
+  "_featured_official_car": "BMW M4 GT4 EVO",
+  "_featured_replacement": {
+    "name": "Aston Martin Griffith",
+    "car_id": 89,
+    "class": "D",
+    "stars": 4,
+    "rank": 1307
+  },
+  "_bodykit_bundles": {
+    "5": {
+      "car_id": 94,
+      "car": "McLaren Senna",
+      "brand": "Carbon",
+      "parts": [
+        477,
+        479,
+        481
+      ]
+    },
+    "15": {
+      "car_id": 94,
+      "car": "McLaren Senna",
+      "brand": "Carbon",
+      "parts": [
+        487,
+        483
+      ]
+    },
+    "25": {
+      "car_id": 53,
+      "car": "Porsche 918 Spyder",
+      "brand": "Carbon",
+      "parts": [
+        262,
+        263,
+        264
+      ]
+    },
+    "35": {
+      "car_id": 53,
+      "car": "Porsche 918 Spyder",
+      "brand": "Carbon",
+      "parts": [
+        265,
+        266,
+        267
+      ]
+    },
+    "45": {
+      "car_id": 94,
+      "car": "McLaren Senna",
+      "brand": "MainPower",
+      "parts": [
+        478,
+        480,
+        482,
+        488,
+        484
+      ]
+    }
+  },
+  "_tier_count": 50,
+  "_xp_source": "XP thresholds copied from the existing compatible 50-tier Porsche season.",
+  "tiers": [
+    [
+      1,
+      0,
+      [
+        [
+          "bp",
+          2,
+          "Aston Martin Griffith"
+        ]
+      ],
+      [
+        [
+          "bp",
+          8,
+          "Aston Martin Griffith"
+        ]
+      ]
+    ],
+    [
+      2,
+      160,
+      [
+        [
+          "credits",
+          1,
+          5000
+        ]
+      ],
+      []
+    ],
+    [
+      3,
+      320,
+      [
+        [
+          "bp",
+          2,
+          "Aston Martin Griffith"
+        ]
+      ],
+      [
+        [
+          "bp",
+          5,
+          "McLaren Senna"
+        ]
+      ]
+    ],
+    [
+      4,
+      480,
+      [],
+      []
+    ],
+    [
+      5,
+      650,
+      [],
+      [
+        [
+          "tokens",
+          50,
+          "tokens"
+        ],
+        [
+          "custo",
+          1,
+          "McLaren Senna Carbon front body part"
+        ],
+        [
+          "custo",
+          1,
+          "McLaren Senna Carbon rear body part"
+        ],
+        [
+          "custo",
+          1,
+          "McLaren Senna Carbon side body part"
+        ]
+      ]
+    ],
+    [
+      6,
+      820,
+      [
+        [
+          "bp",
+          2,
+          "Aston Martin Griffith"
+        ]
+      ],
+      []
+    ],
+    [
+      7,
+      990,
+      [],
+      [
+        [
+          "bp",
+          5,
+          "Porsche 918 Spyder"
+        ]
+      ]
+    ],
+    [
+      8,
+      1170,
+      [
+        [
+          "credits",
+          1,
+          5000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ]
+    ],
+    [
+      9,
+      1350,
+      [
+        [
+          "bp",
+          2,
+          "Aston Martin Griffith"
+        ]
+      ],
+      [
+        [
+          "bp",
+          8,
+          "Aston Martin Griffith"
+        ]
+      ]
+    ],
+    [
+      10,
+      1540,
+      [],
+      [
+        [
+          "season_pack",
+          1,
+          50058
+        ]
+      ]
+    ],
+    [
+      11,
+      1730,
+      [],
+      []
+    ],
+    [
+      12,
+      1920,
+      [
+        [
+          "bp",
+          2,
+          "Aston Martin Griffith"
+        ]
+      ],
+      [
+        [
+          "bp",
+          8,
+          "Aston Martin Griffith"
+        ]
+      ]
+    ],
+    [
+      13,
+      2120,
+      [],
+      []
+    ],
+    [
+      14,
+      2320,
+      [
+        [
+          "credits",
+          1,
+          7500
+        ]
+      ],
+      []
+    ],
+    [
+      15,
+      2530,
+      [
+        [
+          "bp",
+          2,
+          "Aston Martin Griffith"
+        ]
+      ],
+      [
+        [
+          "tokens",
+          100,
+          "tokens"
+        ],
+        [
+          "custo",
+          1,
+          "McLaren Senna Carbon hood body part"
+        ],
+        [
+          "custo",
+          1,
+          "McLaren Senna Carbon spoiler body part"
+        ]
+      ]
+    ],
+    [
+      16,
+      2750,
+      [],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ]
+    ],
+    [
+      17,
+      2970,
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ],
+      [
+        [
+          "bp",
+          6,
+          "McLaren Senna"
+        ]
+      ]
+    ],
+    [
+      18,
+      3200,
+      [
+        [
+          "bp",
+          2,
+          "Aston Martin Griffith"
+        ]
+      ],
+      []
+    ],
+    [
+      19,
+      3430,
+      [],
+      [
+        [
+          "bp",
+          5,
+          "Porsche 918 Spyder"
+        ]
+      ]
+    ],
+    [
+      20,
+      3670,
+      [
+        [
+          "credits",
+          1,
+          7500
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          15000
+        ]
+      ]
+    ],
+    [
+      21,
+      3910,
+      [
+        [
+          "bp",
+          2,
+          "Aston Martin Griffith"
+        ]
+      ],
+      []
+    ],
+    [
+      22,
+      4160,
+      [],
+      [
+        [
+          "bp",
+          8,
+          "Aston Martin Griffith"
+        ]
+      ]
+    ],
+    [
+      23,
+      4420,
+      [],
+      []
+    ],
+    [
+      24,
+      4680,
+      [
+        [
+          "bp",
+          2,
+          "Aston Martin Griffith"
+        ]
+      ],
+      [
+        [
+          "bp",
+          7,
+          "McLaren Senna"
+        ]
+      ]
+    ],
+    [
+      25,
+      4940,
+      [],
+      [
+        [
+          "custo",
+          1,
+          "Porsche 918 Spyder Carbon front body part"
+        ],
+        [
+          "custo",
+          1,
+          "Porsche 918 Spyder Carbon rear body part"
+        ],
+        [
+          "custo",
+          1,
+          "Porsche 918 Spyder Carbon side body part"
+        ]
+      ]
+    ],
+    [
+      26,
+      5210,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      []
+    ],
+    [
+      27,
+      5480,
+      [
+        [
+          "bp",
+          2,
+          "Aston Martin Griffith"
+        ]
+      ],
+      []
+    ],
+    [
+      28,
+      5750,
+      [],
+      [
+        [
+          "bp",
+          8,
+          "Aston Martin Griffith"
+        ]
+      ]
+    ],
+    [
+      29,
+      6030,
+      [],
+      []
+    ],
+    [
+      30,
+      6310,
+      [
+        [
+          "bp",
+          2,
+          "McLaren Senna"
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          1,
+          50000
+        ],
+        [
+          "credits",
+          1,
+          15000
+        ]
+      ]
+    ],
+    [
+      31,
+      6600,
+      [],
+      [
+        [
+          "bp",
+          5,
+          "Porsche 918 Spyder"
+        ]
+      ]
+    ],
+    [
+      32,
+      6890,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ]
+    ],
+    [
+      33,
+      7180,
+      [
+        [
+          "bp",
+          2,
+          "McLaren Senna"
+        ]
+      ],
+      [
+        [
+          "bp",
+          8,
+          "Aston Martin Griffith"
+        ]
+      ]
+    ],
+    [
+      34,
+      7480,
+      [],
+      []
+    ],
+    [
+      35,
+      7780,
+      [],
+      [
+        [
+          "tokens",
+          150,
+          "tokens"
+        ],
+        [
+          "custo",
+          1,
+          "Porsche 918 Spyder Carbon hood body part"
+        ],
+        [
+          "custo",
+          1,
+          "Porsche 918 Spyder Carbon trunk body part"
+        ],
+        [
+          "custo",
+          1,
+          "Porsche 918 Spyder Carbon spoiler body part"
+        ]
+      ]
+    ],
+    [
+      36,
+      8080,
+      [
+        [
+          "bp",
+          2,
+          "McLaren Senna"
+        ]
+      ],
+      [
+        [
+          "bp",
+          7,
+          "McLaren Senna"
+        ]
+      ]
+    ],
+    [
+      37,
+      8380,
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ],
+      []
+    ],
+    [
+      38,
+      8690,
+      [
+        [
+          "credits",
+          1,
+          12500
+        ]
+      ],
+      [
+        [
+          "bp",
+          5,
+          "Porsche 918 Spyder"
+        ],
+        [
+          "import_part",
+          1,
+          "Porsche 918 Spyder"
+        ]
+      ]
+    ],
+    [
+      39,
+      9000,
+      [
+        [
+          "bp",
+          2,
+          "McLaren Senna"
+        ]
+      ],
+      []
+    ],
+    [
+      40,
+      9310,
+      [
+        [
+          "season_pack",
+          1,
+          50058
+        ]
+      ],
+      [
+        [
+          "tokens",
+          300,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      41,
+      9630,
+      [],
+      [
+        [
+          "bp",
+          8,
+          "Aston Martin Griffith"
+        ]
+      ]
+    ],
+    [
+      42,
+      9950,
+      [
+        [
+          "bp",
+          2,
+          "Porsche 918 Spyder"
+        ]
+      ],
+      [
+        [
+          "bp",
+          8,
+          "Aston Martin Griffith"
+        ]
+      ]
+    ],
+    [
+      43,
+      10280,
+      [],
+      []
+    ],
+    [
+      44,
+      10610,
+      [
+        [
+          "credits",
+          1,
+          12500
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          20000
+        ]
+      ]
+    ],
+    [
+      45,
+      10940,
+      [
+        [
+          "bp",
+          2,
+          "Porsche 918 Spyder"
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          1,
+          49965
+        ],
+        [
+          "custo",
+          1,
+          "McLaren Senna MainPower front body part"
+        ],
+        [
+          "custo",
+          1,
+          "McLaren Senna MainPower rear body part"
+        ],
+        [
+          "custo",
+          1,
+          "McLaren Senna MainPower side body part"
+        ],
+        [
+          "custo",
+          1,
+          "McLaren Senna MainPower hood body part"
+        ],
+        [
+          "custo",
+          1,
+          "McLaren Senna MainPower spoiler body part"
+        ]
+      ]
+    ],
+    [
+      46,
+      11280,
+      [],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ]
+    ],
+    [
+      47,
+      11620,
+      [],
+      [
+        [
+          "bp",
+          8,
+          "Aston Martin Griffith"
+        ]
+      ]
+    ],
+    [
+      48,
+      11970,
+      [
+        [
+          "bp",
+          2,
+          "Porsche 918 Spyder"
+        ]
+      ],
+      [
+        [
+          "bp",
+          8,
+          "Aston Martin Griffith"
+        ]
+      ]
+    ],
+    [
+      49,
+      12320,
+      [],
+      []
+    ],
+    [
+      50,
+      12670,
+      [
+        [
+          "bp",
+          2,
+          "Porsche 918 Spyder"
+        ]
+      ],
+      [
+        [
+          "tokens",
+          500,
+          "tokens"
+        ],
+        [
+          "credits",
+          1,
+          40000
+        ],
+        [
+          "decal",
+          1,
+          "McLaren Senna Decal"
+        ]
+      ]
+    ]
+  ],
+  "episodes": [],
+  "_season_cars": [
+    {
+      "name": "Aston Martin Griffith",
+      "id": 89,
+      "role": "featured car"
+    },
+    {
+      "name": "McLaren Senna",
+      "id": 94,
+      "role": "second seasonal car"
+    },
+    {
+      "name": "Porsche 918 Spyder",
+      "id": 53,
+      "role": "third seasonal car"
+    }
+  ],
+  "_season_card_packs": [
+    {
+      "id": 50058,
+      "gdb_title": "STR_GACHA_BOX_TITLE_GRIFFITH",
+      "pulls_per_pack": 3,
+      "server_pool": [
+        89,
+        94,
+        53
+      ]
+    },
+    {
+      "id": 50000,
+      "gdb_title": "STR_GACHA_BOX_TITLE_SENNA",
+      "pulls_per_pack": 3,
+      "server_pool": [
+        89,
+        94,
+        53
+      ]
+    },
+    {
+      "id": 49965,
+      "gdb_title": "STR_GACHA_BOX_TITLE_7667",
+      "pulls_per_pack": 3,
+      "server_pool": [
+        89,
+        94,
+        53
+      ]
+    }
+  ],
+  "_notes": [
+    "Custom 50-tier test reward table; not the official Gameloft reward schedule.",
+    "Three card cars: Aston Martin Griffith (89), McLaren Senna (94), Porsche 918 Spyder (53).",
+    "Five cosmetic sets: three Senna/918 bodykit groupings plus a final MainPower Senna set.",
+    "Season card packs use existing GDB pack IDs for client artwork; the server limits actual drops to the three season cars."
+  ],
+  "_reward_balance": {
+    "free": {
+      "credits": 70000,
+      "tokens": 0,
+      "direct_blueprints": 36,
+      "season_card_packs": 1,
+      "cards_per_season_pack": 3,
+      "import_packs": 2
+    },
+    "premium": {
+      "credits": 100000,
+      "tokens": 1100,
+      "direct_blueprints": 125,
+      "season_card_packs": 3,
+      "cards_per_season_pack": 3,
+      "import_packs": 3,
+      "cosmetics": 17
+    },
+    "premium_token_tiers": {
+      "5": 50,
+      "15": 100,
+      "35": 150,
+      "40": 300,
+      "50": 500
+    },
+    "card_pool_weights": {
+      "89": 50000,
+      "94": 30000,
+      "53": 20000
+    }
+  }
+}

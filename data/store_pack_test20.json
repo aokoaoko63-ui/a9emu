@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "product": "gacha_box_990001",
+  "gacha_id": 990001,
+  "price_tokens": 100,
+  "cards_per_pack": 5,
+  "blueprints_per_card": 3,
+  "pool": "all C-class cars, equal probability"
+}

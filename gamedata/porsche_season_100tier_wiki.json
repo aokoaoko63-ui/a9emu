@@ -1,0 +1,2236 @@
+{
+  "_source": "Historical Porsche Season: Ferdinand's Legacy (2020) adapted to the 100-tier 4.7.0d Legend Pass structure. Original source table retained at gamedata/porsche_season_wiki.json.",
+  "_important": "100 levels. Every free and premium level has a reward. Season packs remain server-opened rewards and are separate from genuine Wild Cards. Each pack grants three cards from the season pool. Reward positions are randomized deterministically by the unique season seed.",
+  "_tier_count": 100,
+  "_generator": {
+    "version": 5,
+    "preset": "porsche_legacy",
+    "seed": "08cba9e54e444eb5b4e9",
+    "main_brand": "Porsche",
+    "sequence": 3,
+    "cycle": 1,
+    "mode": "historical_legacy_adaptation"
+  },
+  "_official_inspiration": {
+    "key": "pixel_pursuit",
+    "official_name": "Pixel Pursuit",
+    "official_period": "2026-08-18/2026-09-15",
+    "main_brand": "Porsche",
+    "local_cars": [
+      41,
+      53,
+      85,
+      108,
+      110
+    ],
+    "car_names": [
+      "Porsche 718 Cayman",
+      "Porsche 918 Spyder",
+      "Porsche 911 Targa 4S",
+      "Porsche 718 Cayman GT4 Clubsport",
+      "Porsche Carrera GT"
+    ],
+    "substitution_note": "PAC-MAN Porsche edition is not in this GDB; standard 718 Cayman is the analogue.",
+    "featured_car_count": 5,
+    "pack_pool_roster": "13 GDB-verified Porsche car records"
+  },
+  "_season_cars": [
+    {
+      "name": "Porsche Taycan Turbo S",
+      "id": 111
+    },
+    {
+      "name": "Porsche 718 Cayman",
+      "id": 41
+    },
+    {
+      "name": "Porsche 918 Spyder",
+      "id": 53
+    },
+    {
+      "name": "Porsche 718 Cayman GT4 Clubsport",
+      "id": 108
+    },
+    {
+      "name": "Porsche Carrera GT",
+      "id": 110
+    }
+  ],
+  "_season_pack_pool": [
+    {
+      "id": 41,
+      "name": "Porsche 718 Cayman",
+      "class": 3,
+      "weight": 7693
+    },
+    {
+      "id": 53,
+      "name": "Porsche 918 Spyder",
+      "class": 0,
+      "weight": 7693
+    },
+    {
+      "id": 85,
+      "name": "Porsche 911 Targa 4S",
+      "class": 3,
+      "weight": 7693
+    },
+    {
+      "id": 93,
+      "name": "Porsche 911 GT3 RS",
+      "class": 1,
+      "weight": 7693
+    },
+    {
+      "id": 108,
+      "name": "Porsche 718 Cayman GT4 Clubsport",
+      "class": 2,
+      "weight": 7692
+    },
+    {
+      "id": 109,
+      "name": "Porsche 911 GT2 RS Clubsport",
+      "class": 0,
+      "weight": 7692
+    },
+    {
+      "id": 110,
+      "name": "Porsche Carrera GT",
+      "class": 1,
+      "weight": 7692
+    },
+    {
+      "id": 111,
+      "name": "Porsche Taycan Turbo S",
+      "class": 3,
+      "weight": 7692
+    },
+    {
+      "id": 112,
+      "name": "Porsche 911 GT1 Evolution",
+      "class": 1,
+      "weight": 7692
+    },
+    {
+      "id": 218,
+      "name": "Porsche Boxster 25th",
+      "class": 2,
+      "weight": 7692
+    },
+    {
+      "id": 251,
+      "name": "Porsche 935 (2019)",
+      "class": 0,
+      "weight": 7692
+    },
+    {
+      "id": 252,
+      "name": "Porsche Panamera Turbo S",
+      "class": 2,
+      "weight": 7692
+    },
+    {
+      "id": 283,
+      "name": "Porsche 911 Carrera RS 3.8",
+      "class": 3,
+      "weight": 7692
+    }
+  ],
+  "_bonus_blueprint_drops": {
+    "free": {
+      "tier": 15,
+      "car": "BMW i8 Roadster",
+      "id": 138
+    },
+    "premium": [
+      {
+        "tier": 28,
+        "car": "Aston Martin DB11",
+        "id": 47
+      },
+      {
+        "tier": 66,
+        "car": "McLaren Senna",
+        "id": 94
+      }
+    ]
+  },
+  "_reward_balance": {
+    "free": {
+      "direct_blueprints": 36,
+      "credits": 700000,
+      "tokens": 0,
+      "import_packs": 3,
+      "season_packs": 2
+    },
+    "premium": {
+      "direct_blueprints": 84,
+      "wildcard_cards": 5,
+      "credits": 4125000,
+      "tokens": 2255,
+      "every_tier_occupied": true,
+      "season_packs": 56,
+      "cards_per_pack": 3,
+      "total_pack_cards": 168,
+      "import_packs": 4,
+      "cosmetics": 0
+    },
+    "total_claimable_credits": 4825000,
+    "premium_reward_entries": 119,
+    "premium_multi_reward_tiers": 17,
+    "premium_double_reward_tiers": [
+      2,
+      5,
+      9,
+      23,
+      28,
+      39,
+      47,
+      54,
+      66,
+      70,
+      76,
+      84,
+      85,
+      93,
+      94
+    ],
+    "premium_triple_reward_tiers": [
+      51,
+      100
+    ],
+    "wildcard_cards": 5,
+    "final_tier": {
+      "tier": 100,
+      "featured_car_blueprints": 5,
+      "car": "Porsche Taycan Turbo S",
+      "tokens": 500,
+      "credits": 1000000
+    },
+    "card_pool_weights": {
+      "41": 7693,
+      "53": 7693,
+      "85": 7693,
+      "93": 7693,
+      "108": 7692,
+      "109": 7692,
+      "110": 7692,
+      "111": 7692,
+      "112": 7692,
+      "218": 7692,
+      "251": 7692,
+      "252": 7692,
+      "283": 7692
+    },
+    "pack_pool_car_count": 13,
+    "featured_car_count": 5,
+    "random_off_theme_blueprint_drops": 3,
+    "randomized_pack_tiers": [
+      6,
+      16,
+      21,
+      26,
+      35,
+      45,
+      55,
+      61,
+      64,
+      88,
+      96,
+      97
+    ]
+  },
+  "tiers": [
+    [
+      1,
+      0,
+      [
+        [
+          "bp",
+          1,
+          "Porsche Taycan Turbo S"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche Taycan Turbo S"
+        ]
+      ]
+    ],
+    [
+      2,
+      80,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ],
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ]
+    ],
+    [
+      3,
+      160,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ]
+    ],
+    [
+      4,
+      240,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      5,
+      320,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ],
+        [
+          "bp",
+          1,
+          "Porsche Taycan Turbo S"
+        ]
+      ]
+    ],
+    [
+      6,
+      400,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      7,
+      480,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ],
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      8,
+      565,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ],
+        [
+          "season_pack",
+          1,
+          49969
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      9,
+      650,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            3,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      10,
+      735,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche 918 Spyder"
+        ]
+      ]
+    ],
+    [
+      11,
+      820,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche Carrera GT"
+        ]
+      ]
+    ],
+    [
+      12,
+      905,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      13,
+      990,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      14,
+      1080,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche 718 Cayman"
+        ]
+      ]
+    ],
+    [
+      15,
+      1170,
+      [
+        [
+          "bp",
+          1,
+          "Porsche Taycan Turbo S"
+        ],
+        [
+          "bp",
+          1,
+          "BMW i8 Roadster"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ]
+    ],
+    [
+      16,
+      1260,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      17,
+      1350,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      18,
+      1445,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      19,
+      1540,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      20,
+      1635,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      21,
+      1730,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      22,
+      1825,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche 718 Cayman"
+        ]
+      ]
+    ],
+    [
+      23,
+      1920,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche Taycan Turbo S"
+        ],
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ]
+      ]
+    ],
+    [
+      24,
+      2020,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      25,
+      2120,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche Carrera GT"
+        ]
+      ]
+    ],
+    [
+      26,
+      2220,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          4,
+          49969
+        ]
+      ]
+    ],
+    [
+      27,
+      2320,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      28,
+      2425,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ],
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ],
+        [
+          "bp",
+          1,
+          "Aston Martin DB11"
+        ]
+      ]
+    ],
+    [
+      29,
+      2530,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ]
+    ],
+    [
+      30,
+      2640,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ]
+      ],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ]
+    ],
+    [
+      31,
+      2750,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      32,
+      2860,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche Taycan Turbo S"
+        ]
+      ]
+    ],
+    [
+      33,
+      2970,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ]
+    ],
+    [
+      34,
+      3085,
+      [
+        [
+          "bp",
+          1,
+          "Porsche Carrera GT"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ]
+    ],
+    [
+      35,
+      3200,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      36,
+      3315,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche Taycan Turbo S"
+        ]
+      ]
+    ],
+    [
+      37,
+      3430,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      38,
+      3550,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      39,
+      3670,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ],
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ]
+      ]
+    ],
+    [
+      40,
+      3790,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      41,
+      3910,
+      [
+        [
+          "bp",
+          1,
+          "Porsche Carrera GT"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      42,
+      4035,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche Carrera GT"
+        ]
+      ]
+    ],
+    [
+      43,
+      4160,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      44,
+      4290,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      45,
+      4420,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      46,
+      4550,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      47,
+      4680,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche 718 Cayman"
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            2,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      48,
+      4810,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      49,
+      4940,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      50,
+      5075,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche Taycan Turbo S"
+        ]
+      ]
+    ],
+    [
+      51,
+      5210,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ],
+        [
+          "bp",
+          1,
+          "Porsche Taycan Turbo S"
+        ],
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ]
+      ]
+    ],
+    [
+      52,
+      5345,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      53,
+      5480,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      54,
+      5615,
+      [
+        [
+          "bp",
+          1,
+          "Porsche Carrera GT"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche 918 Spyder"
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            4,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      55,
+      5750,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          4,
+          49969
+        ]
+      ]
+    ],
+    [
+      56,
+      5890,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ]
+    ],
+    [
+      57,
+      6030,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      58,
+      6170,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche Carrera GT"
+        ]
+      ]
+    ],
+    [
+      59,
+      6310,
+      [
+        [
+          "bp",
+          1,
+          "Porsche Carrera GT"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche 918 Spyder"
+        ]
+      ]
+    ],
+    [
+      60,
+      6455,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      61,
+      6600,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ],
+        [
+          "season_pack",
+          1,
+          49969
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          4,
+          49969
+        ]
+      ]
+    ],
+    [
+      62,
+      6745,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche Taycan Turbo S"
+        ]
+      ]
+    ],
+    [
+      63,
+      6890,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche 718 Cayman"
+        ]
+      ]
+    ],
+    [
+      64,
+      7035,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      65,
+      7180,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      66,
+      7330,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ],
+        [
+          "bp",
+          1,
+          "McLaren Senna"
+        ]
+      ]
+    ],
+    [
+      67,
+      7480,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      68,
+      7630,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche Carrera GT"
+        ]
+      ]
+    ],
+    [
+      69,
+      7780,
+      [
+        [
+          "bp",
+          1,
+          "Porsche Carrera GT"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      70,
+      7930,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche 918 Spyder"
+        ],
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ]
+    ],
+    [
+      71,
+      8080,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      72,
+      8230,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ]
+    ],
+    [
+      73,
+      8380,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ],
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      74,
+      8535,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ]
+    ],
+    [
+      75,
+      8690,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      76,
+      8845,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche Carrera GT"
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      77,
+      9000,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche Taycan Turbo S"
+        ]
+      ]
+    ],
+    [
+      78,
+      9155,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      79,
+      9310,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ]
+      ]
+    ],
+    [
+      80,
+      9470,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ]
+    ],
+    [
+      81,
+      9630,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      82,
+      9790,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche Carrera GT"
+        ]
+      ]
+    ],
+    [
+      83,
+      9950,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      84,
+      10115,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ],
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ]
+      ]
+    ],
+    [
+      85,
+      10280,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ],
+        [
+          "bp",
+          1,
+          "Porsche Carrera GT"
+        ]
+      ]
+    ],
+    [
+      86,
+      10445,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche 718 Cayman"
+        ]
+      ]
+    ],
+    [
+      87,
+      10610,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      88,
+      10775,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      89,
+      10940,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          2,
+          "Porsche Carrera GT"
+        ]
+      ]
+    ],
+    [
+      90,
+      11110,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ],
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "import_pack",
+          1,
+          "D Class Import Parts"
+        ]
+      ]
+    ],
+    [
+      91,
+      11280,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ]
+      ],
+      [
+        [
+          "bp",
+          1,
+          "Porsche Taycan Turbo S"
+        ]
+      ]
+    ],
+    [
+      92,
+      11450,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          75000
+        ]
+      ]
+    ],
+    [
+      93,
+      11620,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 918 Spyder"
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ],
+        [
+          "wildcard",
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      94,
+      11795,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "credits",
+          1,
+          100000
+        ],
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman"
+        ]
+      ]
+    ],
+    [
+      95,
+      11970,
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ],
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ]
+    ],
+    [
+      96,
+      12145,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          4,
+          49969
+        ]
+      ]
+    ],
+    [
+      97,
+      12320,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "season_pack",
+          5,
+          49969
+        ]
+      ]
+    ],
+    [
+      98,
+      12495,
+      [
+        [
+          "bp",
+          1,
+          "Porsche Taycan Turbo S"
+        ]
+      ],
+      [
+        [
+          "tokens",
+          135,
+          "tokens"
+        ]
+      ]
+    ],
+    [
+      99,
+      12670,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          1,
+          "Porsche 718 Cayman GT4 Clubsport"
+        ]
+      ]
+    ],
+    [
+      100,
+      12845,
+      [
+        [
+          "credits",
+          1,
+          10000
+        ]
+      ],
+      [
+        [
+          "bp",
+          5,
+          "Porsche Taycan Turbo S"
+        ],
+        [
+          "tokens",
+          500,
+          "tokens"
+        ],
+        [
+          "credits",
+          1,
+          1000000
+        ]
+      ]
+    ]
+  ],
+  "_historical_source": {
+    "file": "gamedata/porsche_season_wiki.json",
+    "original_tiers": 50,
+    "original_featured_car": "Porsche Taycan Turbo S",
+    "adapted_tiers": 100
+  },
+  "_active_event": {
+    "id": "4c6e28d9-fc49-588d-9dec-9a1a562c32dd",
+    "type": "0xD90F9B23",
+    "name": "PORSCHE SEASON: FERDINAND'S LEGACY",
+    "start_utc": "2026-11-01T01:02:30Z",
+    "end_utc": "2026-12-01T01:02:30Z"
+  },
+  "_rotation": {
+    "sequence": 3,
+    "cycle": 1,
+    "duration_days": 30,
+    "next_mode": "random_generated",
+    "unique_event_uuid": true
+  },
+  "_notes": [
+    "This is a 100-tier adaptation of the original 50-tier Porsche Season (Ferdinand's Legacy).",
+    "Featured cars: Porsche Taycan Turbo S, 718 Cayman, 918 Spyder, 718 Cayman GT4 Clubsport and Carrera GT.",
+    "Card packs use the 13-car GDB-verified Porsche pool; three cards are rolled per pack.",
+    "After 30 UTC days, sequence 4 starts a newly seeded mixed-brand random season."
+  ]
+}

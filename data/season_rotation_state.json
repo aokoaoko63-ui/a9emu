@@ -1,0 +1,46 @@
+{
+  "version": 6,
+  "sequence": 5,
+  "cycle": 1,
+  "active": {
+    "sequence": 5,
+    "cycle": 1,
+    "preset_key": "happy_new_year_red_rides_2027",
+    "season_key": "christmas_redline_festival__s1",
+    "event_id": "1a251878-0088-50b5-8e2f-dc876d3bcb6b",
+    "season_name": "HAPPY NEW YEAR: RED RIDES 2027",
+    "start_ts": 1796593320,
+    "end_ts": 1799185320,
+    "start_utc": "2026-12-06T21:42:00Z",
+    "end_utc": "2027-01-05T21:42:00Z",
+    "start_local": "2026-12-06T14:42:00-07:00",
+    "end_local": "2027-01-05T14:42:00-07:00",
+    "seed": "A9-R85-CHRISTMAS-20261206",
+    "wiki_file": "christmas_legendpass_100tier.json",
+    "wiki_path": "gamedata/christmas_legendpass_100tier.json",
+    "main_brand": "Acura",
+    "featured_car_count": 5,
+    "pack_pool_count": 10,
+    "mode": "red_rides_2027",
+    "source_kind": "generated",
+    "generator_version": 3
+  },
+  "history": [],
+  "last_observed_utc": 1796594757,
+  "applied_activation_id": "R86-HAPPY-NEW-YEAR-RED-RIDES-2027-01",
+  "_last_saved_minute": 29943245,
+  "policy": {
+    "season_days": 30,
+    "next_rotation": "alternating_official_generated",
+    "random_generator": "mixed D/C/B/A/S classes; distinct manufacturers; overused brands avoided; exact 50-60% main-prize blueprint share",
+    "official_pool": "gamedata/season_generator_catalog.json:all 73 official inspirations",
+    "generated_selection": "fresh random GDB season",
+    "alternation": "official_then_generated_then_official"
+  },
+  "archive_snapshot_version": 1,
+  "archive_snapshot_migration": {
+    "completed_utc": "2026-12-06T21:48:26Z",
+    "migrated": 0,
+    "unrecoverable": 0
+  }
+}

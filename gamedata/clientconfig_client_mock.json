@@ -1,0 +1,557 @@
+{
+    "game" : {
+        "database" : "db:file:../A9-business.gdb"
+    },
+    "groupware": {
+        "events": {
+            "participation": [
+           
+            ]
+        }
+    },
+    "tags": [
+        "SEM_6bae72b6-aaa1-11e7-a948-b8ca3a60948c_participation",
+        "SEM_97332bc8-aa94-11e7-a946-b8ca3a60948c_participation",
+        "SEM_a2a93110-aa93-11e7-8cfb-b8ca3a609b70_participation",
+        "SEM_af800a62-aa93-11e7-8cfb-b8ca3a609b70_participation",
+        "SEM_bdfadba2-aa94-11e7-8cfe-b8ca3a609b70_participation",
+        "WORLD_IAP_Default",
+        "WORLD_ITEMS_Default",
+        "WW_ITEMS_replaced_quantity_test2_1499853190",
+        "unlimited_fatigue"
+    ],
+    "offline_store": {
+        "prices": [
+            {
+                "category": [],
+                "billing_methods": [
+                    {
+                        "replaced_price": null,
+                        "price": [
+                            {
+                                "currency": "tokens",
+                                "price": 0
+                            }
+                        ],
+                        "type": "offline",
+                        "name": "offline",
+                        "key": "24374075"
+                    }
+                ],
+                "replaced_quantity": null,
+                "item": "BP_car_54",
+                "_id": "BP_car_54",
+                "quantity": 1
+            },
+            {
+                "category": [],
+                "billing_methods": [
+                    {
+                        "replaced_price": null,
+                        "price": [
+                            {
+                                "currency": "credits",
+                                "price": 0
+                            }
+                        ],
+                        "type": "offline",
+                        "name": "offline",
+                        "key": "f7554aaf"
+                    }
+                ],
+                "replaced_quantity": null,
+                "item": "BP_car_42",
+                "_id": "BP_car_42",
+                "quantity": 1
+            },
+            {
+                "category": [],
+                "billing_methods": [
+                    {
+                        "replaced_price": null,
+                        "price": [
+                            {
+                                "currency": "credits",
+                                "price": 0
+                            }
+                        ],
+                        "type": "offline",
+                        "name": "offline",
+                        "key": "d790c717"
+                    }
+                ],
+                "replaced_quantity": null,
+                "item": "BP_car_51",
+                "_id": "BP_car_51",
+                "quantity": 1
+            },
+            {
+                "category": [],
+                "billing_methods": [
+                    {
+                        "replaced_price": null,
+                        "price": [
+                            {
+                                "currency": "tokens",
+                                "price": 0
+                            }
+                        ],
+                        "type": "offline",
+                        "name": "offline",
+                        "key": "cb0ae595"
+                    }
+                ],
+                "replaced_quantity": null,
+                "item": "BP_car_52",
+                "_id": "BP_car_52",
+                "quantity": 1
+            },
+            {
+                "category": [],
+                "billing_methods": [
+                    {
+                        "replaced_price": null,
+                        "price": [
+                            {
+                                "currency": "tokens",
+                                "price": 0
+                            }
+                        ],
+                        "type": "offline",
+                        "name": "offline",
+                        "key": "50afa9fa"
+                    }
+                ],
+                "replaced_quantity": null,
+                "item": "BP_car_53",
+                "_id": "BP_car_53",
+                "quantity": 1
+            },
+            {
+                "category": [],
+                "billing_methods": [
+                    {
+                        "replaced_price": [
+                            {
+                                "currency": "credits",
+                                "price": 10
+                            }
+                        ],
+                        "price": [
+                            {
+                                "currency": "credits",
+                                "price": 10
+                            }
+                        ],
+                        "type": "offline",
+                        "name": "offline",
+                        "key": "a4314d25"
+                    }
+                ],
+                "replaced_quantity": 2,
+                "item": "BP_car_17",
+                "_id": "BP_car_17",
+                "quantity": 10
+            }
+        ],
+        "promotion": {
+            "description": "",
+            "end_date": ""
+        }
+    },
+    "fatigue_groups": [
+        {
+            "limit": [],
+            "name": "unlimited_fatigue"
+        }
+    ],
+    "iap": {
+        "prices": [
+            {
+                "category": [],
+                "sku": 222,
+                "_id": "Credit_Pack_1",
+                "group": "Credit_Pack_1",
+                "description": "Rookie Credit Pack",
+                "cid": 444,
+                "bundle": [
+                    {
+                        "item": "credits",
+                        "replaced_quantity": null,
+                        "quantity": 35000
+                    }
+                ],
+                "billing_methods": [
+                    {
+                        "name": "ios",
+                        "display_price": "$1.99",
+                        "price": 1.99,
+                        "multiplier": 1,
+                        "currency": "USD",
+                        "currency_symbol": "$",
+                        "content_id": "com.gameloft.asphalt9.iOS_creditpack1",
+                        "type": "ios"
+                    }
+                ],
+                "entry_id": "Credit_Pack_1_ge7f",
+                "tier": "Tier 2 ($1.99; 1.79?)",
+                "hidden": false,
+                "icon": "store_item_icon_Credit_Pack_1",
+                "name": "Rookie Credit Pack"
+            },
+            {
+                "category": [],
+                "sku": 222,
+                "_id": "Token_Pack_1",
+                "group": "Token_Pack_1",
+                "description": "Handful of Tokens",
+                "cid": 444,
+                "bundle": [
+                    {
+                        "item": "tokens",
+                        "replaced_quantity": null,
+                        "quantity": 40
+                    }
+                ],
+                "billing_methods": [
+                    {
+                        "name": "ios",
+                        "display_price": "$1.99",
+                        "price": 1.99,
+                        "multiplier": 1,
+                        "currency": "USD",
+                        "currency_symbol": "$",
+                        "content_id": "com.gameloft.asphalt9.iOS_tokenpack1",
+                        "type": "ios"
+                    }
+                ],
+                "entry_id": "Token_Pack_1_plm8",
+                "tier": "Tier 2 ($1.99; 1.79?)",
+                "hidden": false,
+                "icon": "store_item_icon_Token_Pack_1",
+                "name": "Handful of Tokens"
+            },
+            {
+                "category": [],
+                "sku": 222,
+                "_id": "Token_Pack_2",
+                "group": "Token_Pack_2",
+                "description": "Stack of Tokens",
+                "cid": 444,
+                "bundle": [
+                    {
+                        "item": "tokens",
+                        "replaced_quantity": null,
+                        "quantity": 105
+                    }
+                ],
+                "billing_methods": [
+                    {
+                        "name": "ios",
+                        "display_price": "$4.99",
+                        "price": 4.99,
+                        "multiplier": 1,
+                        "currency": "USD",
+                        "currency_symbol": "$",
+                        "content_id": "com.gameloft.asphalt9.iOS_tokenpack2",
+                        "type": "ios"
+                    }
+                ],
+                "entry_id": "Token_Pack_2_k2qm",
+                "tier": "Tier 5 ($4.99; 4.49?)",
+                "hidden": false,
+                "icon": "store_item_icon_Token_Pack_2",
+                "name": "Stack of Tokens"
+            },
+            {
+                "category": [],
+                "sku": 222,
+                "_id": "Token_Pack_3",
+                "group": "Token_Pack_3",
+                "description": "Hoard of Tokens",
+                "cid": 444,
+                "bundle": [
+                    {
+                        "item": "tokens",
+                        "replaced_quantity": null,
+                        "quantity": 220
+                    }
+                ],
+                "billing_methods": [
+                    {
+                        "name": "ios",
+                        "display_price": "$9.99",
+                        "price": 9.99,
+                        "multiplier": 1,
+                        "currency": "USD",
+                        "currency_symbol": "$",
+                        "content_id": "com.gameloft.asphalt9.iOS_tokenpack3",
+                        "type": "ios"
+                    }
+                ],
+                "entry_id": "Token_Pack_3_4zae",
+                "tier": "Tier 10 ($9.99; 8.99?)",
+                "hidden": false,
+                "icon": "store_item_icon_Token_Pack_3",
+                "name": "Hoard of Tokens"
+            },
+            {
+                "category": [],
+                "sku": 222,
+                "_id": "Token_Pack_4",
+                "group": "Token_Pack_4",
+                "description": "Mountain of Tokens",
+                "cid": 444,
+                "bundle": [
+                    {
+                        "item": "tokens",
+                        "replaced_quantity": null,
+                        "quantity": 470
+                    }
+                ],
+                "billing_methods": [
+                    {
+                        "name": "ios",
+                        "display_price": "$19.99",
+                        "price": 19.99,
+                        "multiplier": 1,
+                        "currency": "USD",
+                        "currency_symbol": "$",
+                        "content_id": "com.gameloft.asphalt9.iOS_tokenpack4",
+                        "type": "ios"
+                    }
+                ],
+                "entry_id": "Token_Pack_4_6ks2",
+                "tier": "Tier 20 ($19.99; 17.99?)",
+                "hidden": false,
+                "icon": "store_item_icon_Token_Pack_4",
+                "name": "Mountain of Tokens"
+            },
+            {
+                "category": [],
+                "sku": 222,
+                "_id": "Token_Pack_5",
+                "group": "Token_Pack_5",
+                "description": "Truckload of Tokens",
+                "cid": 444,
+                "bundle": [
+                    {
+                        "item": "tokens",
+                        "replaced_quantity": null,
+                        "quantity": 1275
+                    }
+                ],
+                "billing_methods": [
+                    {
+                        "name": "ios",
+                        "display_price": "$49.99",
+                        "price": 49.99,
+                        "multiplier": 1,
+                        "currency": "USD",
+                        "currency_symbol": "$",
+                        "content_id": "com.gameloft.asphalt9.iOS_tokenpack5",
+                        "type": "ios"
+                    }
+                ],
+                "entry_id": "Token_Pack_5_zy72",
+                "tier": "Tier 50 ($49.99; 44.99?)",
+                "hidden": false,
+                "icon": "store_item_icon_Token_Pack_5",
+                "name": "Truckload of Tokens"
+            },
+            {
+                "category": [],
+                "sku": 222,
+                "_id": "Token_Pack_6",
+                "group": "Token_Pack_6",
+                "description": "Vault of Tokens",
+                "cid": 444,
+                "bundle": [
+                    {
+                        "item": "tokens",
+                        "replaced_quantity": null,
+                        "quantity": 3000
+                    }
+                ],
+                "billing_methods": [
+                    {
+                        "name": "ios",
+                        "display_price": "$99.99",
+                        "price": 99.99,
+                        "multiplier": 1,
+                        "currency": "USD",
+                        "currency_symbol": "$",
+                        "content_id": "com.gameloft.asphalt9.iOS_tokenpack6",
+                        "type": "ios"
+                    }
+                ],
+                "entry_id": "Token_Pack_6_xzn6",
+                "tier": "Tier 60 ($99.99; 89.99?)",
+                "hidden": false,
+                "icon": "store_item_icon_Token_Pack_6",
+                "name": "Vault of Tokens"
+            },
+            {
+                "category": [],
+                "sku": 222,
+                "_id": "Credit_Pack_2",
+                "group": "Credit_Pack_2",
+                "description": "Driver Credit Pack",
+                "cid": 444,
+                "bundle": [
+                    {
+                        "item": "credits",
+                        "replaced_quantity": null,
+                        "quantity": 93000
+                    }
+                ],
+                "billing_methods": [
+                    {
+                        "name": "ios",
+                        "display_price": "$4.99",
+                        "price": 4.99,
+                        "multiplier": 1,
+                        "currency": "USD",
+                        "currency_symbol": "$",
+                        "content_id": "com.gameloft.asphalt9.iOS_creditpack2",
+                        "type": "ios"
+                    }
+                ],
+                "entry_id": "Credit_Pack_2_z67q",
+                "tier": "Tier 5 ($4.99; 4.49?)",
+                "hidden": false,
+                "icon": "store_item_icon_Credit_Pack_2",
+                "name": "Driver Credit Pack"
+            },
+            {
+                "category": [],
+                "sku": 222,
+                "_id": "Credit_Pack_3",
+                "group": "Credit_Pack_3",
+                "description": "Pilot Credit Pack",
+                "cid": 444,
+                "bundle": [
+                    {
+                        "item": "credits",
+                        "replaced_quantity": null,
+                        "quantity": 200000
+                    }
+                ],
+                "billing_methods": [
+                    {
+                        "name": "ios",
+                        "display_price": "$9.99",
+                        "price": 9.99,
+                        "multiplier": 1,
+                        "currency": "USD",
+                        "currency_symbol": "$",
+                        "content_id": "com.gameloft.asphalt9.iOS_creditpack3",
+                        "type": "ios"
+                    }
+                ],
+                "entry_id": "Credit_Pack_3_naq9",
+                "tier": "Tier 10 ($9.99; 8.99?)",
+                "hidden": false,
+                "icon": "store_item_icon_Credit_Pack_3",
+                "name": "Pilot Credit Pack"
+            },
+            {
+                "category": [],
+                "sku": 222,
+                "_id": "Credit_Pack_4",
+                "group": "Credit_Pack_4",
+                "description": "Pro Credit Pack",
+                "cid": 444,
+                "bundle": [
+                    {
+                        "item": "credits",
+                        "replaced_quantity": null,
+                        "quantity": 450000
+                    }
+                ],
+                "billing_methods": [
+                    {
+                        "name": "ios",
+                        "display_price": "$19.99",
+                        "price": 19.99,
+                        "multiplier": 1,
+                        "currency": "USD",
+                        "currency_symbol": "$",
+                        "content_id": "com.gameloft.asphalt9.iOS_creditpack4",
+                        "type": "ios"
+                    }
+                ],
+                "entry_id": "Credit_Pack_4_47p2",
+                "tier": "Tier 20 ($19.99; 17.99?)",
+                "hidden": false,
+                "icon": "store_item_icon_Credit_Pack_4",
+                "name": "Pro Credit Pack"
+            },
+            {
+                "category": [],
+                "sku": 222,
+                "_id": "Credit_Pack_5",
+                "group": "Credit_Pack_5",
+                "description": "Champion Credit Pack",
+                "cid": 444,
+                "bundle": [
+                    {
+                        "item": "credits",
+                        "replaced_quantity": null,
+                        "quantity": 1205000
+                    }
+                ],
+                "billing_methods": [
+                    {
+                        "name": "ios",
+                        "display_price": "$49.99",
+                        "price": 49.99,
+                        "multiplier": 1,
+                        "currency": "USD",
+                        "currency_symbol": "$",
+                        "content_id": "com.gameloft.asphalt9.iOS_creditpack5",
+                        "type": "ios"
+                    }
+                ],
+                "entry_id": "Credit_Pack_5_6528",
+                "tier": "Tier 50 ($49.99; 44.99?)",
+                "hidden": false,
+                "icon": "store_item_icon_Credit_Pack_5",
+                "name": "Champion Credit Pack"
+            },
+            {
+                "category": [],
+                "sku": 222,
+                "_id": "Credit_Pack_6",
+                "group": "Credit_Pack_6",
+                "description": "Master Credit Pack",
+                "cid": 444,
+                "bundle": [
+                    {
+                        "item": "credits",
+                        "replaced_quantity": null,
+                        "quantity": 2635000
+                    }
+                ],
+                "billing_methods": [
+                    {
+                        "name": "ios",
+                        "display_price": "$99.99",
+                        "price": 99.99,
+                        "multiplier": 1,
+                        "currency": "USD",
+                        "currency_symbol": "$",
+                        "content_id": "com.gameloft.asphalt9.iOS_creditpack6",
+                        "type": "ios"
+                    }
+                ],
+                "entry_id": "Credit_Pack_6_1vao",
+                "tier": "Tier 60 ($99.99; 89.99?)",
+                "hidden": false,
+                "icon": "store_item_icon_Credit_Pack_6",
+                "name": "Master Credit Pack"
+            }
+        ],
+        "store_info": {}
+    }
+}

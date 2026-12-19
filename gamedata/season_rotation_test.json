@@ -1,0 +1,9 @@
+{
+  "enabled": false,
+  "mode": "production_30_day",
+  "season_duration_seconds": 2592000,
+  "maintenance_interval_seconds": 30,
+  "isolated_state_file": "data/season_rotation_state_qa_test22.json",
+  "isolated_catalog_file": "gamedata/season_generator_catalog_qa.json",
+  "note": "TEST23: accelerated QA rotation disabled. Production rotation uses ROTATION_SEASON_DAYS=30; the isolated QA state is retained only as an inactive test artifact."
+}
